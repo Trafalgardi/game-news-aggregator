@@ -1,15 +1,15 @@
 # Диагностика источников
 
-Обновлено: `2026-11-30T06:39:35Z`
+Обновлено: `2026-12-01T06:41:13Z`
 
 Исключено вручную: **5**
 
 ## Сводка
 
-- `no_recent_articles`: **27**
+- `no_recent_articles`: **28**
 - `blocked`: **9**
 - `no_articles_found`: **6**
-- `timeout`: **3**
+- `timeout`: **5**
 - `rate_limited`: **1**
 - `tls`: **1**
 
@@ -23,7 +23,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `476 ms`
+- Время: `464 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `9`
 
@@ -45,7 +45,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `4541 ms`
+- Время: `3667 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `12`
 
@@ -70,7 +70,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `2602 ms`
+- Время: `3520 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `9`
 
@@ -92,7 +92,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `1412 ms`
+- Время: `1051 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `8`
 
@@ -113,7 +113,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `5372 ms`
+- Время: `5176 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `11`
 
@@ -137,7 +137,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `371 ms`
+- Время: `391 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `8`
 
@@ -158,7 +158,7 @@
 - Получено кандидатов: `10`
 - Принято: `0`
 - Причины отбраковки: `{"too_old": 10}`
-- Время: `2791 ms`
+- Время: `274 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `2`
 
@@ -173,7 +173,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `5065 ms`
+- Время: `5023 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `9`
 
@@ -195,7 +195,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `2191 ms`
+- Время: `1266 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `14`
 
@@ -214,6 +214,48 @@
   - `sitemap-child` → `error` — https://www.data.ai/app_sitemap_index.xml — HTTPError: 404 Client Error: Not Found for url: https://www.data.ai/app_sitemap_index.xml
   - `sitemap-child` → `error` — https://www.data.ai/mkt/sitemap/index.xml — ParseError: not well-formed (invalid token): line 9, column 381
 
+### dev.by (`dev-by`)
+
+- Статус: `warning`
+- Категория: `timeout`
+- Метод: `none`
+- Получено кандидатов: `0`
+- Принято: `0`
+- Причины отбраковки: `{}`
+- Время: `64624 ms`
+- Ошибка: `No accepted recent dated articles`
+- Попыток: `8`
+
+  - `homepage` → `error` — https://dev.by/ — ConnectionError: HTTPSConnectionPool(host='dev.by', port=443): Max retries exceeded with url: / (Caused by ReadTimeoutError("HTTPSConnectionPool(host='dev.by', port=443): Read timed out. (read timeout=8)"))
+  - `feed-common` → `error` — https://dev.by/feed — ConnectionError: HTTPSConnectionPool(host='dev.by', port=443): Max retries exceeded with url: /feed (Caused by ReadTimeoutError("HTTPSConnectionPool(host='dev.by', port=443): Read timed out. (read timeout=8)"))
+  - `feed-common` → `error` — https://dev.by/rss — ConnectionError: HTTPSConnectionPool(host='dev.by', port=443): Max retries exceeded with url: /rss (Caused by ReadTimeoutError("HTTPSConnectionPool(host='dev.by', port=443): Read timed out. (read timeout=8)"))
+  - `feed-common` → `error` — https://dev.by/rss.xml — ConnectionError: HTTPSConnectionPool(host='dev.by', port=443): Max retries exceeded with url: /rss.xml (Caused by ReadTimeoutError("HTTPSConnectionPool(host='dev.by', port=443): Read timed out. (read timeout=8)"))
+  - `feed-common` → `error` — https://dev.by/feed.xml — ConnectionError: HTTPSConnectionPool(host='dev.by', port=443): Max retries exceeded with url: /feed.xml (Caused by ReadTimeoutError("HTTPSConnectionPool(host='dev.by', port=443): Read timed out. (read timeout=8)"))
+  - `feed-common` → `error` — https://dev.by/atom.xml — ConnectionError: HTTPSConnectionPool(host='dev.by', port=443): Max retries exceeded with url: /atom.xml (Caused by ReadTimeoutError("HTTPSConnectionPool(host='dev.by', port=443): Read timed out. (read timeout=8)"))
+  - `robots` → `error` — https://dev.by/robots.txt — ConnectionError: HTTPSConnectionPool(host='dev.by', port=443): Max retries exceeded with url: /robots.txt (Caused by ReadTimeoutError("HTTPSConnectionPool(host='dev.by', port=443): Read timed out. (read timeout=8)"))
+  - `sitemap` → `error` — https://dev.by/sitemap.xml — ConnectionError: HTTPSConnectionPool(host='dev.by', port=443): Max retries exceeded with url: /sitemap.xml (Caused by ReadTimeoutError("HTTPSConnectionPool(host='dev.by', port=443): Read timed out. (read timeout=8)"))
+
+### dev.by / devby.io (`devby-io`)
+
+- Статус: `warning`
+- Категория: `timeout`
+- Метод: `none`
+- Получено кандидатов: `0`
+- Принято: `0`
+- Причины отбраковки: `{}`
+- Время: `56492 ms`
+- Ошибка: `No accepted recent dated articles`
+- Попыток: `8`
+
+  - `homepage` → `error` — https://devby.io/ — ConnectionError: HTTPSConnectionPool(host='devby.io', port=443): Max retries exceeded with url: / (Caused by ReadTimeoutError("HTTPSConnectionPool(host='devby.io', port=443): Read timed out. (read timeout=8)"))
+  - `feed-common` → `error` — https://devby.io/feed — ConnectionError: HTTPSConnectionPool(host='devby.io', port=443): Max retries exceeded with url: /feed (Caused by ReadTimeoutError("HTTPSConnectionPool(host='devby.io', port=443): Read timed out. (read timeout=8)"))
+  - `feed-common` → `error` — https://devby.io/rss — ConnectionError: HTTPSConnectionPool(host='devby.io', port=443): Max retries exceeded with url: /rss (Caused by ReadTimeoutError("HTTPSConnectionPool(host='devby.io', port=443): Read timed out. (read timeout=8)"))
+  - `feed-common` → `error` — https://devby.io/rss.xml — ConnectionError: HTTPSConnectionPool(host='devby.io', port=443): Max retries exceeded with url: /rss.xml (Caused by ReadTimeoutError("HTTPSConnectionPool(host='devby.io', port=443): Read timed out. (read timeout=8)"))
+  - `feed-common` → `error` — https://devby.io/feed.xml — ConnectionError: HTTPSConnectionPool(host='devby.io', port=443): Max retries exceeded with url: /feed.xml (Caused by ReadTimeoutError("HTTPSConnectionPool(host='devby.io', port=443): Read timed out. (read timeout=8)"))
+  - `feed-common` → `error` — https://devby.io/atom.xml — ConnectionError: HTTPSConnectionPool(host='devby.io', port=443): Max retries exceeded with url: /atom.xml (Caused by ReadTimeoutError("HTTPSConnectionPool(host='devby.io', port=443): Read timed out. (read timeout=8)"))
+  - `robots` → `ok` — https://devby.io/robots.txt
+  - `sitemap` → `error` — https://devby.io/sitemap.xml — ConnectionError: HTTPSConnectionPool(host='devby.io', port=443): Max retries exceeded with url: /sitemap.xml (Caused by ReadTimeoutError("HTTPSConnectionPool(host='devby.io', port=443): Read timed out. (read timeout=8)"))
+
 ### Ducky (`playducky-com`)
 
 - Статус: `warning`
@@ -222,7 +264,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `1440 ms`
+- Время: `951 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `9`
 
@@ -244,7 +286,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `358 ms`
+- Время: `233 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `8`
 
@@ -265,7 +307,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `4953 ms`
+- Время: `3475 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `9`
 
@@ -287,7 +329,7 @@
 - Получено кандидатов: `10`
 - Принято: `0`
 - Причины отбраковки: `{"too_old": 10}`
-- Время: `3395 ms`
+- Время: `2331 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `2`
 
@@ -302,7 +344,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `406 ms`
+- Время: `250 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `8`
 
@@ -323,7 +365,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `2359 ms`
+- Время: `1583 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `9`
 
@@ -345,7 +387,7 @@
 - Получено кандидатов: `10`
 - Принято: `0`
 - Причины отбраковки: `{"too_old": 10}`
-- Время: `682 ms`
+- Время: `742 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `2`
 
@@ -360,7 +402,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `68265 ms`
+- Время: `70659 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `8`
 
@@ -381,7 +423,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `2243 ms`
+- Время: `2253 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `9`
 
@@ -403,7 +445,7 @@
 - Получено кандидатов: `11`
 - Принято: `0`
 - Причины отбраковки: `{"too_old": 11}`
-- Время: `751 ms`
+- Время: `715 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `2`
 
@@ -418,7 +460,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `2222 ms`
+- Время: `1048 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `8`
 
@@ -439,7 +481,7 @@
 - Получено кандидатов: `10`
 - Принято: `0`
 - Причины отбраковки: `{"too_old": 10}`
-- Время: `551 ms`
+- Время: `486 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `2`
 
@@ -454,7 +496,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `12470 ms`
+- Время: `13711 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `15`
 
@@ -482,7 +524,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `595 ms`
+- Время: `802 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `8`
 
@@ -503,7 +545,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `2580 ms`
+- Время: `2031 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `9`
 
@@ -517,6 +559,21 @@
   - `robots` → `ok` — https://corporate.mattel.com/robots.txt
   - `sitemap` → `ok` — https://corporate.mattel.com/sitemap.xml
 
+### Max Power Gaming (`maxpowergaming-co`)
+
+- Статус: `warning`
+- Категория: `no_recent_articles`
+- Метод: `feed`
+- Получено кандидатов: `20`
+- Принято: `0`
+- Причины отбраковки: `{"too_old": 20}`
+- Время: `3513 ms`
+- Ошибка: `No accepted recent dated articles`
+- Попыток: `2`
+
+  - `homepage` → `ok` — https://maxpowergaming.co/
+  - `feed-discovered` → `ok` — https://www.maxpowergaming.co/blog-feed.xml
+
 ### Metacore (`metacoregames-com`)
 
 - Статус: `warning`
@@ -525,7 +582,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `22609 ms`
+- Время: `45223 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `9`
 
@@ -547,7 +604,7 @@
 - Получено кандидатов: `10`
 - Принято: `0`
 - Причины отбраковки: `{"too_old": 10}`
-- Время: `2106 ms`
+- Время: `5143 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `2`
 
@@ -562,7 +619,7 @@
 - Получено кандидатов: `10`
 - Принято: `0`
 - Причины отбраковки: `{"too_old": 10}`
-- Время: `1661 ms`
+- Время: `1225 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `2`
 
@@ -577,7 +634,7 @@
 - Получено кандидатов: `10`
 - Принято: `0`
 - Причины отбраковки: `{"too_old": 10}`
-- Время: `2429 ms`
+- Время: `2024 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `2`
 
@@ -592,7 +649,7 @@
 - Получено кандидатов: `9`
 - Принято: `0`
 - Причины отбраковки: `{"too_old": 9}`
-- Время: `4201 ms`
+- Время: `4800 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `2`
 
@@ -607,7 +664,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `1614 ms`
+- Время: `350 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `9`
 
@@ -629,7 +686,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `2209 ms`
+- Время: `2051 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `15`
 
@@ -657,7 +714,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `5934 ms`
+- Время: `6021 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `15`
 
@@ -685,7 +742,7 @@
 - Получено кандидатов: `10`
 - Принято: `0`
 - Причины отбраковки: `{"too_old": 10}`
-- Время: `888 ms`
+- Время: `1050 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `2`
 
@@ -700,7 +757,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `2761 ms`
+- Время: `3298 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `9`
 
@@ -722,7 +779,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `556 ms`
+- Время: `1030 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `8`
 
@@ -743,7 +800,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `770 ms`
+- Время: `318 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `8`
 
@@ -764,7 +821,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `2426 ms`
+- Время: `1208 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `8`
 
@@ -785,7 +842,7 @@
 - Получено кандидатов: `20`
 - Принято: `0`
 - Причины отбраковки: `{"too_old": 20}`
-- Время: `1496 ms`
+- Время: `1449 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `2`
 
@@ -800,7 +857,7 @@
 - Получено кандидатов: `40`
 - Принято: `0`
 - Причины отбраковки: `{"too_old": 40}`
-- Время: `623 ms`
+- Время: `685 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `2`
 
@@ -815,7 +872,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `64730 ms`
+- Время: `64413 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `8`
 
@@ -836,7 +893,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `65069 ms`
+- Время: `64530 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `8`
 
@@ -857,7 +914,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `359 ms`
+- Время: `349 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `9`
 
@@ -879,7 +936,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `9451 ms`
+- Время: `5737 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `21`
 
@@ -913,7 +970,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `604 ms`
+- Время: `242 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `9`
 
@@ -935,7 +992,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `1404 ms`
+- Время: `1122 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `9`
 
@@ -957,7 +1014,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `2002 ms`
+- Время: `1410 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `9`
 
@@ -979,7 +1036,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `2584 ms`
+- Время: `1690 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `8`
 
