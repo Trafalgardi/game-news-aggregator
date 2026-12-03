@@ -1,15 +1,15 @@
 # Диагностика источников
 
-Обновлено: `2026-12-02T06:39:09Z`
+Обновлено: `2026-12-03T06:41:05Z`
 
 Исключено вручную: **5**
 
 ## Сводка
 
-- `no_recent_articles`: **25**
+- `no_recent_articles`: **24**
 - `blocked`: **9**
-- `no_articles_found`: **6**
-- `timeout`: **3**
+- `no_articles_found`: **5**
+- `timeout`: **4**
 - `rate_limited`: **1**
 - `tls`: **1**
 
@@ -23,7 +23,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `577 ms`
+- Время: `1307 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `9`
 
@@ -45,7 +45,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `3764 ms`
+- Время: `4167 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `12`
 
@@ -70,7 +70,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `2902 ms`
+- Время: `1380 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `9`
 
@@ -92,7 +92,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `1153 ms`
+- Время: `996 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `8`
 
@@ -105,6 +105,21 @@
   - `robots` → `error` — https://hybridcasual.appquantum.com/robots.txt — HTTPError: 403 Client Error: Forbidden for url: https://hybridcasual.appquantum.com/robots.txt
   - `sitemap` → `error` — https://hybridcasual.appquantum.com/sitemap.xml — HTTPError: 403 Client Error: Forbidden for url: https://hybridcasual.appquantum.com/sitemap.xml
 
+### AppsFlyer (`appsflyer-com`)
+
+- Статус: `warning`
+- Категория: `no_recent_articles`
+- Метод: `feed-common`
+- Получено кандидатов: `10`
+- Принято: `0`
+- Причины отбраковки: `{"too_old": 10}`
+- Время: `581 ms`
+- Ошибка: `No accepted recent dated articles`
+- Попыток: `2`
+
+  - `homepage` → `ok` — https://appsflyer.com/
+  - `feed-common` → `ok` — https://www.appsflyer.com:443/feed
+
 ### Apptica (`apptica-com`)
 
 - Статус: `warning`
@@ -113,7 +128,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `5356 ms`
+- Время: `5218 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `11`
 
@@ -137,7 +152,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `291 ms`
+- Время: `294 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `8`
 
@@ -158,7 +173,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `2507 ms`
+- Время: `2358 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `9`
 
@@ -172,28 +187,6 @@
   - `robots` → `ok` — https://www.crazylabs.com/robots.txt
   - `sitemap` → `ok` — https://www.crazylabs.com/sitemap.xml
 
-### CTech (`calcalistech-com`)
-
-- Статус: `warning`
-- Категория: `no_articles_found`
-- Метод: `none`
-- Получено кандидатов: `0`
-- Принято: `0`
-- Причины отбраковки: `{}`
-- Время: `4589 ms`
-- Ошибка: `No accepted recent dated articles`
-- Попыток: `9`
-
-  - `homepage` → `ok` — https://calcalistech.com/
-  - `feed-common` → `error` — https://www.calcalistech.com/ctechnews/feed — HTTPError: 404 Client Error: Not Found for url: https://www.calcalistech.com/ctechnews/feed
-  - `feed-common` → `error` — https://www.calcalistech.com/ctechnews/rss — HTTPError: 404 Client Error: Not Found for url: https://www.calcalistech.com/ctechnews/rss
-  - `feed-common` → `error` — https://www.calcalistech.com/ctechnews/rss.xml — HTTPError: 404 Client Error: Not Found for url: https://www.calcalistech.com/ctechnews/rss.xml
-  - `feed-common` → `error` — https://www.calcalistech.com/ctechnews/feed.xml — HTTPError: 404 Client Error: Not Found for url: https://www.calcalistech.com/ctechnews/feed.xml
-  - `feed-common` → `error` — https://www.calcalistech.com/ctechnews/atom.xml — HTTPError: 404 Client Error: Not Found for url: https://www.calcalistech.com/ctechnews/atom.xml
-  - `html-listing` → `empty` — https://www.calcalistech.com/ctechnews
-  - `robots` → `ok` — https://www.calcalistech.com/robots.txt
-  - `sitemap` → `error` — https://www.calcalistech.com/sitemap.xml — HTTPError: 404 Client Error: Not Found for url: https://www.calcalistech.com/sitemap.xml
-
 ### data.ai (`data-ai`)
 
 - Статус: `warning`
@@ -202,7 +195,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `1461 ms`
+- Время: `998 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `14`
 
@@ -229,7 +222,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `742 ms`
+- Время: `733 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `9`
 
@@ -251,7 +244,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `489 ms`
+- Время: `472 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `8`
 
@@ -272,7 +265,7 @@
 - Получено кандидатов: `10`
 - Принято: `0`
 - Причины отбраковки: `{"too_old": 10}`
-- Время: `3668 ms`
+- Время: `3149 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `2`
 
@@ -287,7 +280,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `382 ms`
+- Время: `286 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `8`
 
@@ -308,7 +301,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `4498 ms`
+- Время: `1197 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `9`
 
@@ -330,7 +323,7 @@
 - Получено кандидатов: `10`
 - Принято: `0`
 - Причины отбраковки: `{"too_old": 10}`
-- Время: `828 ms`
+- Время: `662 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `2`
 
@@ -345,7 +338,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `70090 ms`
+- Время: `69325 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `8`
 
@@ -361,24 +354,24 @@
 ### Kwalee Blog (`kwalee-com`)
 
 - Статус: `warning`
-- Категория: `no_recent_articles`
+- Категория: `timeout`
 - Метод: `none`
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `2080 ms`
+- Время: `25264 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `9`
 
   - `homepage` → `ok` — https://kwalee.com/
-  - `feed-common` → `error` — https://www.kwalee.com/feed — HTTPError: 404 Client Error: Not Found for url: https://www.kwalee.com/feed
-  - `feed-common` → `error` — https://www.kwalee.com/rss — HTTPError: 404 Client Error: Not Found for url: https://www.kwalee.com/rss
+  - `feed-common` → `error` — https://www.kwalee.com/feed — ConnectionError: HTTPSConnectionPool(host='www.kwalee.com', port=443): Max retries exceeded with url: /feed (Caused by ReadTimeoutError("HTTPSConnectionPool(host='www.kwalee.com', port=443): Read timed out. (read timeout=8)"))
+  - `feed-common` → `error` — https://www.kwalee.com/rss — ConnectionError: HTTPSConnectionPool(host='www.kwalee.com', port=443): Max retries exceeded with url: /rss (Caused by ReadTimeoutError("HTTPSConnectionPool(host='www.kwalee.com', port=443): Read timed out. (read timeout=8)"))
   - `feed-common` → `error` — https://www.kwalee.com/rss.xml — HTTPError: 404 Client Error: Not Found for url: https://www.kwalee.com/rss.xml
   - `feed-common` → `error` — https://www.kwalee.com/feed.xml — HTTPError: 404 Client Error: Not Found for url: https://www.kwalee.com/feed.xml
   - `feed-common` → `error` — https://www.kwalee.com/atom.xml — HTTPError: 404 Client Error: Not Found for url: https://www.kwalee.com/atom.xml
   - `html-listing` → `empty` — https://www.kwalee.com
   - `robots` → `ok` — https://www.kwalee.com/robots.txt
-  - `sitemap` → `ok` — https://www.kwalee.com/sitemap.xml
+  - `sitemap` → `error` — https://www.kwalee.com/sitemap.xml — ConnectionError: HTTPSConnectionPool(host='www.kwalee.com', port=443): Max retries exceeded with url: /sitemap.xml (Caused by ReadTimeoutError("HTTPSConnectionPool(host='www.kwalee.com', port=443): Read timed out. (read timeout=8)"))
 
 ### Liftoff (`liftoff-io`)
 
@@ -388,7 +381,7 @@
 - Получено кандидатов: `11`
 - Принято: `0`
 - Причины отбраковки: `{"too_old": 11}`
-- Время: `825 ms`
+- Время: `616 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `2`
 
@@ -403,7 +396,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `1010 ms`
+- Время: `1085 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `8`
 
@@ -424,7 +417,7 @@
 - Получено кандидатов: `10`
 - Принято: `0`
 - Причины отбраковки: `{"too_old": 10}`
-- Время: `465 ms`
+- Время: `277 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `2`
 
@@ -439,7 +432,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `456 ms`
+- Время: `388 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `8`
 
@@ -460,7 +453,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `1370 ms`
+- Время: `747 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `9`
 
@@ -482,7 +475,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `13155 ms`
+- Время: `34103 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `9`
 
@@ -504,27 +497,12 @@
 - Получено кандидатов: `10`
 - Принято: `0`
 - Причины отбраковки: `{"too_old": 10}`
-- Время: `3070 ms`
+- Время: `4678 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `2`
 
   - `homepage` → `ok` — https://maf.ad/
   - `feed-discovered` → `ok` — https://maf.ad/en/feed/
-
-### PreMortem Games (`premortem-games`)
-
-- Статус: `warning`
-- Категория: `no_recent_articles`
-- Метод: `feed`
-- Получено кандидатов: `10`
-- Принято: `0`
-- Причины отбраковки: `{"too_old": 10}`
-- Время: `1451 ms`
-- Ошибка: `No accepted recent dated articles`
-- Попыток: `2`
-
-  - `homepage` → `ok` — https://premortem.games/
-  - `feed-discovered` → `ok` — https://premortem.games/feed/
 
 ### ProGameDev (`progamedev-net`)
 
@@ -534,7 +512,7 @@
 - Получено кандидатов: `10`
 - Принято: `0`
 - Причины отбраковки: `{"too_old": 10}`
-- Время: `2040 ms`
+- Время: `1980 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `2`
 
@@ -549,7 +527,7 @@
 - Получено кандидатов: `9`
 - Принято: `0`
 - Причины отбраковки: `{"too_old": 9}`
-- Время: `4088 ms`
+- Время: `3879 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `2`
 
@@ -564,7 +542,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `566 ms`
+- Время: `457 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `9`
 
@@ -586,7 +564,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `2629 ms`
+- Время: `1735 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `15`
 
@@ -614,7 +592,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `6969 ms`
+- Время: `5656 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `15`
 
@@ -642,7 +620,7 @@
 - Получено кандидатов: `10`
 - Принято: `0`
 - Причины отбраковки: `{"too_old": 10}`
-- Время: `807 ms`
+- Время: `711 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `2`
 
@@ -657,7 +635,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `3445 ms`
+- Время: `2842 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `9`
 
@@ -679,7 +657,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `749 ms`
+- Время: `666 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `8`
 
@@ -700,7 +678,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `377 ms`
+- Время: `272 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `8`
 
@@ -721,7 +699,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `1482 ms`
+- Время: `1201 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `8`
 
@@ -742,7 +720,7 @@
 - Получено кандидатов: `20`
 - Принято: `0`
 - Причины отбраковки: `{"too_old": 20}`
-- Время: `1416 ms`
+- Время: `1327 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `2`
 
@@ -757,7 +735,7 @@
 - Получено кандидатов: `40`
 - Принято: `0`
 - Причины отбраковки: `{"too_old": 40}`
-- Время: `3214 ms`
+- Время: `2734 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `2`
 
@@ -772,7 +750,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `64475 ms`
+- Время: `64257 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `8`
 
@@ -793,7 +771,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `64508 ms`
+- Время: `64590 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `8`
 
@@ -814,7 +792,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `375 ms`
+- Время: `481 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `9`
 
@@ -836,7 +814,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `12110 ms`
+- Время: `6229 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `21`
 
@@ -870,7 +848,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `929 ms`
+- Время: `338 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `9`
 
@@ -892,7 +870,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `3009 ms`
+- Время: `1073 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `9`
 
@@ -914,7 +892,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `1601 ms`
+- Время: `1307 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `9`
 
@@ -936,7 +914,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `2159 ms`
+- Время: `1277 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `8`
 

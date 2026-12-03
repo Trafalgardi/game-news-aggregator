@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T06:39:09Z",
+  "generated_at": "2026-12-03T06:41:05Z",
   "count": 20,
   "checks": [
     {
@@ -40,15 +40,6 @@
       "instruction": "Проверить URL в обычном браузере. Если открывается, найти официальный RSS или подтвердить необходимость внешнего RSS-прокси."
     },
     {
-      "source_id": "calcalistech-com",
-      "source_name": "CTech",
-      "failure_kind": "no_articles_found",
-      "priority": "low",
-      "reason": "source_structure_unknown",
-      "url": "https://calcalistech.com/",
-      "instruction": "Найти на сайте раздел новостей, официальный RSS или sitemap с публикациями и прислать URL."
-    },
-    {
       "source_id": "elitegamedevelopers-substack-com",
       "source_name": "Elite Game Developers",
       "failure_kind": "blocked",
@@ -82,6 +73,15 @@
       "priority": "low",
       "reason": "source_structure_unknown",
       "url": "https://is.com/",
+      "instruction": "Найти на сайте раздел новостей, официальный RSS или sitemap с публикациями и прислать URL."
+    },
+    {
+      "source_id": "kwalee-com",
+      "source_name": "Kwalee Blog",
+      "failure_kind": "timeout",
+      "priority": "low",
+      "reason": "source_structure_unknown",
+      "url": "https://kwalee.com/",
       "instruction": "Найти на сайте раздел новостей, официальный RSS или sitemap с публикациями и прислать URL."
     },
     {
