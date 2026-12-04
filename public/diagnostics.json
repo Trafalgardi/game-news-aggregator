@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-03T06:41:05Z",
+  "generated_at": "2026-12-04T06:30:25Z",
   "source_count": 87,
   "dropped_sources": [
     "appmetrica-yandex-com",
@@ -10,11 +10,11 @@
     "rbc-ru"
   ],
   "failure_summary": {
-    "blocked": 9,
+    "blocked": 6,
     "no_articles_found": 5,
-    "no_recent_articles": 24,
+    "no_recent_articles": 27,
     "rate_limited": 1,
-    "timeout": 4,
+    "timeout": 3,
     "tls": 1
   },
   "sources": [
@@ -22,12 +22,12 @@
       "source_id": "80-lv",
       "source_name": "80 Level",
       "status": "ok",
-      "checked_at": "2026-12-03T06:38:59Z",
+      "checked_at": "2026-12-04T06:28:29Z",
       "method": "feed-common",
       "fetched_count": 10,
       "accepted_count": 10,
       "new_count": 10,
-      "elapsed_ms": 620,
+      "elapsed_ms": 610,
       "error": null,
       "failure_kind": null,
       "discovered_feeds": [
@@ -64,307 +64,63 @@
       "source_id": "appdevelopermagazine-com",
       "source_name": "App Developer Magazine",
       "status": "ok",
-      "checked_at": "2026-12-03T06:38:59Z",
-      "method": "sitemap",
-      "fetched_count": 8,
-      "accepted_count": 8,
-      "new_count": 1,
-      "elapsed_ms": 58609,
+      "checked_at": "2026-12-04T06:28:29Z",
+      "method": "feed",
+      "fetched_count": 50,
+      "accepted_count": 38,
+      "new_count": 38,
+      "elapsed_ms": 2662,
       "error": null,
       "failure_kind": null,
       "discovered_feeds": [
-        "https://appdevelopermagazine.com/error"
+        "https://appdevelopermagazine.com/RSS",
+        "https://appdevelopermagazine.com/RSS/"
       ],
-      "discovered_sitemaps": [
-        "https://appdevelopermagazine.com/sitemaps/news_sitemap.xml",
-        "https://appdevelopermagazine.com/sitemap.xml"
-      ],
+      "discovered_sitemaps": [],
       "attempts": [
         {
           "stage": "homepage",
           "url": "https://appdevelopermagazine.com/",
-          "outcome": "error",
-          "status_code": null,
-          "final_url": null,
-          "content_type": null,
-          "item_count": null,
-          "error": "ConnectionError: HTTPSConnectionPool(host='appdevelopermagazine.com', port=443): Read timed out."
-        },
-        {
-          "stage": "feed-common",
-          "url": "https://appdevelopermagazine.com/feed",
-          "outcome": "error",
-          "status_code": null,
-          "final_url": null,
-          "content_type": null,
-          "item_count": null,
-          "error": "ConnectionError: HTTPSConnectionPool(host='appdevelopermagazine.com', port=443): Max retries exceeded with url: /error (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='appdevelopermagazine.com', port=443): Read timed out. (read timeout=8)\"))"
-        },
-        {
-          "stage": "feed-common",
-          "url": "https://appdevelopermagazine.com/rss",
-          "outcome": "error",
-          "status_code": null,
-          "final_url": null,
-          "content_type": null,
-          "item_count": null,
-          "error": "ConnectionError: HTTPSConnectionPool(host='appdevelopermagazine.com', port=443): Max retries exceeded with url: /rss/ (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='appdevelopermagazine.com', port=443): Read timed out. (read timeout=8)\"))"
-        },
-        {
-          "stage": "feed-common",
-          "url": "https://appdevelopermagazine.com/rss.xml",
-          "outcome": "error",
-          "status_code": null,
-          "final_url": null,
-          "content_type": null,
-          "item_count": null,
-          "error": "ConnectionError: HTTPSConnectionPool(host='appdevelopermagazine.com', port=443): Max retries exceeded with url: /error (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='appdevelopermagazine.com', port=443): Read timed out. (read timeout=8)\"))"
-        },
-        {
-          "stage": "feed-common",
-          "url": "https://appdevelopermagazine.com/feed.xml",
-          "outcome": "error",
-          "status_code": null,
-          "final_url": null,
-          "content_type": null,
-          "item_count": null,
-          "error": "ConnectionError: HTTPSConnectionPool(host='appdevelopermagazine.com', port=443): Max retries exceeded with url: /error (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='appdevelopermagazine.com', port=443): Read timed out. (read timeout=8)\"))"
-        },
-        {
-          "stage": "feed-common",
-          "url": "https://appdevelopermagazine.com/atom.xml",
-          "outcome": "empty",
+          "outcome": "ok",
           "status_code": 200,
-          "final_url": "https://appdevelopermagazine.com/error",
+          "final_url": "https://appdevelopermagazine.com/",
           "content_type": "text/html",
-          "item_count": 0,
+          "item_count": null,
           "error": null
         },
         {
-          "stage": "robots",
-          "url": "https://appdevelopermagazine.com/robots.txt",
+          "stage": "feed-discovered",
+          "url": "https://appdevelopermagazine.com/RSS",
           "outcome": "ok",
           "status_code": 200,
-          "final_url": "https://appdevelopermagazine.com/robots.txt",
-          "content_type": "text/plain",
-          "item_count": 2,
-          "error": null
-        },
-        {
-          "stage": "sitemap",
-          "url": "https://appdevelopermagazine.com/sitemaps/news_sitemap.xml",
-          "outcome": "ok",
-          "status_code": 200,
-          "final_url": "https://appdevelopermagazine.com/sitemaps/news_sitemap.xml",
+          "final_url": "https://appdevelopermagazine.com/RSS/",
           "content_type": "text/xml",
           "item_count": 50,
           "error": null
-        },
-        {
-          "stage": "sitemap",
-          "url": "https://appdevelopermagazine.com/sitemap.xml",
-          "outcome": "ok",
-          "status_code": 200,
-          "final_url": "https://appdevelopermagazine.com/sitemap.xml",
-          "content_type": "application/xml",
-          "item_count": 3023,
-          "error": null
-        },
-        {
-          "stage": "sitemap-child",
-          "url": "https://appdevelopermagazine.com/sitemaps/core.xml",
-          "outcome": "ok",
-          "status_code": 200,
-          "final_url": "https://appdevelopermagazine.com/sitemaps/core.xml",
-          "content_type": "text/xml",
-          "item_count": 255,
-          "error": null
-        },
-        {
-          "stage": "sitemap-child",
-          "url": "https://appdevelopermagazine.com/sitemap.xml?yyyy=2026&mm=12&dd=02",
-          "outcome": "ok",
-          "status_code": 200,
-          "final_url": "https://appdevelopermagazine.com/sitemap.xml?yyyy=2026&mm=12&dd=02",
-          "content_type": "application/xml",
-          "item_count": 15,
-          "error": null
-        },
-        {
-          "stage": "sitemap-child",
-          "url": "https://appdevelopermagazine.com/sitemap.xml?yyyy=2026&mm=12&dd=01",
-          "outcome": "ok",
-          "status_code": 200,
-          "final_url": "https://appdevelopermagazine.com/sitemap.xml?yyyy=2026&mm=12&dd=01",
-          "content_type": "application/xml",
-          "item_count": 2,
-          "error": null
-        },
-        {
-          "stage": "sitemap-child",
-          "url": "https://appdevelopermagazine.com/sitemap.xml?yyyy=2026&mm=11&dd=25",
-          "outcome": "ok",
-          "status_code": 200,
-          "final_url": "https://appdevelopermagazine.com/sitemap.xml?yyyy=2026&mm=11&dd=25",
-          "content_type": "application/xml",
-          "item_count": 1,
-          "error": null
-        },
-        {
-          "stage": "sitemap-child",
-          "url": "https://appdevelopermagazine.com/sitemap.xml?yyyy=2026&mm=11&dd=19",
-          "outcome": "empty",
-          "status_code": 200,
-          "final_url": "https://appdevelopermagazine.com/sitemap.xml?yyyy=2026&mm=11&dd=19",
-          "content_type": "application/xml",
-          "item_count": 0,
-          "error": null
-        },
-        {
-          "stage": "sitemap-child",
-          "url": "https://appdevelopermagazine.com/sitemap.xml?yyyy=2026&mm=11&dd=14",
-          "outcome": "ok",
-          "status_code": 200,
-          "final_url": "https://appdevelopermagazine.com/sitemap.xml?yyyy=2026&mm=11&dd=14",
-          "content_type": "application/xml",
-          "item_count": 1,
-          "error": null
-        },
-        {
-          "stage": "article-enrich",
-          "url": "https://appdevelopermagazine.com/news",
-          "outcome": "ok",
-          "status_code": 200,
-          "final_url": "https://appdevelopermagazine.com/news",
-          "content_type": "text/html",
-          "item_count": 1,
-          "error": null
-        },
-        {
-          "stage": "article-enrich",
-          "url": "https://appdevelopermagazine.com/authors-and-contributors",
-          "outcome": "ok",
-          "status_code": 200,
-          "final_url": "https://appdevelopermagazine.com/authors-and-contributors",
-          "content_type": "text/html",
-          "item_count": 1,
-          "error": null
-        },
-        {
-          "stage": "article-enrich",
-          "url": "https://appdevelopermagazine.com/contact-us/",
-          "outcome": "error",
-          "status_code": null,
-          "final_url": null,
-          "content_type": null,
-          "item_count": null,
-          "error": "ConnectionError: HTTPSConnectionPool(host='appdevelopermagazine.com', port=443): Max retries exceeded with url: /contact-us/ (Caused by NewConnectionError(\"HTTPSConnection(host='appdevelopermagazine.com', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))"
-        },
-        {
-          "stage": "article-enrich",
-          "url": "https://appdevelopermagazine.com/latest-survey/",
-          "outcome": "error",
-          "status_code": null,
-          "final_url": null,
-          "content_type": null,
-          "item_count": null,
-          "error": "ConnectionError: HTTPSConnectionPool(host='appdevelopermagazine.com', port=443): Max retries exceeded with url: /latest-survey/ (Caused by NewConnectionError(\"HTTPSConnection(host='appdevelopermagazine.com', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))"
-        },
-        {
-          "stage": "article-enrich",
-          "url": "https://appdevelopermagazine.com/page/126/about",
-          "outcome": "error",
-          "status_code": null,
-          "final_url": null,
-          "content_type": null,
-          "item_count": null,
-          "error": "ConnectionError: HTTPSConnectionPool(host='appdevelopermagazine.com', port=443): Max retries exceeded with url: /page/126/about (Caused by NewConnectionError(\"HTTPSConnection(host='appdevelopermagazine.com', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))"
-        },
-        {
-          "stage": "article-enrich",
-          "url": "https://appdevelopermagazine.com/advertise-with-us",
-          "outcome": "error",
-          "status_code": null,
-          "final_url": null,
-          "content_type": null,
-          "item_count": null,
-          "error": "ConnectionError: HTTPSConnectionPool(host='appdevelopermagazine.com', port=443): Max retries exceeded with url: /advertise-with-us (Caused by NewConnectionError(\"HTTPSConnection(host='appdevelopermagazine.com', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))"
-        },
-        {
-          "stage": "article-enrich",
-          "url": "https://appdevelopermagazine.com/app",
-          "outcome": "ok",
-          "status_code": 200,
-          "final_url": "https://appdevelopermagazine.com/app",
-          "content_type": "text/html",
-          "item_count": 1,
-          "error": null
-        },
-        {
-          "stage": "article-enrich",
-          "url": "https://appdevelopermagazine.com/augmented-reality",
-          "outcome": "ok",
-          "status_code": 200,
-          "final_url": "https://appdevelopermagazine.com/augmented-reality",
-          "content_type": "text/html",
-          "item_count": 1,
-          "error": null
-        },
-        {
-          "stage": "article-enrich",
-          "url": "https://appdevelopermagazine.com/artificial-intelligence",
-          "outcome": "ok",
-          "status_code": 200,
-          "final_url": "https://appdevelopermagazine.com/artificial-intelligence",
-          "content_type": "text/html",
-          "item_count": 1,
-          "error": null
-        },
-        {
-          "stage": "article-enrich",
-          "url": "https://appdevelopermagazine.com/tizen",
-          "outcome": "ok",
-          "status_code": 200,
-          "final_url": "https://appdevelopermagazine.com/tizen",
-          "content_type": "text/html",
-          "item_count": 1,
-          "error": null
-        },
-        {
-          "stage": "article-enrich",
-          "url": "https://appdevelopermagazine.com/ios",
-          "outcome": "ok",
-          "status_code": 200,
-          "final_url": "https://appdevelopermagazine.com/ios",
-          "content_type": "text/html",
-          "item_count": 1,
-          "error": null
-        },
-        {
-          "stage": "article-enrich",
-          "url": "https://appdevelopermagazine.com/apps",
-          "outcome": "ok",
-          "status_code": 200,
-          "final_url": "https://appdevelopermagazine.com/apps",
-          "content_type": "text/html",
-          "item_count": 1,
-          "error": null
         }
       ],
-      "rejection_summary": {},
-      "rejection_examples": {},
+      "rejection_summary": {
+        "too_old": 12
+      },
+      "rejection_examples": {
+        "too_old": [
+          "https://appdevelopermagazine.com/Google-Play-settlement-claims-open-for-UK-app-developers",
+          "https://appdevelopermagazine.com/Turkey-Plucker-adds-multiplayer-for-Thanksgiving-family-game-night",
+          "https://appdevelopermagazine.com/Risk-Factors-Identified-in-ongoing-study-of-Gemini-and-Grok"
+        ]
+      },
       "manual_check": null
     },
     {
       "source_id": "app2top-ru",
       "source_name": "App2Top",
       "status": "ok",
-      "checked_at": "2026-12-03T06:38:56Z",
+      "checked_at": "2026-12-04T06:28:26Z",
       "method": "feed",
       "fetched_count": 50,
-      "accepted_count": 45,
+      "accepted_count": 46,
       "new_count": 9,
-      "elapsed_ms": 3313,
+      "elapsed_ms": 3038,
       "error": null,
       "failure_kind": null,
       "discovered_feeds": [
@@ -398,13 +154,13 @@
         }
       ],
       "rejection_summary": {
-        "too_old": 5
+        "too_old": 4
       },
       "rejection_examples": {
         "too_old": [
-          "https://app2top.ru/news/analitika-konsoli-vryad-li-podesheveyut-ran-she-2028-go-245846.html",
-          "https://app2top.ru/news/smi-rukovodstvo-ubisoft-prodavlivaet-ispol-zovanii-ii-v-razrabotke-igr-no-ne-vse-e-tomu-rady-245843.html",
-          "https://app2top.ru/analytics/kolichestvo-kartochny-h-igr-v-steam-rastet-pochti-na-50-v-god-no-naskol-ko-konkurentosposobnoj-ostaetsya-e-ta-nisha-245815.html"
+          "https://app2top.ru/news/sotrudniki-rockstar-games-ne-podderzhali-ideyu-sozdat-v-kompanii-profsoyuz-245888.html",
+          "https://app2top.ru/razy-skivaetsya-investor-izdatel/avtor-the-iron-jest-ishhet-50-ty-syach-dollarov-na-vy-hod-igry-v-rannij-dostup-245874.html",
+          "https://app2top.ru/news/smi-studiya-veteranov-lesty-ne-nashla-finansirovanie-chast-komandy-teper-rabotaet-s-game-art-pioneers-245882.html"
         ]
       },
       "manual_check": null
@@ -413,12 +169,12 @@
       "source_id": "appfigures-com",
       "source_name": "Appfigures",
       "status": "warning",
-      "checked_at": "2026-12-03T06:39:31Z",
+      "checked_at": "2026-12-04T06:28:59Z",
       "method": "none",
       "fetched_count": 0,
       "accepted_count": 0,
       "new_count": 0,
-      "elapsed_ms": 1307,
+      "elapsed_ms": 1979,
       "error": "No accepted recent dated articles",
       "failure_kind": "blocked",
       "discovered_feeds": [],
@@ -530,12 +286,12 @@
       "source_id": "appmagic-rocks",
       "source_name": "AppMagic Blog",
       "status": "ok",
-      "checked_at": "2026-12-03T06:39:08Z",
+      "checked_at": "2026-12-04T06:28:38Z",
       "method": "sitemap",
       "fetched_count": 12,
-      "accepted_count": 12,
+      "accepted_count": 1,
       "new_count": 0,
-      "elapsed_ms": 4681,
+      "elapsed_ms": 9577,
       "error": null,
       "failure_kind": null,
       "discovered_feeds": [
@@ -661,139 +417,147 @@
         },
         {
           "stage": "article-enrich",
-          "url": "https://appmagic.rocks/articles/how-metrics-work",
+          "url": "https://appmagic.rocks/blog/how-to-pivot-mobile-game",
           "outcome": "ok",
           "status_code": 200,
-          "final_url": "https://appmagic.rocks/articles/how-metrics-work",
+          "final_url": "https://appmagic.rocks/blog/how-to-pivot-mobile-game",
           "content_type": "text/html",
           "item_count": 1,
           "error": null
         },
         {
           "stage": "article-enrich",
-          "url": "https://appmagic.rocks/research/research-tools",
+          "url": "https://appmagic.rocks/blog/little-farm-story",
           "outcome": "ok",
           "status_code": 200,
-          "final_url": "https://appmagic.rocks/research/research-tools",
+          "final_url": "https://appmagic.rocks/blog/little-farm-story",
           "content_type": "text/html",
           "item_count": 1,
           "error": null
         },
         {
           "stage": "article-enrich",
-          "url": "https://appmagic.rocks/research/report-categories",
+          "url": "https://appmagic.rocks/blog/ClashRoyale-Comeback",
           "outcome": "ok",
           "status_code": 200,
-          "final_url": "https://appmagic.rocks/research/report-categories",
+          "final_url": "https://appmagic.rocks/blog/ClashRoyale-Comeback",
           "content_type": "text/html",
           "item_count": 1,
           "error": null
         },
         {
           "stage": "article-enrich",
-          "url": "https://appmagic.rocks/tool-descriptions/gender-split",
+          "url": "https://appmagic.rocks/blog/fifa-effect-on-mobile-apps",
           "outcome": "ok",
           "status_code": 200,
-          "final_url": "https://appmagic.rocks/tool-descriptions/gender-split",
+          "final_url": "https://appmagic.rocks/blog/fifa-effect-on-mobile-apps",
           "content_type": "text/html",
           "item_count": 1,
           "error": null
         },
         {
           "stage": "article-enrich",
-          "url": "https://appmagic.rocks/tool-descriptions/update-for-free-access",
+          "url": "https://appmagic.rocks/blog/our-metrics-for-mobile",
           "outcome": "ok",
           "status_code": 200,
-          "final_url": "https://appmagic.rocks/tool-descriptions/update-for-free-access",
+          "final_url": "https://appmagic.rocks/blog/our-metrics-for-mobile",
           "content_type": "text/html",
           "item_count": 1,
           "error": null
         },
         {
           "stage": "article-enrich",
-          "url": "https://appmagic.rocks/research/monetization-report-2025",
+          "url": "https://appmagic.rocks/blog/merge-mansion-reclaiming-top-spot",
           "outcome": "ok",
           "status_code": 200,
-          "final_url": "https://appmagic.rocks/research/monetization-report-2025",
+          "final_url": "https://appmagic.rocks/blog/merge-mansion-reclaiming-top-spot",
           "content_type": "text/html",
           "item_count": 1,
           "error": null
         },
         {
           "stage": "article-enrich",
-          "url": "https://appmagic.rocks/steam/d+",
+          "url": "https://appmagic.rocks/blog/top-events-july-2024",
           "outcome": "ok",
           "status_code": 200,
-          "final_url": "https://appmagic.rocks/steam/d+",
+          "final_url": "https://appmagic.rocks/blog/top-events-july-2024",
           "content_type": "text/html",
           "item_count": 1,
           "error": null
         },
         {
           "stage": "article-enrich",
-          "url": "https://appmagic.rocks/articles/how-appmagic-collects-your-data",
+          "url": "https://appmagic.rocks/blog/dream-games-3-billion",
           "outcome": "ok",
           "status_code": 200,
-          "final_url": "https://appmagic.rocks/articles/how-appmagic-collects-your-data",
+          "final_url": "https://appmagic.rocks/blog/dream-games-3-billion",
           "content_type": "text/html",
           "item_count": 1,
           "error": null
         },
         {
           "stage": "article-enrich",
-          "url": "https://appmagic.rocks/tool-descriptions/dau-mau",
+          "url": "https://appmagic.rocks/blog/net-ease",
           "outcome": "ok",
           "status_code": 200,
-          "final_url": "https://appmagic.rocks/tool-descriptions/dau-mau",
+          "final_url": "https://appmagic.rocks/blog/net-ease",
           "content_type": "text/html",
           "item_count": 1,
           "error": null
         },
         {
           "stage": "article-enrich",
-          "url": "https://appmagic.rocks/tool-descriptions/semantic-core",
+          "url": "https://appmagic.rocks/blog/match-factory-peak-games",
           "outcome": "ok",
           "status_code": 200,
-          "final_url": "https://appmagic.rocks/tool-descriptions/semantic-core",
+          "final_url": "https://appmagic.rocks/blog/match-factory-peak-games",
           "content_type": "text/html",
           "item_count": 1,
           "error": null
         },
         {
           "stage": "article-enrich",
-          "url": "https://appmagic.rocks/pricing",
+          "url": "https://appmagic.rocks/blog/retro-bowl-retro-goal",
           "outcome": "ok",
           "status_code": 200,
-          "final_url": "https://appmagic.rocks/pricing",
+          "final_url": "https://appmagic.rocks/blog/retro-bowl-retro-goal",
           "content_type": "text/html",
           "item_count": 1,
           "error": null
         },
         {
           "stage": "article-enrich",
-          "url": "https://appmagic.rocks/notifications/new-apps",
+          "url": "https://appmagic.rocks/blog/our-metrics-for-mobile",
           "outcome": "ok",
           "status_code": 200,
-          "final_url": "https://appmagic.rocks/notifications/new-apps",
+          "final_url": "https://appmagic.rocks/blog/our-metrics-for-mobile",
           "content_type": "text/html",
           "item_count": 1,
           "error": null
         }
       ],
-      "rejection_summary": {},
-      "rejection_examples": {},
+      "rejection_summary": {
+        "too_old": 11
+      },
+      "rejection_examples": {
+        "too_old": [
+          "https://appmagic.rocks/blog/how-to-pivot-mobile-game",
+          "https://appmagic.rocks/blog/little-farm-story",
+          "https://appmagic.rocks/blog/ClashRoyale-Comeback"
+        ]
+      },
       "manual_check": null
     },
     {
       "source_id": "appodeal-com",
       "source_name": "Appodeal",
       "status": "warning",
-      "checked_at": "2026-12-03T06:39:32Z",
+      "checked_at": "2026-12-04T06:28:59Z",
       "method": "none",
       "fetched_count": 0,
       "accepted_count": 0,
       "new_count": 0,
-      "elapsed_ms": 4167,
+      "elapsed_ms": 5612,
       "error": "No accepted recent dated articles",
       "failure_kind": "no_recent_articles",
       "discovered_feeds": [
@@ -932,12 +696,12 @@
       "source_id": "appquantum-com",
       "source_name": "AppQuantum",
       "status": "warning",
-      "checked_at": "2026-12-03T06:39:17Z",
+      "checked_at": "2026-12-04T06:28:47Z",
       "method": "none",
       "fetched_count": 0,
       "accepted_count": 0,
       "new_count": 0,
-      "elapsed_ms": 1380,
+      "elapsed_ms": 2360,
       "error": "No accepted recent dated articles",
       "failure_kind": "no_articles_found",
       "discovered_feeds": [],
@@ -1049,12 +813,12 @@
       "source_id": "hybridcasual-appquantum-com",
       "source_name": "AppQuantum Hybrid Casual",
       "status": "warning",
-      "checked_at": "2026-12-03T06:39:30Z",
+      "checked_at": "2026-12-04T06:28:57Z",
       "method": "none",
       "fetched_count": 0,
       "accepted_count": 0,
       "new_count": 0,
-      "elapsed_ms": 996,
+      "elapsed_ms": 1741,
       "error": "No accepted recent dated articles",
       "failure_kind": "blocked",
       "discovered_feeds": [],
@@ -1156,12 +920,12 @@
       "source_id": "appsflyer-com",
       "source_name": "AppsFlyer",
       "status": "warning",
-      "checked_at": "2026-12-03T06:39:33Z",
+      "checked_at": "2026-12-04T06:29:00Z",
       "method": "feed-common",
       "fetched_count": 10,
       "accepted_count": 0,
       "new_count": 0,
-      "elapsed_ms": 581,
+      "elapsed_ms": 698,
       "error": "No accepted recent dated articles",
       "failure_kind": "no_recent_articles",
       "discovered_feeds": [
@@ -1206,12 +970,12 @@
       "source_id": "apptica-com",
       "source_name": "Apptica",
       "status": "warning",
-      "checked_at": "2026-12-03T06:39:22Z",
+      "checked_at": "2026-12-04T06:28:50Z",
       "method": "none",
       "fetched_count": 0,
       "accepted_count": 0,
       "new_count": 0,
-      "elapsed_ms": 5218,
+      "elapsed_ms": 5913,
       "error": "No accepted recent dated articles",
       "failure_kind": "no_recent_articles",
       "discovered_feeds": [
@@ -1343,15 +1107,15 @@
     {
       "source_id": "azurgames-com",
       "source_name": "Azur Games Blog",
-      "status": "ok",
-      "checked_at": "2026-12-03T06:39:09Z",
+      "status": "warning",
+      "checked_at": "2026-12-04T06:28:39Z",
       "method": "feed-common",
       "fetched_count": 9,
-      "accepted_count": 1,
+      "accepted_count": 0,
       "new_count": 0,
-      "elapsed_ms": 1655,
-      "error": null,
-      "failure_kind": null,
+      "elapsed_ms": 2248,
+      "error": "No accepted recent dated articles",
+      "failure_kind": "no_recent_articles",
       "discovered_feeds": [
         "https://azurgames.com/feed/"
       ],
@@ -1379,13 +1143,13 @@
         }
       ],
       "rejection_summary": {
-        "too_old": 8
+        "too_old": 9
       },
       "rejection_examples": {
         "too_old": [
+          "https://azurgames.com/blog/working-with-color-palettes-when-prototyping-and-creating-elemental-vfx",
           "https://azurgames.com/blog/creating-magical-vfx-for-midcore-games-using-curves-and-shapes",
-          "https://azurgames.com/blog/lessons-from-integrating-llms-into-an-analytics-pipeline",
-          "https://azurgames.com/blog/how-we-integrated-llms-and-an-mcp-server-into-our-analytics-workflow"
+          "https://azurgames.com/blog/lessons-from-integrating-llms-into-an-analytics-pipeline"
         ]
       },
       "manual_check": null
@@ -1394,12 +1158,12 @@
       "source_id": "blockchaingamer-biz",
       "source_name": "BlockchainGamer.biz",
       "status": "ok",
-      "checked_at": "2026-12-03T06:39:00Z",
+      "checked_at": "2026-12-04T06:28:30Z",
       "method": "feed",
       "fetched_count": 10,
       "accepted_count": 7,
       "new_count": 1,
-      "elapsed_ms": 804,
+      "elapsed_ms": 466,
       "error": null,
       "failure_kind": null,
       "discovered_feeds": [
@@ -1434,9 +1198,9 @@
       },
       "rejection_examples": {
         "too_old": [
+          "https://blockchaingamer.biz/news/43270/far-world-nft-plan-android-launch",
           "https://blockchaingamer.biz/news/43267/pixels-resets-economy",
-          "https://blockchaingamer.biz/news/43263/eve-frontier-cycle-8-preview-modular-ships-deeper-mining",
-          "https://blockchaingamer.biz/news/43260/ronin-first-governance-vote-rgp-1-backs-177000-treasury-plan"
+          "https://blockchaingamer.biz/news/43263/eve-frontier-cycle-8-preview-modular-ships-deeper-mining"
         ]
       },
       "manual_check": null
@@ -1445,12 +1209,12 @@
       "source_id": "businessofapps-com",
       "source_name": "Business of Apps",
       "status": "warning",
-      "checked_at": "2026-12-03T06:38:58Z",
+      "checked_at": "2026-12-04T06:28:28Z",
       "method": "none",
       "fetched_count": 0,
       "accepted_count": 0,
       "new_count": 0,
-      "elapsed_ms": 294,
+      "elapsed_ms": 367,
       "error": "No accepted recent dated articles",
       "failure_kind": "blocked",
       "discovered_feeds": [],
@@ -1552,12 +1316,12 @@
       "source_id": "citybiz-co",
       "source_name": "citybiz",
       "status": "ok",
-      "checked_at": "2026-12-03T06:39:04Z",
+      "checked_at": "2026-12-04T06:28:34Z",
       "method": "feed",
       "fetched_count": 10,
       "accepted_count": 10,
       "new_count": 10,
-      "elapsed_ms": 286,
+      "elapsed_ms": 2056,
       "error": null,
       "failure_kind": null,
       "discovered_feeds": [
@@ -1595,12 +1359,12 @@
       "source_id": "crazylabs-com",
       "source_name": "CrazyLabs",
       "status": "warning",
-      "checked_at": "2026-12-03T06:39:15Z",
+      "checked_at": "2026-12-04T06:28:44Z",
       "method": "none",
       "fetched_count": 0,
       "accepted_count": 0,
       "new_count": 0,
-      "elapsed_ms": 2358,
+      "elapsed_ms": 3167,
       "error": "No accepted recent dated articles",
       "failure_kind": "no_recent_articles",
       "discovered_feeds": [],
@@ -1707,12 +1471,12 @@
       "source_id": "calcalistech-com",
       "source_name": "CTech",
       "status": "ok",
-      "checked_at": "2026-12-03T06:39:01Z",
+      "checked_at": "2026-12-04T06:28:30Z",
       "method": "sitemap",
       "fetched_count": 12,
-      "accepted_count": 12,
-      "new_count": 12,
-      "elapsed_ms": 20610,
+      "accepted_count": 8,
+      "new_count": 6,
+      "elapsed_ms": 41219,
       "error": null,
       "failure_kind": null,
       "discovered_feeds": [],
@@ -1813,7 +1577,7 @@
           "status_code": 200,
           "final_url": "https://www.calcalist.co.il/api/google_site_map/2-3-4-5-6-7-9-13-14-18-5144",
           "content_type": "application/xml",
-          "item_count": 129,
+          "item_count": 122,
           "error": null
         },
         {
@@ -1893,7 +1657,7 @@
           "status_code": 200,
           "final_url": "https://www.calcalist.co.il/api/google_site_map_by_period/0/7",
           "content_type": "application/xml",
-          "item_count": 415,
+          "item_count": 441,
           "error": null
         },
         {
@@ -1983,55 +1747,35 @@
           "status_code": 200,
           "final_url": "https://www.calcalist.co.il/api/google_site_map_image",
           "content_type": "application/xml",
-          "item_count": 1120,
+          "item_count": 1128,
           "error": null
         },
         {
           "stage": "article-enrich",
-          "url": "https://www.calcalist.co.il/market/article/90x9dqhx3",
+          "url": "https://www.calcalist.co.il/calcalistech/article/r1b700srkql",
           "outcome": "ok",
           "status_code": 200,
-          "final_url": "https://www.calcalist.co.il/market/article/90x9dqhx3",
+          "final_url": "https://www.calcalist.co.il/calcalistech/article/r1b700srkql",
           "content_type": "text/html",
           "item_count": 1,
           "error": null
         },
         {
           "stage": "article-enrich",
-          "url": "https://www.calcalist.co.il/market/article/b11wbtrkxx",
+          "url": "https://www.calcalist.co.il/calcalistech/article/s17kapjxxe",
           "outcome": "ok",
           "status_code": 200,
-          "final_url": "https://www.calcalist.co.il/market/article/b11wbtrkxx",
+          "final_url": "https://www.calcalist.co.il/calcalistech/article/s17kapjxxe",
           "content_type": "text/html",
           "item_count": 1,
           "error": null
         },
         {
           "stage": "article-enrich",
-          "url": "https://www.calcalist.co.il/market/article/r5jedwqvc",
+          "url": "https://www.calcalist.co.il/local_news/article/hyswe1ygql",
           "outcome": "ok",
           "status_code": 200,
-          "final_url": "https://www.calcalist.co.il/market/article/r5jedwqvc",
-          "content_type": "text/html",
-          "item_count": 1,
-          "error": null
-        },
-        {
-          "stage": "article-enrich",
-          "url": "https://www.calcalist.co.il/shopping/article/rjvzoeakmg",
-          "outcome": "ok",
-          "status_code": 200,
-          "final_url": "https://www.calcalist.co.il/shopping/article/rjvzoeakmg",
-          "content_type": "text/html",
-          "item_count": 1,
-          "error": null
-        },
-        {
-          "stage": "article-enrich",
-          "url": "https://www.calcalist.co.il/market/article/e2pmm05pn",
-          "outcome": "ok",
-          "status_code": 200,
-          "final_url": "https://www.calcalist.co.il/market/article/e2pmm05pn",
+          "final_url": "https://www.calcalist.co.il/local_news/article/hyswe1ygql",
           "content_type": "text/html",
           "item_count": 1,
           "error": null
@@ -2048,36 +1792,6 @@
         },
         {
           "stage": "article-enrich",
-          "url": "https://www.calcalist.co.il/style",
-          "outcome": "ok",
-          "status_code": 200,
-          "final_url": "https://www.calcalist.co.il/style",
-          "content_type": "text/html",
-          "item_count": 1,
-          "error": null
-        },
-        {
-          "stage": "article-enrich",
-          "url": "https://www.calcalist.co.il/calcalistech",
-          "outcome": "ok",
-          "status_code": 200,
-          "final_url": "https://www.calcalist.co.il/calcalistech",
-          "content_type": "text/html",
-          "item_count": 1,
-          "error": null
-        },
-        {
-          "stage": "article-enrich",
-          "url": "https://www.calcalist.co.il/shopping",
-          "outcome": "ok",
-          "status_code": 200,
-          "final_url": "https://www.calcalist.co.il/shopping",
-          "content_type": "text/html",
-          "item_count": 1,
-          "error": null
-        },
-        {
-          "stage": "article-enrich",
           "url": "https://www.calcalist.co.il/home/0,7340,L-8,00.html",
           "outcome": "ok",
           "status_code": 200,
@@ -2088,39 +1802,97 @@
         },
         {
           "stage": "article-enrich",
-          "url": "https://www.calcalist.co.il/local_news",
+          "url": "https://www.calcalist.co.il/local_news/car",
           "outcome": "ok",
           "status_code": 200,
-          "final_url": "https://www.calcalist.co.il/local_news",
+          "final_url": "https://www.calcalist.co.il/local_news/car",
           "content_type": "text/html",
           "item_count": 1,
           "error": null
         },
         {
           "stage": "article-enrich",
-          "url": "https://www.calcalist.co.il/local_news/category/3772",
+          "url": "https://www.calcalist.co.il/local_news/article/0wnj54myn",
           "outcome": "ok",
           "status_code": 200,
-          "final_url": "https://www.calcalist.co.il/local_news/category/3772",
+          "final_url": "https://www.calcalist.co.il/local_news/article/0wnj54myn",
+          "content_type": "text/html",
+          "item_count": 1,
+          "error": null
+        },
+        {
+          "stage": "article-enrich",
+          "url": "https://www.calcalist.co.il/market/article/ujgqx27j0",
+          "outcome": "ok",
+          "status_code": 200,
+          "final_url": "https://www.calcalist.co.il/market/article/ujgqx27j0",
+          "content_type": "text/html",
+          "item_count": 1,
+          "error": null
+        },
+        {
+          "stage": "article-enrich",
+          "url": "https://www.calcalist.co.il/local_news/article/hjz465byxx",
+          "outcome": "ok",
+          "status_code": 200,
+          "final_url": "https://www.calcalist.co.il/local_news/article/hjz465byxx",
+          "content_type": "text/html",
+          "item_count": 1,
+          "error": null
+        },
+        {
+          "stage": "article-enrich",
+          "url": "https://www.calcalist.co.il/article/bk6p8qvk7g",
+          "outcome": "ok",
+          "status_code": 200,
+          "final_url": "https://www.calcalist.co.il/article/bk6p8qvk7g",
+          "content_type": "text/html",
+          "item_count": 1,
+          "error": null
+        },
+        {
+          "stage": "article-enrich",
+          "url": "https://www.calcalist.co.il/local_news/article/b1y6j501qx",
+          "outcome": "ok",
+          "status_code": 200,
+          "final_url": "https://www.calcalist.co.il/local_news/article/b1y6j501qx",
+          "content_type": "text/html",
+          "item_count": 1,
+          "error": null
+        },
+        {
+          "stage": "article-enrich",
+          "url": "https://www.calcalist.co.il/local_news/article/rydx8ocyqg",
+          "outcome": "ok",
+          "status_code": 200,
+          "final_url": "https://www.calcalist.co.il/local_news/article/rydx8ocyqg",
           "content_type": "text/html",
           "item_count": 1,
           "error": null
         }
       ],
-      "rejection_summary": {},
-      "rejection_examples": {},
+      "rejection_summary": {
+        "too_old": 4
+      },
+      "rejection_examples": {
+        "too_old": [
+          "https://calcalist.co.il/local_news/article/0wnj54myn",
+          "https://calcalist.co.il/market/article/ujgqx27j0",
+          "https://calcalist.co.il/local_news/article/hjz465byxx"
+        ]
+      },
       "manual_check": null
     },
     {
       "source_id": "data-ai",
       "source_name": "data.ai",
       "status": "warning",
-      "checked_at": "2026-12-03T06:39:29Z",
+      "checked_at": "2026-12-04T06:28:57Z",
       "method": "none",
       "fetched_count": 0,
       "accepted_count": 0,
       "new_count": 0,
-      "elapsed_ms": 998,
+      "elapsed_ms": 2689,
       "error": "No accepted recent dated articles",
       "failure_kind": "no_recent_articles",
       "discovered_feeds": [
@@ -2286,12 +2058,12 @@
       "source_id": "deconstructoroffun-com",
       "source_name": "Deconstructor of Fun",
       "status": "ok",
-      "checked_at": "2026-12-03T06:38:54Z",
+      "checked_at": "2026-12-04T06:28:23Z",
       "method": "sitemap",
-      "fetched_count": 3,
+      "fetched_count": 5,
       "accepted_count": 3,
       "new_count": 0,
-      "elapsed_ms": 1387,
+      "elapsed_ms": 2455,
       "error": null,
       "failure_kind": null,
       "discovered_feeds": [],
@@ -2418,22 +2190,49 @@
           "content_type": "text/html",
           "item_count": 1,
           "error": null
+        },
+        {
+          "stage": "article-enrich",
+          "url": "https://www.deconstructoroffun.com/blog/cube-land-how-rotatelab-built-a-hit-from-gaziantep",
+          "outcome": "ok",
+          "status_code": 200,
+          "final_url": "https://www.deconstructoroffun.com/blog/cube-land-how-rotatelab-built-a-hit-from-gaziantep",
+          "content_type": "text/html",
+          "item_count": 1,
+          "error": null
+        },
+        {
+          "stage": "article-enrich",
+          "url": "https://www.deconstructoroffun.com/blog/zynga-founder-mark-pincus-why-your-favourite-ideas-are-almost-always-wrong",
+          "outcome": "ok",
+          "status_code": 200,
+          "final_url": "https://www.deconstructoroffun.com/blog/zynga-founder-mark-pincus-why-your-favourite-ideas-are-almost-always-wrong",
+          "content_type": "text/html",
+          "item_count": 1,
+          "error": null
         }
       ],
-      "rejection_summary": {},
-      "rejection_examples": {},
+      "rejection_summary": {
+        "too_old": 2
+      },
+      "rejection_examples": {
+        "too_old": [
+          "https://deconstructoroffun.com/blog/cube-land-how-rotatelab-built-a-hit-from-gaziantep",
+          "https://deconstructoroffun.com/blog/zynga-founder-mark-pincus-why-your-favourite-ideas-are-almost-always-wrong"
+        ]
+      },
       "manual_check": null
     },
     {
       "source_id": "dev-by",
       "source_name": "dev.by",
       "status": "ok",
-      "checked_at": "2026-12-03T06:38:59Z",
+      "checked_at": "2026-12-04T06:28:29Z",
       "method": "feed-common",
       "fetched_count": 30,
       "accepted_count": 30,
-      "new_count": 18,
-      "elapsed_ms": 3532,
+      "new_count": 20,
+      "elapsed_ms": 4144,
       "error": null,
       "failure_kind": null,
       "discovered_feeds": [
@@ -2481,12 +2280,12 @@
       "source_id": "devby-io",
       "source_name": "dev.by / devby.io",
       "status": "ok",
-      "checked_at": "2026-12-03T06:39:04Z",
+      "checked_at": "2026-12-04T06:28:34Z",
       "method": "feed-common",
       "fetched_count": 30,
       "accepted_count": 30,
-      "new_count": 18,
-      "elapsed_ms": 3223,
+      "new_count": 20,
+      "elapsed_ms": 3407,
       "error": null,
       "failure_kind": null,
       "discovered_feeds": [
@@ -2534,12 +2333,12 @@
       "source_id": "dtf-ru",
       "source_name": "DTF",
       "status": "ok",
-      "checked_at": "2026-12-03T06:38:58Z",
+      "checked_at": "2026-12-04T06:28:28Z",
       "method": "feed-common",
       "fetched_count": 12,
       "accepted_count": 12,
       "new_count": 12,
-      "elapsed_ms": 1740,
+      "elapsed_ms": 2022,
       "error": null,
       "failure_kind": null,
       "discovered_feeds": [
@@ -2586,12 +2385,12 @@
       "source_id": "playducky-com",
       "source_name": "Ducky",
       "status": "warning",
-      "checked_at": "2026-12-03T06:39:33Z",
+      "checked_at": "2026-12-04T06:29:00Z",
       "method": "none",
       "fetched_count": 0,
       "accepted_count": 0,
       "new_count": 0,
-      "elapsed_ms": 733,
+      "elapsed_ms": 1931,
       "error": "No accepted recent dated articles",
       "failure_kind": "no_recent_articles",
       "discovered_feeds": [],
@@ -2698,119 +2497,62 @@
       "source_id": "elitegamedevelopers-substack-com",
       "source_name": "Elite Game Developers",
       "status": "warning",
-      "checked_at": "2026-12-03T06:38:54Z",
-      "method": "none",
-      "fetched_count": 0,
+      "checked_at": "2026-12-04T06:28:23Z",
+      "method": "feed",
+      "fetched_count": 20,
       "accepted_count": 0,
       "new_count": 0,
-      "elapsed_ms": 472,
+      "elapsed_ms": 278,
       "error": "No accepted recent dated articles",
-      "failure_kind": "blocked",
-      "discovered_feeds": [],
-      "discovered_sitemaps": [
-        "https://elitegamedevelopers.substack.com/sitemap.xml"
+      "failure_kind": "no_recent_articles",
+      "discovered_feeds": [
+        "https://elitegamedevelopers.substack.com/feed"
       ],
+      "discovered_sitemaps": [],
       "attempts": [
         {
           "stage": "homepage",
           "url": "https://elitegamedevelopers.substack.com/",
-          "outcome": "error",
-          "status_code": null,
-          "final_url": null,
-          "content_type": null,
+          "outcome": "ok",
+          "status_code": 200,
+          "final_url": "https://elitegamedevelopers.substack.com/",
+          "content_type": "text/html",
           "item_count": null,
-          "error": "HTTPError: 403 Client Error: Forbidden for url: https://elitegamedevelopers.substack.com/"
+          "error": null
         },
         {
-          "stage": "feed-common",
+          "stage": "feed-discovered",
           "url": "https://elitegamedevelopers.substack.com/feed",
-          "outcome": "error",
-          "status_code": null,
-          "final_url": null,
-          "content_type": null,
-          "item_count": null,
-          "error": "HTTPError: 403 Client Error: Forbidden for url: https://elitegamedevelopers.substack.com/feed"
-        },
-        {
-          "stage": "feed-common",
-          "url": "https://elitegamedevelopers.substack.com/rss",
-          "outcome": "error",
-          "status_code": null,
-          "final_url": null,
-          "content_type": null,
-          "item_count": null,
-          "error": "HTTPError: 403 Client Error: Forbidden for url: https://elitegamedevelopers.substack.com/rss"
-        },
-        {
-          "stage": "feed-common",
-          "url": "https://elitegamedevelopers.substack.com/rss.xml",
-          "outcome": "error",
-          "status_code": null,
-          "final_url": null,
-          "content_type": null,
-          "item_count": null,
-          "error": "HTTPError: 403 Client Error: Forbidden for url: https://elitegamedevelopers.substack.com/rss.xml"
-        },
-        {
-          "stage": "feed-common",
-          "url": "https://elitegamedevelopers.substack.com/feed.xml",
-          "outcome": "error",
-          "status_code": null,
-          "final_url": null,
-          "content_type": null,
-          "item_count": null,
-          "error": "HTTPError: 403 Client Error: Forbidden for url: https://elitegamedevelopers.substack.com/feed.xml"
-        },
-        {
-          "stage": "feed-common",
-          "url": "https://elitegamedevelopers.substack.com/atom.xml",
-          "outcome": "error",
-          "status_code": null,
-          "final_url": null,
-          "content_type": null,
-          "item_count": null,
-          "error": "HTTPError: 403 Client Error: Forbidden for url: https://elitegamedevelopers.substack.com/atom.xml"
-        },
-        {
-          "stage": "robots",
-          "url": "https://elitegamedevelopers.substack.com/robots.txt",
-          "outcome": "error",
-          "status_code": null,
-          "final_url": null,
-          "content_type": null,
-          "item_count": null,
-          "error": "HTTPError: 403 Client Error: Forbidden for url: https://elitegamedevelopers.substack.com/robots.txt"
-        },
-        {
-          "stage": "sitemap",
-          "url": "https://elitegamedevelopers.substack.com/sitemap.xml",
-          "outcome": "error",
-          "status_code": null,
-          "final_url": null,
-          "content_type": null,
-          "item_count": null,
-          "error": "HTTPError: 403 Client Error: Forbidden for url: https://elitegamedevelopers.substack.com/sitemap.xml"
+          "outcome": "ok",
+          "status_code": 200,
+          "final_url": "https://elitegamedevelopers.substack.com/feed",
+          "content_type": "application/xml",
+          "item_count": 20,
+          "error": null
         }
       ],
-      "rejection_summary": {},
-      "rejection_examples": {},
-      "manual_check": {
-        "priority": "medium",
-        "reason": "blocked_on_github_runner",
-        "url": "https://elitegamedevelopers.substack.com/",
-        "instruction": "Проверить URL в обычном браузере. Если открывается, найти официальный RSS или подтвердить необходимость внешнего RSS-прокси."
-      }
+      "rejection_summary": {
+        "too_old": 20
+      },
+      "rejection_examples": {
+        "too_old": [
+          "https://elitegamedevelopers.substack.com/p/8-things-i-believe-about-starting",
+          "https://elitegamedevelopers.substack.com/p/3-things-that-didnt-make-it-into",
+          "https://elitegamedevelopers.substack.com/p/everyone-uses-ai-they-dont"
+        ]
+      },
+      "manual_check": null
     },
     {
       "source_id": "gamedeveloper-com",
       "source_name": "Game Developer",
       "status": "ok",
-      "checked_at": "2026-12-03T06:39:01Z",
+      "checked_at": "2026-12-04T06:28:31Z",
       "method": "feed-common",
       "fetched_count": 50,
-      "accepted_count": 9,
-      "new_count": 2,
-      "elapsed_ms": 1390,
+      "accepted_count": 13,
+      "new_count": 4,
+      "elapsed_ms": 1287,
       "error": null,
       "failure_kind": null,
       "discovered_feeds": [
@@ -2861,7 +2603,7 @@
         }
       ],
       "rejection_summary": {
-        "too_old": 41
+        "too_old": 37
       },
       "rejection_examples": {
         "too_old": [
@@ -2876,12 +2618,12 @@
       "source_id": "gameanalytics-com",
       "source_name": "GameAnalytics",
       "status": "ok",
-      "checked_at": "2026-12-03T06:39:17Z",
+      "checked_at": "2026-12-04T06:28:45Z",
       "method": "sitemap",
       "fetched_count": 12,
       "accepted_count": 9,
       "new_count": 0,
-      "elapsed_ms": 5520,
+      "elapsed_ms": 5323,
       "error": null,
       "failure_kind": null,
       "discovered_feeds": [
@@ -3112,12 +2854,12 @@
       "source_id": "newsletter-gamediscover-co",
       "source_name": "GameDiscoverCo",
       "status": "ok",
-      "checked_at": "2026-12-03T06:38:54Z",
+      "checked_at": "2026-12-04T06:28:23Z",
       "method": "feed",
       "fetched_count": 20,
       "accepted_count": 1,
       "new_count": 0,
-      "elapsed_ms": 387,
+      "elapsed_ms": 551,
       "error": null,
       "failure_kind": null,
       "discovered_feeds": [
@@ -3161,15 +2903,15 @@
     {
       "source_id": "gamerefinery-com",
       "source_name": "GameRefinery",
-      "status": "warning",
-      "checked_at": "2026-12-03T06:39:13Z",
+      "status": "ok",
+      "checked_at": "2026-12-04T06:28:43Z",
       "method": "feed",
       "fetched_count": 10,
-      "accepted_count": 0,
-      "new_count": 0,
-      "elapsed_ms": 3149,
-      "error": "No accepted recent dated articles",
-      "failure_kind": "no_recent_articles",
+      "accepted_count": 1,
+      "new_count": 1,
+      "elapsed_ms": 2426,
+      "error": null,
+      "failure_kind": null,
       "discovered_feeds": [
         "https://www.gamerefinery.com/feed/",
         "https://www.gamerefinery.com/comments/feed/"
@@ -3198,7 +2940,7 @@
         }
       ],
       "rejection_summary": {
-        "too_old": 10
+        "too_old": 9
       },
       "rejection_examples": {
         "too_old": [
@@ -3213,12 +2955,12 @@
       "source_id": "gamesindustry-biz",
       "source_name": "GamesIndustry.biz",
       "status": "ok",
-      "checked_at": "2026-12-03T06:38:57Z",
+      "checked_at": "2026-12-04T06:28:27Z",
       "method": "feed",
       "fetched_count": 50,
-      "accepted_count": 33,
-      "new_count": 10,
-      "elapsed_ms": 376,
+      "accepted_count": 35,
+      "new_count": 7,
+      "elapsed_ms": 247,
       "error": null,
       "failure_kind": null,
       "discovered_feeds": [
@@ -3248,13 +2990,13 @@
         }
       ],
       "rejection_summary": {
-        "too_old": 17
+        "too_old": 15
       },
       "rejection_examples": {
         "too_old": [
-          "https://gamesindustry.biz/ea-sports-fc-27-adds-ai-recreated-voice-of-late-commentator-john-motson",
-          "https://gamesindustry.biz/ubisoft-staff-must-justify-not-using-generative-ai-in-pitches-report-claims",
-          "https://gamesindustry.biz/roblox-signs-licensing-deal-with-prs-for-music"
+          "https://gamesindustry.biz/this-was-unlike-anything-else-weve-ever-seen-before-but-gta-6s-success-is-limited-by-the-console-install-base-and-its-future-rests-on-pc",
+          "https://gamesindustry.biz/staff-at-grand-theft-auto-maker-rockstar-vote-against-union-recognition-deal",
+          "https://gamesindustry.biz/nearly-500-new-members-joined-women-in-games-ambassador-programme-over-the-past-year"
         ]
       },
       "manual_check": null
@@ -3263,12 +3005,12 @@
       "source_id": "gamespress-com",
       "source_name": "GamesPress",
       "status": "ok",
-      "checked_at": "2026-12-03T06:39:02Z",
+      "checked_at": "2026-12-04T06:28:32Z",
       "method": "feed",
       "fetched_count": 20,
       "accepted_count": 20,
       "new_count": 20,
-      "elapsed_ms": 1381,
+      "elapsed_ms": 2677,
       "error": null,
       "failure_kind": null,
       "discovered_feeds": [
@@ -3307,12 +3049,12 @@
       "source_id": "gamingonphone-com",
       "source_name": "GamingonPhone",
       "status": "warning",
-      "checked_at": "2026-12-03T06:39:02Z",
+      "checked_at": "2026-12-04T06:28:32Z",
       "method": "none",
       "fetched_count": 0,
       "accepted_count": 0,
       "new_count": 0,
-      "elapsed_ms": 286,
+      "elapsed_ms": 336,
       "error": "No accepted recent dated articles",
       "failure_kind": "blocked",
       "discovered_feeds": [],
@@ -3414,12 +3156,12 @@
       "source_id": "hackernoon-com",
       "source_name": "HackerNoon",
       "status": "ok",
-      "checked_at": "2026-12-03T06:39:02Z",
+      "checked_at": "2026-12-04T06:28:32Z",
       "method": "feed-common",
       "fetched_count": 20,
       "accepted_count": 20,
       "new_count": 20,
-      "elapsed_ms": 1023,
+      "elapsed_ms": 668,
       "error": null,
       "failure_kind": null,
       "discovered_feeds": [
@@ -3456,12 +3198,12 @@
       "source_id": "homagames-com",
       "source_name": "Homa",
       "status": "warning",
-      "checked_at": "2026-12-03T06:39:19Z",
+      "checked_at": "2026-12-04T06:28:48Z",
       "method": "none",
       "fetched_count": 0,
       "accepted_count": 0,
       "new_count": 0,
-      "elapsed_ms": 1197,
+      "elapsed_ms": 596,
       "error": "No accepted recent dated articles",
       "failure_kind": "no_articles_found",
       "discovered_feeds": [],
@@ -3573,12 +3315,12 @@
       "source_id": "howtomarketagame-com",
       "source_name": "How To Market A Game",
       "status": "warning",
-      "checked_at": "2026-12-03T06:38:54Z",
+      "checked_at": "2026-12-04T06:28:23Z",
       "method": "feed",
       "fetched_count": 10,
       "accepted_count": 0,
       "new_count": 0,
-      "elapsed_ms": 662,
+      "elapsed_ms": 1217,
       "error": "No accepted recent dated articles",
       "failure_kind": "no_recent_articles",
       "discovered_feeds": [
@@ -3624,12 +3366,12 @@
       "source_id": "is-com",
       "source_name": "ironSource",
       "status": "warning",
-      "checked_at": "2026-12-03T06:39:55Z",
+      "checked_at": "2026-12-04T06:29:16Z",
       "method": "none",
       "fetched_count": 0,
       "accepted_count": 0,
       "new_count": 0,
-      "elapsed_ms": 69325,
+      "elapsed_ms": 69339,
       "error": "No accepted recent dated articles",
       "failure_kind": "timeout",
       "discovered_feeds": [],
@@ -3731,14 +3473,14 @@
       "source_id": "kwalee-com",
       "source_name": "Kwalee Blog",
       "status": "warning",
-      "checked_at": "2026-12-03T06:39:20Z",
+      "checked_at": "2026-12-04T06:28:49Z",
       "method": "none",
       "fetched_count": 0,
       "accepted_count": 0,
       "new_count": 0,
-      "elapsed_ms": 25264,
+      "elapsed_ms": 623,
       "error": "No accepted recent dated articles",
-      "failure_kind": "timeout",
+      "failure_kind": "no_recent_articles",
       "discovered_feeds": [],
       "discovered_sitemaps": [
         "https://www.kwalee.com/sitemap.xml"
@@ -3762,7 +3504,7 @@
           "final_url": null,
           "content_type": null,
           "item_count": null,
-          "error": "ConnectionError: HTTPSConnectionPool(host='www.kwalee.com', port=443): Max retries exceeded with url: /feed (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='www.kwalee.com', port=443): Read timed out. (read timeout=8)\"))"
+          "error": "HTTPError: 404 Client Error: Not Found for url: https://www.kwalee.com/feed"
         },
         {
           "stage": "feed-common",
@@ -3772,7 +3514,7 @@
           "final_url": null,
           "content_type": null,
           "item_count": null,
-          "error": "ConnectionError: HTTPSConnectionPool(host='www.kwalee.com', port=443): Max retries exceeded with url: /rss (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='www.kwalee.com', port=443): Read timed out. (read timeout=8)\"))"
+          "error": "HTTPError: 404 Client Error: Not Found for url: https://www.kwalee.com/rss"
         },
         {
           "stage": "feed-common",
@@ -3827,33 +3569,28 @@
         {
           "stage": "sitemap",
           "url": "https://www.kwalee.com/sitemap.xml",
-          "outcome": "error",
-          "status_code": null,
-          "final_url": null,
-          "content_type": null,
-          "item_count": null,
-          "error": "ConnectionError: HTTPSConnectionPool(host='www.kwalee.com', port=443): Max retries exceeded with url: /sitemap.xml (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='www.kwalee.com', port=443): Read timed out. (read timeout=8)\"))"
+          "outcome": "ok",
+          "status_code": 200,
+          "final_url": "https://www.kwalee.com/sitemap.xml",
+          "content_type": "application/xml",
+          "item_count": 314,
+          "error": null
         }
       ],
       "rejection_summary": {},
       "rejection_examples": {},
-      "manual_check": {
-        "priority": "low",
-        "reason": "source_structure_unknown",
-        "url": "https://kwalee.com/",
-        "instruction": "Найти на сайте раздел новостей, официальный RSS или sitemap с публикациями и прислать URL."
-      }
+      "manual_check": null
     },
     {
       "source_id": "liftoff-io",
       "source_name": "Liftoff",
       "status": "warning",
-      "checked_at": "2026-12-03T06:39:21Z",
+      "checked_at": "2026-12-04T06:28:50Z",
       "method": "feed-common",
       "fetched_count": 11,
       "accepted_count": 0,
       "new_count": 0,
-      "elapsed_ms": 616,
+      "elapsed_ms": 343,
       "error": "No accepted recent dated articles",
       "failure_kind": "no_recent_articles",
       "discovered_feeds": [
@@ -3898,12 +3635,12 @@
       "source_id": "content-liftoff-io",
       "source_name": "Liftoff Content",
       "status": "warning",
-      "checked_at": "2026-12-03T06:39:22Z",
+      "checked_at": "2026-12-04T06:28:50Z",
       "method": "none",
       "fetched_count": 0,
       "accepted_count": 0,
       "new_count": 0,
-      "elapsed_ms": 1085,
+      "elapsed_ms": 2003,
       "error": "No accepted recent dated articles",
       "failure_kind": "no_articles_found",
       "discovered_feeds": [],
@@ -4005,12 +3742,12 @@
       "source_id": "blog-liquidandgrit-com",
       "source_name": "Liquid & Grit",
       "status": "warning",
-      "checked_at": "2026-12-03T06:39:34Z",
+      "checked_at": "2026-12-04T06:29:01Z",
       "method": "feed-common",
       "fetched_count": 10,
       "accepted_count": 0,
       "new_count": 0,
-      "elapsed_ms": 277,
+      "elapsed_ms": 809,
       "error": "No accepted recent dated articles",
       "failure_kind": "blocked",
       "discovered_feeds": [
@@ -4060,12 +3797,12 @@
       "source_id": "lancaric-me",
       "source_name": "Matej Lancaric",
       "status": "ok",
-      "checked_at": "2026-12-03T06:38:54Z",
+      "checked_at": "2026-12-04T06:28:23Z",
       "method": "sitemap",
       "fetched_count": 4,
       "accepted_count": 4,
       "new_count": 0,
-      "elapsed_ms": 14997,
+      "elapsed_ms": 15422,
       "error": null,
       "failure_kind": null,
       "discovered_feeds": [
@@ -4273,120 +4010,63 @@
     {
       "source_id": "lancaric-substack-com",
       "source_name": "Matej Lancaric Substack",
-      "status": "warning",
-      "checked_at": "2026-12-03T06:38:54Z",
-      "method": "none",
-      "fetched_count": 0,
-      "accepted_count": 0,
-      "new_count": 0,
-      "elapsed_ms": 388,
-      "error": "No accepted recent dated articles",
-      "failure_kind": "blocked",
-      "discovered_feeds": [],
-      "discovered_sitemaps": [
-        "https://lancaric.substack.com/sitemap.xml"
+      "status": "ok",
+      "checked_at": "2026-12-04T06:28:24Z",
+      "method": "feed",
+      "fetched_count": 20,
+      "accepted_count": 5,
+      "new_count": 5,
+      "elapsed_ms": 523,
+      "error": null,
+      "failure_kind": null,
+      "discovered_feeds": [
+        "https://lancaric.substack.com/feed"
       ],
+      "discovered_sitemaps": [],
       "attempts": [
         {
           "stage": "homepage",
           "url": "https://lancaric.substack.com/",
-          "outcome": "error",
-          "status_code": null,
-          "final_url": null,
-          "content_type": null,
+          "outcome": "ok",
+          "status_code": 200,
+          "final_url": "https://lancaric.substack.com/",
+          "content_type": "text/html",
           "item_count": null,
-          "error": "HTTPError: 403 Client Error: Forbidden for url: https://lancaric.substack.com/"
+          "error": null
         },
         {
-          "stage": "feed-common",
+          "stage": "feed-discovered",
           "url": "https://lancaric.substack.com/feed",
-          "outcome": "error",
-          "status_code": null,
-          "final_url": null,
-          "content_type": null,
-          "item_count": null,
-          "error": "HTTPError: 403 Client Error: Forbidden for url: https://lancaric.substack.com/feed"
-        },
-        {
-          "stage": "feed-common",
-          "url": "https://lancaric.substack.com/rss",
-          "outcome": "error",
-          "status_code": null,
-          "final_url": null,
-          "content_type": null,
-          "item_count": null,
-          "error": "HTTPError: 403 Client Error: Forbidden for url: https://lancaric.substack.com/rss"
-        },
-        {
-          "stage": "feed-common",
-          "url": "https://lancaric.substack.com/rss.xml",
-          "outcome": "error",
-          "status_code": null,
-          "final_url": null,
-          "content_type": null,
-          "item_count": null,
-          "error": "HTTPError: 403 Client Error: Forbidden for url: https://lancaric.substack.com/rss.xml"
-        },
-        {
-          "stage": "feed-common",
-          "url": "https://lancaric.substack.com/feed.xml",
-          "outcome": "error",
-          "status_code": null,
-          "final_url": null,
-          "content_type": null,
-          "item_count": null,
-          "error": "HTTPError: 403 Client Error: Forbidden for url: https://lancaric.substack.com/feed.xml"
-        },
-        {
-          "stage": "feed-common",
-          "url": "https://lancaric.substack.com/atom.xml",
-          "outcome": "error",
-          "status_code": null,
-          "final_url": null,
-          "content_type": null,
-          "item_count": null,
-          "error": "HTTPError: 403 Client Error: Forbidden for url: https://lancaric.substack.com/atom.xml"
-        },
-        {
-          "stage": "robots",
-          "url": "https://lancaric.substack.com/robots.txt",
-          "outcome": "error",
-          "status_code": null,
-          "final_url": null,
-          "content_type": null,
-          "item_count": null,
-          "error": "HTTPError: 403 Client Error: Forbidden for url: https://lancaric.substack.com/robots.txt"
-        },
-        {
-          "stage": "sitemap",
-          "url": "https://lancaric.substack.com/sitemap.xml",
-          "outcome": "error",
-          "status_code": null,
-          "final_url": null,
-          "content_type": null,
-          "item_count": null,
-          "error": "HTTPError: 403 Client Error: Forbidden for url: https://lancaric.substack.com/sitemap.xml"
+          "outcome": "ok",
+          "status_code": 200,
+          "final_url": "https://lancaric.substack.com/feed",
+          "content_type": "application/xml",
+          "item_count": 20,
+          "error": null
         }
       ],
-      "rejection_summary": {},
-      "rejection_examples": {},
-      "manual_check": {
-        "priority": "medium",
-        "reason": "blocked_on_github_runner",
-        "url": "https://lancaric.substack.com/",
-        "instruction": "Проверить URL в обычном браузере. Если открывается, найти официальный RSS или подтвердить необходимость внешнего RSS-прокси."
-      }
+      "rejection_summary": {
+        "too_old": 15
+      },
+      "rejection_examples": {
+        "too_old": [
+          "https://lancaric.substack.com/p/brutally-honest-237-by-matej-lancaric",
+          "https://lancaric.substack.com/p/how-gossip-harbordethroned-candy",
+          "https://lancaric.substack.com/p/link-a-few-months-in-two-studios"
+        ]
+      },
+      "manual_check": null
     },
     {
       "source_id": "corporate-mattel-com",
       "source_name": "Mattel Corporate",
       "status": "warning",
-      "checked_at": "2026-12-03T06:39:34Z",
+      "checked_at": "2026-12-04T06:29:02Z",
       "method": "none",
       "fetched_count": 0,
       "accepted_count": 0,
       "new_count": 0,
-      "elapsed_ms": 747,
+      "elapsed_ms": 1504,
       "error": "No accepted recent dated articles",
       "failure_kind": "no_recent_articles",
       "discovered_feeds": [],
@@ -4493,12 +4173,12 @@
       "source_id": "maxpowergaming-co",
       "source_name": "Max Power Gaming",
       "status": "ok",
-      "checked_at": "2026-12-03T06:39:12Z",
+      "checked_at": "2026-12-04T06:28:42Z",
       "method": "feed",
       "fetched_count": 20,
       "accepted_count": 1,
       "new_count": 0,
-      "elapsed_ms": 1063,
+      "elapsed_ms": 2610,
       "error": null,
       "failure_kind": null,
       "discovered_feeds": [
@@ -4543,12 +4223,12 @@
       "source_id": "metacoregames-com",
       "source_name": "Metacore",
       "status": "warning",
-      "checked_at": "2026-12-03T06:39:34Z",
+      "checked_at": "2026-12-04T06:29:02Z",
       "method": "none",
       "fetched_count": 0,
       "accepted_count": 0,
       "new_count": 0,
-      "elapsed_ms": 34103,
+      "elapsed_ms": 17424,
       "error": "No accepted recent dated articles",
       "failure_kind": "no_recent_articles",
       "discovered_feeds": [
@@ -4657,12 +4337,12 @@
       "source_id": "mintegral-com",
       "source_name": "Mintegral",
       "status": "ok",
-      "checked_at": "2026-12-03T06:39:35Z",
+      "checked_at": "2026-12-04T06:29:03Z",
       "method": "sitemap",
       "fetched_count": 10,
       "accepted_count": 9,
       "new_count": 0,
-      "elapsed_ms": 11408,
+      "elapsed_ms": 8806,
       "error": null,
       "failure_kind": null,
       "discovered_feeds": [],
@@ -4891,12 +4571,12 @@
       "source_id": "mobidictum-com",
       "source_name": "Mobidictum",
       "status": "ok",
-      "checked_at": "2026-12-03T06:38:57Z",
+      "checked_at": "2026-12-04T06:28:27Z",
       "method": "feed",
       "fetched_count": 6,
       "accepted_count": 6,
-      "new_count": 1,
-      "elapsed_ms": 1512,
+      "new_count": 2,
+      "elapsed_ms": 3284,
       "error": null,
       "failure_kind": null,
       "discovered_feeds": [
@@ -4933,12 +4613,12 @@
       "source_id": "maf-ad",
       "source_name": "MobileAction / MAF",
       "status": "warning",
-      "checked_at": "2026-12-03T06:39:10Z",
+      "checked_at": "2026-12-04T06:28:39Z",
       "method": "feed",
       "fetched_count": 10,
       "accepted_count": 0,
       "new_count": 0,
-      "elapsed_ms": 4678,
+      "elapsed_ms": 3100,
       "error": "No accepted recent dated articles",
       "failure_kind": "no_recent_articles",
       "discovered_feeds": [
@@ -4984,12 +4664,12 @@
       "source_id": "mobilegamer-biz",
       "source_name": "MobileGamer.biz",
       "status": "ok",
-      "checked_at": "2026-12-03T06:38:56Z",
+      "checked_at": "2026-12-04T06:28:26Z",
       "method": "feed",
       "fetched_count": 10,
       "accepted_count": 10,
-      "new_count": 4,
-      "elapsed_ms": 82,
+      "new_count": 2,
+      "elapsed_ms": 195,
       "error": null,
       "failure_kind": null,
       "discovered_feeds": [
@@ -5027,12 +4707,12 @@
       "source_id": "naavik-co",
       "source_name": "Naavik",
       "status": "ok",
-      "checked_at": "2026-12-03T06:38:54Z",
+      "checked_at": "2026-12-04T06:28:24Z",
       "method": "feed",
       "fetched_count": 10,
       "accepted_count": 1,
       "new_count": 0,
-      "elapsed_ms": 3579,
+      "elapsed_ms": 4852,
       "error": null,
       "failure_kind": null,
       "discovered_feeds": [
@@ -5078,12 +4758,12 @@
       "source_id": "nintendo-com",
       "source_name": "Nintendo",
       "status": "ok",
-      "checked_at": "2026-12-03T06:39:17Z",
+      "checked_at": "2026-12-04T06:28:45Z",
       "method": "sitemap",
       "fetched_count": 12,
       "accepted_count": 10,
       "new_count": 4,
-      "elapsed_ms": 17596,
+      "elapsed_ms": 14422,
       "error": null,
       "failure_kind": null,
       "discovered_feeds": [],
@@ -5236,7 +4916,7 @@
           "status_code": 200,
           "final_url": "https://www.nintendo.com/jp/data/sitemap/sitemap.xml",
           "content_type": "",
-          "item_count": 6183,
+          "item_count": 6186,
           "error": null
         },
         {
@@ -5266,7 +4946,7 @@
           "status_code": 200,
           "final_url": "https://www.nintendo.com/jp/topics/sitemap/sitemap-pt-news.xml",
           "content_type": "text/xml",
-          "item_count": 5,
+          "item_count": 8,
           "error": null
         },
         {
@@ -5276,7 +4956,7 @@
           "status_code": 200,
           "final_url": "https://www.nintendo.com/jp/topics/sitemap/sitemap-pt-post-2026-12.xml",
           "content_type": "text/xml",
-          "item_count": 5,
+          "item_count": 9,
           "error": null
         },
         {
@@ -5421,40 +5101,40 @@
         },
         {
           "stage": "article-enrich",
-          "url": "https://www.nintendo.com/au/news-and-articles/show-a-passion-for-fashion-with-new-features-announced-for-pokemon-pokopia-expansion-pass-part-2-dazzling-decorations/",
+          "url": "https://www.nintendo.com/jp/topics/article/b62a634b-97db-47ca-af94-5dd83b650bcb",
           "outcome": "ok",
           "status_code": 200,
-          "final_url": "https://www.nintendo.com/au/news-and-articles/show-a-passion-for-fashion-with-new-features-announced-for-pokemon-pokopia-expansion-pass-part-2-dazzling-decorations/",
+          "final_url": "https://www.nintendo.com/jp/topics/article/b62a634b-97db-47ca-af94-5dd83b650bcb",
           "content_type": "text/html",
           "item_count": 1,
           "error": null
         },
         {
           "stage": "article-enrich",
-          "url": "https://www.nintendo.com/au/support/articles/nintendo-eshop-gifting-overview/",
+          "url": "https://www.nintendo.com/au/games/nintendo-switch/pokemon-champions/",
           "outcome": "ok",
           "status_code": 200,
-          "final_url": "https://www.nintendo.com/au/support/articles/nintendo-eshop-gifting-overview/",
+          "final_url": "https://www.nintendo.com/au/games/nintendo-switch/pokemon-champions/",
           "content_type": "text/html",
           "item_count": 1,
           "error": null
         },
         {
           "stage": "article-enrich",
-          "url": "https://www.nintendo.com/au/support/articles/how-to-update-nintendo-switch-sports-resort/",
+          "url": "https://www.nintendo.com/au/games/nintendo-switch-2/meccha-chameleon/",
           "outcome": "ok",
           "status_code": 200,
-          "final_url": "https://www.nintendo.com/au/support/articles/how-to-update-nintendo-switch-sports-resort/",
+          "final_url": "https://www.nintendo.com/au/games/nintendo-switch-2/meccha-chameleon/",
           "content_type": "text/html",
           "item_count": 1,
           "error": null
         },
         {
           "stage": "article-enrich",
-          "url": "https://www.nintendo.com/jp/topics/article/1e10618c-0049-4170-bcf3-65ca0d62eba5",
+          "url": "https://www.nintendo.com/au/games/nintendo-switch-2/the-witcher-3-wild-hunt-remastered/",
           "outcome": "ok",
           "status_code": 200,
-          "final_url": "https://www.nintendo.com/jp/topics/article/1e10618c-0049-4170-bcf3-65ca0d62eba5",
+          "final_url": "https://www.nintendo.com/au/games/nintendo-switch-2/the-witcher-3-wild-hunt-remastered/",
           "content_type": "text/html",
           "item_count": 1,
           "error": null
@@ -5470,12 +5150,12 @@
       "source_id": "tech-onliner-by",
       "source_name": "Onlíner Tech",
       "status": "ok",
-      "checked_at": "2026-12-03T06:39:03Z",
+      "checked_at": "2026-12-04T06:28:32Z",
       "method": "feed",
       "fetched_count": 18,
       "accepted_count": 18,
-      "new_count": 11,
-      "elapsed_ms": 1598,
+      "new_count": 13,
+      "elapsed_ms": 1697,
       "error": null,
       "failure_kind": null,
       "discovered_feeds": [
@@ -5512,12 +5192,12 @@
       "source_id": "pcgamer-com",
       "source_name": "PC Gamer",
       "status": "ok",
-      "checked_at": "2026-12-03T06:39:03Z",
+      "checked_at": "2026-12-04T06:28:33Z",
       "method": "feed",
       "fetched_count": 50,
       "accepted_count": 50,
-      "new_count": 25,
-      "elapsed_ms": 958,
+      "new_count": 50,
+      "elapsed_ms": 520,
       "error": null,
       "failure_kind": null,
       "discovered_feeds": [
@@ -5553,15 +5233,15 @@
     {
       "source_id": "blog-photonengine-com",
       "source_name": "Photon Blog",
-      "status": "ok",
-      "checked_at": "2026-12-03T06:39:36Z",
+      "status": "warning",
+      "checked_at": "2026-12-04T06:29:04Z",
       "method": "feed",
       "fetched_count": 10,
-      "accepted_count": 1,
+      "accepted_count": 0,
       "new_count": 0,
-      "elapsed_ms": 478,
-      "error": null,
-      "failure_kind": null,
+      "elapsed_ms": 742,
+      "error": "No accepted recent dated articles",
+      "failure_kind": "no_recent_articles",
       "discovered_feeds": [
         "https://blog.photonengine.com/feed/"
       ],
@@ -5589,13 +5269,13 @@
         }
       ],
       "rejection_summary": {
-        "too_old": 9
+        "too_old": 10
       },
       "rejection_examples": {
         "too_old": [
+          "https://blog.photonengine.com/quantum-3-1-stable-release",
           "https://blog.photonengine.com/fusion-casual-mmo-sample-now-public",
-          "https://blog.photonengine.com/photon-video-sdk-live-video-screen-sharing-unity",
-          "https://blog.photonengine.com/godotfest-2026-fireside-chat"
+          "https://blog.photonengine.com/photon-video-sdk-live-video-screen-sharing-unity"
         ]
       },
       "manual_check": null
@@ -5604,12 +5284,12 @@
       "source_id": "wiki-playgama-com",
       "source_name": "Playgama",
       "status": "ok",
-      "checked_at": "2026-12-03T06:39:23Z",
+      "checked_at": "2026-12-04T06:28:52Z",
       "method": "sitemap",
       "fetched_count": 12,
       "accepted_count": 12,
       "new_count": 0,
-      "elapsed_ms": 9756,
+      "elapsed_ms": 11279,
       "error": null,
       "failure_kind": null,
       "discovered_feeds": [],
@@ -5739,6 +5419,16 @@
         },
         {
           "stage": "article-enrich",
+          "url": "https://wiki.playgama.com/playgama/mcp/tools",
+          "outcome": "ok",
+          "status_code": 200,
+          "final_url": "https://wiki.playgama.com/playgama/mcp/tools",
+          "content_type": "text/html",
+          "item_count": 1,
+          "error": null
+        },
+        {
+          "stage": "article-enrich",
           "url": "https://wiki.playgama.com/playgama/game-requirements",
           "outcome": "ok",
           "status_code": 200,
@@ -5753,16 +5443,6 @@
           "outcome": "ok",
           "status_code": 200,
           "final_url": "https://wiki.playgama.com/playgama/mcp",
-          "content_type": "text/html",
-          "item_count": 1,
-          "error": null
-        },
-        {
-          "stage": "article-enrich",
-          "url": "https://wiki.playgama.com/playgama/mcp/tools",
-          "outcome": "ok",
-          "status_code": 200,
-          "final_url": "https://wiki.playgama.com/playgama/mcp/tools",
           "content_type": "text/html",
           "item_count": 1,
           "error": null
@@ -5866,12 +5546,12 @@
       "source_id": "pocketgamer-com",
       "source_name": "Pocket Gamer",
       "status": "ok",
-      "checked_at": "2026-12-03T06:38:57Z",
+      "checked_at": "2026-12-04T06:28:28Z",
       "method": "feed-common",
       "fetched_count": 25,
       "accepted_count": 25,
-      "new_count": 7,
-      "elapsed_ms": 3435,
+      "new_count": 12,
+      "elapsed_ms": 422,
       "error": null,
       "failure_kind": null,
       "discovered_feeds": [
@@ -5918,12 +5598,12 @@
       "source_id": "pocketgamer-biz",
       "source_name": "PocketGamer.biz",
       "status": "ok",
-      "checked_at": "2026-12-03T06:38:56Z",
+      "checked_at": "2026-12-04T06:28:26Z",
       "method": "feed-common",
       "fetched_count": 50,
-      "accepted_count": 45,
+      "accepted_count": 47,
       "new_count": 10,
-      "elapsed_ms": 241,
+      "elapsed_ms": 346,
       "error": null,
       "failure_kind": null,
       "discovered_feeds": [
@@ -5953,13 +5633,13 @@
         }
       ],
       "rejection_summary": {
-        "too_old": 5
+        "too_old": 3
       },
       "rejection_examples": {
         "too_old": [
-          "https://pocketgamer.biz/colossal-order-mariina-hallikainen-data-gut-feeling-game-for-everyone",
-          "https://pocketgamer.biz/softgames-ceo-relying-on-one-platform-or-one-model-is-risky",
-          "https://pocketgamer.biz/bbc-studios-marina-mello-joins-pgc-london-speaker-lineup"
+          "https://pocketgamer.biz/bardic-mystery-rpg-heart-and-harmony-wins-the-big-indie-pitch-at-pgc-montreal-2026",
+          "https://pocketgamer.biz/what-195-industry-leaders-think-about-player-retention-and-engagement-challenges",
+          "https://pocketgamer.biz/how-world-war-heroes-merged-100m-player-accounts-and-reshaped-matchmaking"
         ]
       },
       "manual_check": null
@@ -5968,12 +5648,12 @@
       "source_id": "premortem-games",
       "source_name": "PreMortem Games",
       "status": "ok",
-      "checked_at": "2026-12-03T06:38:54Z",
+      "checked_at": "2026-12-04T06:28:24Z",
       "method": "feed",
       "fetched_count": 10,
       "accepted_count": 1,
-      "new_count": 1,
-      "elapsed_ms": 1194,
+      "new_count": 0,
+      "elapsed_ms": 2071,
       "error": null,
       "failure_kind": null,
       "discovered_feeds": [
@@ -6020,12 +5700,12 @@
       "source_id": "progamedev-net",
       "source_name": "ProGameDev",
       "status": "warning",
-      "checked_at": "2026-12-03T06:38:54Z",
+      "checked_at": "2026-12-04T06:28:23Z",
       "method": "feed",
       "fetched_count": 10,
       "accepted_count": 0,
       "new_count": 0,
-      "elapsed_ms": 1980,
+      "elapsed_ms": 2384,
       "error": "No accepted recent dated articles",
       "failure_kind": "no_recent_articles",
       "discovered_feeds": [
@@ -6071,12 +5751,12 @@
       "source_id": "qubicgames-com",
       "source_name": "QubicGames",
       "status": "warning",
-      "checked_at": "2026-12-03T06:39:37Z",
+      "checked_at": "2026-12-04T06:29:04Z",
       "method": "feed-common",
       "fetched_count": 9,
       "accepted_count": 0,
       "new_count": 0,
-      "elapsed_ms": 3879,
+      "elapsed_ms": 4733,
       "error": "No accepted recent dated articles",
       "failure_kind": "no_recent_articles",
       "discovered_feeds": [
@@ -6121,12 +5801,12 @@
       "source_id": "revenuecat-com",
       "source_name": "RevenueCat",
       "status": "ok",
-      "checked_at": "2026-12-03T06:39:27Z",
+      "checked_at": "2026-12-04T06:28:53Z",
       "method": "feed-common",
       "fetched_count": 50,
-      "accepted_count": 6,
-      "new_count": 2,
-      "elapsed_ms": 1186,
+      "accepted_count": 5,
+      "new_count": 0,
+      "elapsed_ms": 1033,
       "error": null,
       "failure_kind": null,
       "discovered_feeds": [
@@ -6176,13 +5856,13 @@
         }
       ],
       "rejection_summary": {
-        "too_old": 44
+        "too_old": 45
       },
       "rejection_examples": {
         "too_old": [
+          "https://revenuecat.com/blog/growth/app-store-vs-web-pricing",
           "https://revenuecat.com/blog/growth/ali-albazaz-inkitt-sub-club-podcast-2026",
-          "https://revenuecat.com/blog/engineering/paywall-foldable",
-          "https://revenuecat.com/blog/company/introducing-the-revenuecat-cli"
+          "https://revenuecat.com/blog/engineering/paywall-foldable"
         ]
       },
       "manual_check": null
@@ -6191,12 +5871,12 @@
       "source_id": "rotrends-com",
       "source_name": "RO Trends",
       "status": "ok",
-      "checked_at": "2026-12-03T06:39:41Z",
+      "checked_at": "2026-12-04T06:29:05Z",
       "method": "sitemap",
       "fetched_count": 12,
       "accepted_count": 12,
       "new_count": 0,
-      "elapsed_ms": 14174,
+      "elapsed_ms": 16031,
       "error": null,
       "failure_kind": null,
       "discovered_feeds": [],
@@ -6331,7 +6011,7 @@
           "status_code": 200,
           "final_url": "https://www.rotrends.com/game/sitemap/1.xml",
           "content_type": "application/xml",
-          "item_count": 10055,
+          "item_count": 10033,
           "error": null
         },
         {
@@ -6483,12 +6163,12 @@
       "source_id": "rockpapershotgun-com",
       "source_name": "Rock Paper Shotgun",
       "status": "ok",
-      "checked_at": "2026-12-03T06:38:57Z",
+      "checked_at": "2026-12-04T06:28:27Z",
       "method": "feed",
       "fetched_count": 50,
       "accepted_count": 50,
-      "new_count": 7,
-      "elapsed_ms": 410,
+      "new_count": 15,
+      "elapsed_ms": 238,
       "error": null,
       "failure_kind": null,
       "discovered_feeds": [
@@ -6525,12 +6205,12 @@
       "source_id": "say-games",
       "source_name": "SayGames",
       "status": "warning",
-      "checked_at": "2026-12-03T06:39:45Z",
+      "checked_at": "2026-12-04T06:29:09Z",
       "method": "none",
       "fetched_count": 0,
       "accepted_count": 0,
       "new_count": 0,
-      "elapsed_ms": 457,
+      "elapsed_ms": 743,
       "error": "No accepted recent dated articles",
       "failure_kind": "no_articles_found",
       "discovered_feeds": [],
@@ -6642,12 +6322,12 @@
       "source_id": "sensortower-com",
       "source_name": "Sensor Tower",
       "status": "warning",
-      "checked_at": "2026-12-03T06:39:27Z",
+      "checked_at": "2026-12-04T06:28:54Z",
       "method": "none",
       "fetched_count": 0,
       "accepted_count": 0,
       "new_count": 0,
-      "elapsed_ms": 1735,
+      "elapsed_ms": 3253,
       "error": "No accepted recent dated articles",
       "failure_kind": "no_recent_articles",
       "discovered_feeds": [],
@@ -6814,12 +6494,12 @@
       "source_id": "go-sensortower-com",
       "source_name": "Sensor Tower Resources",
       "status": "warning",
-      "checked_at": "2026-12-03T06:39:21Z",
+      "checked_at": "2026-12-04T06:28:50Z",
       "method": "none",
       "fetched_count": 0,
       "accepted_count": 0,
       "new_count": 0,
-      "elapsed_ms": 5656,
+      "elapsed_ms": 6874,
       "error": "No accepted recent dated articles",
       "failure_kind": "no_recent_articles",
       "discovered_feeds": [],
@@ -6986,12 +6666,12 @@
       "source_id": "singular-net",
       "source_name": "Singular",
       "status": "ok",
-      "checked_at": "2026-12-03T06:39:46Z",
+      "checked_at": "2026-12-04T06:29:10Z",
       "method": "feed-common",
       "fetched_count": 10,
       "accepted_count": 1,
       "new_count": 0,
-      "elapsed_ms": 310,
+      "elapsed_ms": 400,
       "error": null,
       "failure_kind": null,
       "discovered_feeds": [
@@ -7036,12 +6716,12 @@
       "source_id": "smartranking-ru",
       "source_name": "Smart Ranking",
       "status": "ok",
-      "checked_at": "2026-12-03T06:38:55Z",
+      "checked_at": "2026-12-04T06:28:24Z",
       "method": "sitemap",
       "fetched_count": 3,
       "accepted_count": 3,
       "new_count": 0,
-      "elapsed_ms": 7244,
+      "elapsed_ms": 7838,
       "error": null,
       "failure_kind": null,
       "discovered_feeds": [],
@@ -7178,12 +6858,12 @@
       "source_id": "socialpeta-com",
       "source_name": "SocialPeta",
       "status": "ok",
-      "checked_at": "2026-12-03T06:39:46Z",
+      "checked_at": "2026-12-04T06:29:10Z",
       "method": "sitemap",
       "fetched_count": 3,
-      "accepted_count": 2,
-      "new_count": 0,
-      "elapsed_ms": 4372,
+      "accepted_count": 3,
+      "new_count": 1,
+      "elapsed_ms": 2647,
       "error": null,
       "failure_kind": null,
       "discovered_feeds": [],
@@ -7278,7 +6958,17 @@
           "status_code": 200,
           "final_url": "https://socialpeta.com/sitemap.xml",
           "content_type": "application/xml",
-          "item_count": 8463,
+          "item_count": 8464,
+          "error": null
+        },
+        {
+          "stage": "article-enrich",
+          "url": "https://socialpeta.com/en/webinars/a-new-playbook-for-mobile-game-growth-in-2027",
+          "outcome": "ok",
+          "status_code": 200,
+          "final_url": "https://socialpeta.com/en/webinars/a-new-playbook-for-mobile-game-growth-in-2027",
+          "content_type": "text/html",
+          "item_count": 1,
           "error": null
         },
         {
@@ -7300,38 +6990,22 @@
           "content_type": "text/html",
           "item_count": 1,
           "error": null
-        },
-        {
-          "stage": "article-enrich",
-          "url": "https://socialpeta.com/en/blog/socialpeta-vs-sensor-tower",
-          "outcome": "ok",
-          "status_code": 200,
-          "final_url": "https://socialpeta.com/en/blog/socialpeta-vs-sensor-tower",
-          "content_type": "text/html",
-          "item_count": 1,
-          "error": null
         }
       ],
-      "rejection_summary": {
-        "too_old": 1
-      },
-      "rejection_examples": {
-        "too_old": [
-          "https://socialpeta.com/en/blog/socialpeta-vs-sensor-tower"
-        ]
-      },
+      "rejection_summary": {},
+      "rejection_examples": {},
       "manual_check": null
     },
     {
       "source_id": "supersonic-com",
       "source_name": "Supersonic / Unity LevelPlay",
       "status": "warning",
-      "checked_at": "2026-12-03T06:39:09Z",
+      "checked_at": "2026-12-04T06:28:38Z",
       "method": "feed",
       "fetched_count": 10,
       "accepted_count": 0,
       "new_count": 0,
-      "elapsed_ms": 711,
+      "elapsed_ms": 1059,
       "error": "No accepted recent dated articles",
       "failure_kind": "no_recent_articles",
       "discovered_feeds": [
@@ -7377,12 +7051,12 @@
       "source_id": "tap-nation-io",
       "source_name": "TapNation Blog",
       "status": "warning",
-      "checked_at": "2026-12-03T06:39:11Z",
+      "checked_at": "2026-12-04T06:28:41Z",
       "method": "none",
       "fetched_count": 0,
       "accepted_count": 0,
       "new_count": 0,
-      "elapsed_ms": 2842,
+      "elapsed_ms": 3579,
       "error": "No accepted recent dated articles",
       "failure_kind": "no_recent_articles",
       "discovered_feeds": [],
@@ -7488,120 +7162,55 @@
     {
       "source_id": "tech-eu",
       "source_name": "Tech.eu",
-      "status": "warning",
-      "checked_at": "2026-12-03T06:39:03Z",
-      "method": "none",
-      "fetched_count": 0,
-      "accepted_count": 0,
-      "new_count": 0,
-      "elapsed_ms": 666,
-      "error": "No accepted recent dated articles",
-      "failure_kind": "blocked",
-      "discovered_feeds": [],
-      "discovered_sitemaps": [
-        "https://tech.eu/sitemap.xml"
+      "status": "ok",
+      "checked_at": "2026-12-04T06:28:33Z",
+      "method": "feed-common",
+      "fetched_count": 20,
+      "accepted_count": 20,
+      "new_count": 20,
+      "elapsed_ms": 370,
+      "error": null,
+      "failure_kind": null,
+      "discovered_feeds": [
+        "https://tech.eu/feed"
       ],
+      "discovered_sitemaps": [],
       "attempts": [
         {
           "stage": "homepage",
           "url": "https://tech.eu/",
-          "outcome": "error",
-          "status_code": null,
-          "final_url": null,
-          "content_type": null,
+          "outcome": "ok",
+          "status_code": 200,
+          "final_url": "https://tech.eu/",
+          "content_type": "text/html",
           "item_count": null,
-          "error": "HTTPError: 403 Client Error: Forbidden for url: https://tech.eu/"
+          "error": null
         },
         {
           "stage": "feed-common",
           "url": "https://tech.eu/feed",
-          "outcome": "error",
-          "status_code": null,
-          "final_url": null,
-          "content_type": null,
-          "item_count": null,
-          "error": "HTTPError: 403 Client Error: Forbidden for url: https://tech.eu/feed"
-        },
-        {
-          "stage": "feed-common",
-          "url": "https://tech.eu/rss",
-          "outcome": "error",
-          "status_code": null,
-          "final_url": null,
-          "content_type": null,
-          "item_count": null,
-          "error": "HTTPError: 403 Client Error: Forbidden for url: https://tech.eu/rss"
-        },
-        {
-          "stage": "feed-common",
-          "url": "https://tech.eu/rss.xml",
-          "outcome": "error",
-          "status_code": null,
-          "final_url": null,
-          "content_type": null,
-          "item_count": null,
-          "error": "HTTPError: 403 Client Error: Forbidden for url: https://tech.eu/rss.xml"
-        },
-        {
-          "stage": "feed-common",
-          "url": "https://tech.eu/feed.xml",
-          "outcome": "error",
-          "status_code": null,
-          "final_url": null,
-          "content_type": null,
-          "item_count": null,
-          "error": "HTTPError: 403 Client Error: Forbidden for url: https://tech.eu/feed.xml"
-        },
-        {
-          "stage": "feed-common",
-          "url": "https://tech.eu/atom.xml",
-          "outcome": "error",
-          "status_code": null,
-          "final_url": null,
-          "content_type": null,
-          "item_count": null,
-          "error": "HTTPError: 403 Client Error: Forbidden for url: https://tech.eu/atom.xml"
-        },
-        {
-          "stage": "robots",
-          "url": "https://tech.eu/robots.txt",
-          "outcome": "error",
-          "status_code": null,
-          "final_url": null,
-          "content_type": null,
-          "item_count": null,
-          "error": "HTTPError: 403 Client Error: Forbidden for url: https://tech.eu/robots.txt"
-        },
-        {
-          "stage": "sitemap",
-          "url": "https://tech.eu/sitemap.xml",
-          "outcome": "error",
-          "status_code": null,
-          "final_url": null,
-          "content_type": null,
-          "item_count": null,
-          "error": "HTTPError: 403 Client Error: Forbidden for url: https://tech.eu/sitemap.xml"
+          "outcome": "ok",
+          "status_code": 200,
+          "final_url": "https://tech.eu/feed",
+          "content_type": "application/rss+xml",
+          "item_count": 20,
+          "error": null
         }
       ],
       "rejection_summary": {},
       "rejection_examples": {},
-      "manual_check": {
-        "priority": "medium",
-        "reason": "blocked_on_github_runner",
-        "url": "https://tech.eu/",
-        "instruction": "Проверить URL в обычном браузере. Если открывается, найти официальный RSS или подтвердить необходимость внешнего RSS-прокси."
-      }
+      "manual_check": null
     },
     {
       "source_id": "techbriefly-com",
       "source_name": "TechBriefly",
       "status": "warning",
-      "checked_at": "2026-12-03T06:39:04Z",
+      "checked_at": "2026-12-04T06:28:33Z",
       "method": "none",
       "fetched_count": 0,
       "accepted_count": 0,
       "new_count": 0,
-      "elapsed_ms": 272,
+      "elapsed_ms": 279,
       "error": "No accepted recent dated articles",
       "failure_kind": "blocked",
       "discovered_feeds": [],
@@ -7703,12 +7312,12 @@
       "source_id": "tenjin-com",
       "source_name": "Tenjin",
       "status": "ok",
-      "checked_at": "2026-12-03T06:39:28Z",
+      "checked_at": "2026-12-04T06:28:56Z",
       "method": "feed",
       "fetched_count": 10,
-      "accepted_count": 3,
-      "new_count": 1,
-      "elapsed_ms": 580,
+      "accepted_count": 2,
+      "new_count": 0,
+      "elapsed_ms": 1455,
       "error": null,
       "failure_kind": null,
       "discovered_feeds": [
@@ -7739,13 +7348,13 @@
         }
       ],
       "rejection_summary": {
-        "too_old": 7
+        "too_old": 8
       },
       "rejection_examples": {
         "too_old": [
+          "https://tenjin.com/blog/measure-app-visibility-ai-search",
           "https://tenjin.com/blog/organic-user-acquisition-tiktok-ai-search",
-          "https://tenjin.com/blog/geo-for-mobile-apps",
-          "https://tenjin.com/blog/blog-ai-agent-skills-app-marketing"
+          "https://tenjin.com/blog/geo-for-mobile-apps"
         ]
       },
       "manual_check": null
@@ -7754,12 +7363,12 @@
       "source_id": "blog-tenjin-com",
       "source_name": "Tenjin Blog",
       "status": "ok",
-      "checked_at": "2026-12-03T06:39:46Z",
+      "checked_at": "2026-12-04T06:29:12Z",
       "method": "feed",
       "fetched_count": 10,
-      "accepted_count": 3,
-      "new_count": 1,
-      "elapsed_ms": 666,
+      "accepted_count": 2,
+      "new_count": 0,
+      "elapsed_ms": 2003,
       "error": null,
       "failure_kind": null,
       "discovered_feeds": [
@@ -7790,13 +7399,13 @@
         }
       ],
       "rejection_summary": {
-        "too_old": 7
+        "too_old": 8
       },
       "rejection_examples": {
         "too_old": [
+          "https://tenjin.com/blog/measure-app-visibility-ai-search",
           "https://tenjin.com/blog/organic-user-acquisition-tiktok-ai-search",
-          "https://tenjin.com/blog/geo-for-mobile-apps",
-          "https://tenjin.com/blog/blog-ai-agent-skills-app-marketing"
+          "https://tenjin.com/blog/geo-for-mobile-apps"
         ]
       },
       "manual_check": null
@@ -7805,12 +7414,12 @@
       "source_id": "resources-tenjin-com",
       "source_name": "Tenjin Resources",
       "status": "warning",
-      "checked_at": "2026-12-03T06:39:47Z",
+      "checked_at": "2026-12-04T06:29:12Z",
       "method": "none",
       "fetched_count": 0,
       "accepted_count": 0,
       "new_count": 0,
-      "elapsed_ms": 1201,
+      "elapsed_ms": 1803,
       "error": "No accepted recent dated articles",
       "failure_kind": "no_articles_found",
       "discovered_feeds": [],
@@ -7912,12 +7521,12 @@
       "source_id": "torick-ru",
       "source_name": "Torick",
       "status": "warning",
-      "checked_at": "2026-12-03T06:38:55Z",
+      "checked_at": "2026-12-04T06:28:26Z",
       "method": "feed",
       "fetched_count": 20,
       "accepted_count": 0,
       "new_count": 0,
-      "elapsed_ms": 1327,
+      "elapsed_ms": 1722,
       "error": "No accepted recent dated articles",
       "failure_kind": "no_recent_articles",
       "discovered_feeds": [
@@ -7963,12 +7572,12 @@
       "source_id": "blog-udonis-co",
       "source_name": "Udonis Blog",
       "status": "warning",
-      "checked_at": "2026-12-03T06:39:14Z",
+      "checked_at": "2026-12-04T06:28:44Z",
       "method": "feed",
       "fetched_count": 40,
       "accepted_count": 0,
       "new_count": 0,
-      "elapsed_ms": 2734,
+      "elapsed_ms": 496,
       "error": "No accepted recent dated articles",
       "failure_kind": "no_recent_articles",
       "discovered_feeds": [
@@ -8013,12 +7622,12 @@
       "source_id": "unity-com",
       "source_name": "Unity",
       "status": "warning",
-      "checked_at": "2026-12-03T06:39:29Z",
+      "checked_at": "2026-12-04T06:28:57Z",
       "method": "none",
       "fetched_count": 0,
       "accepted_count": 0,
       "new_count": 0,
-      "elapsed_ms": 64257,
+      "elapsed_ms": 64549,
       "error": "No accepted recent dated articles",
       "failure_kind": "timeout",
       "discovered_feeds": [],
@@ -8120,12 +7729,12 @@
       "source_id": "blog-unity-com",
       "source_name": "Unity Blog",
       "status": "warning",
-      "checked_at": "2026-12-03T06:39:48Z",
+      "checked_at": "2026-12-04T06:29:13Z",
       "method": "none",
       "fetched_count": 0,
       "accepted_count": 0,
       "new_count": 0,
-      "elapsed_ms": 64590,
+      "elapsed_ms": 64556,
       "error": "No accepted recent dated articles",
       "failure_kind": "timeout",
       "discovered_feeds": [],
@@ -8227,12 +7836,12 @@
       "source_id": "venturebeat-com",
       "source_name": "VentureBeat",
       "status": "warning",
-      "checked_at": "2026-12-03T06:38:58Z",
+      "checked_at": "2026-12-04T06:28:29Z",
       "method": "none",
       "fetched_count": 0,
       "accepted_count": 0,
       "new_count": 0,
-      "elapsed_ms": 481,
+      "elapsed_ms": 229,
       "error": "No accepted recent dated articles",
       "failure_kind": "rate_limited",
       "discovered_feeds": [],
@@ -8345,12 +7954,12 @@
       "source_id": "vkplay-ru",
       "source_name": "VK Play Медиа",
       "status": "warning",
-      "checked_at": "2026-12-03T06:39:04Z",
+      "checked_at": "2026-12-04T06:28:34Z",
       "method": "none",
       "fetched_count": 0,
       "accepted_count": 0,
       "new_count": 0,
-      "elapsed_ms": 6229,
+      "elapsed_ms": 7888,
       "error": "No accepted recent dated articles",
       "failure_kind": "no_recent_articles",
       "discovered_feeds": [
@@ -8463,7 +8072,7 @@
           "status_code": 200,
           "final_url": "https://vkplay.ru/sitemap/sitemap.0.xml",
           "content_type": "text/html",
-          "item_count": 29816,
+          "item_count": 29833,
           "error": null
         },
         {
@@ -8473,7 +8082,7 @@
           "status_code": 200,
           "final_url": "https://vkplay.ru/sitemap/sitemap.1.xml",
           "content_type": "text/html",
-          "item_count": 29815,
+          "item_count": 29833,
           "error": null
         },
         {
@@ -8543,7 +8152,7 @@
           "status_code": 200,
           "final_url": "https://vkplay.ru/sitemap/sitemap.news.2.xml",
           "content_type": "text/xml",
-          "item_count": 18367,
+          "item_count": 18402,
           "error": null
         },
         {
@@ -8553,7 +8162,7 @@
           "status_code": 200,
           "final_url": "https://vkplay.ru/sitemap/sitemap.news.latest.0.xml",
           "content_type": "text/xml",
-          "item_count": 199,
+          "item_count": 197,
           "error": null
         },
         {
@@ -8563,7 +8172,7 @@
           "status_code": 200,
           "final_url": "https://vkplay.ru/sitemap/sitemap.googlenews.news.xml",
           "content_type": "text/xml",
-          "item_count": 82,
+          "item_count": 69,
           "error": null
         },
         {
@@ -8573,7 +8182,7 @@
           "status_code": 200,
           "final_url": "https://vkplay.ru/sitemap/sitemap.googlenews.feat.xml",
           "content_type": "text/xml",
-          "item_count": 10,
+          "item_count": 8,
           "error": null
         }
       ],
@@ -8585,12 +8194,12 @@
       "source_id": "voodoo-io",
       "source_name": "Voodoo",
       "status": "warning",
-      "checked_at": "2026-12-03T06:39:22Z",
+      "checked_at": "2026-12-04T06:28:50Z",
       "method": "none",
       "fetched_count": 0,
       "accepted_count": 0,
       "new_count": 0,
-      "elapsed_ms": 338,
+      "elapsed_ms": 329,
       "error": "No accepted recent dated articles",
       "failure_kind": "no_recent_articles",
       "discovered_feeds": [],
@@ -8697,12 +8306,12 @@
       "source_id": "blog-voodoo-io",
       "source_name": "Voodoo Blog",
       "status": "warning",
-      "checked_at": "2026-12-03T06:39:20Z",
+      "checked_at": "2026-12-04T06:28:48Z",
       "method": "none",
       "fetched_count": 0,
       "accepted_count": 0,
       "new_count": 0,
-      "elapsed_ms": 1073,
+      "elapsed_ms": 920,
       "error": "No accepted recent dated articles",
       "failure_kind": "no_recent_articles",
       "discovered_feeds": [],
@@ -8809,12 +8418,12 @@
       "source_id": "xsolla-com",
       "source_name": "Xsolla",
       "status": "ok",
-      "checked_at": "2026-12-03T06:39:51Z",
+      "checked_at": "2026-12-04T06:29:14Z",
       "method": "sitemap",
-      "fetched_count": 4,
-      "accepted_count": 4,
-      "new_count": 0,
-      "elapsed_ms": 4949,
+      "fetched_count": 12,
+      "accepted_count": 12,
+      "new_count": 9,
+      "elapsed_ms": 3338,
       "error": null,
       "failure_kind": null,
       "discovered_feeds": [],
@@ -8914,16 +8523,6 @@
         },
         {
           "stage": "sitemap-child",
-          "url": "https://xsolla.com/sitemap/blogs.xml",
-          "outcome": "ok",
-          "status_code": 200,
-          "final_url": "https://xsolla.com/sitemap/blogs.xml",
-          "content_type": "text/xml",
-          "item_count": 489,
-          "error": null
-        },
-        {
-          "stage": "sitemap-child",
           "url": "https://xsolla.com/sitemap/partner-spotlights.xml",
           "outcome": "ok",
           "status_code": 200,
@@ -8934,12 +8533,12 @@
         },
         {
           "stage": "sitemap-child",
-          "url": "https://xsolla.com/sitemap/pages.xml",
+          "url": "https://xsolla.com/sitemap/blogs.xml",
           "outcome": "ok",
           "status_code": 200,
-          "final_url": "https://xsolla.com/sitemap/pages.xml",
+          "final_url": "https://xsolla.com/sitemap/blogs.xml",
           "content_type": "text/xml",
-          "item_count": 167,
+          "item_count": 492,
           "error": null
         },
         {
@@ -8950,6 +8549,16 @@
           "final_url": "https://xsolla.com/sitemap/newsroom.xml",
           "content_type": "text/xml",
           "item_count": 219,
+          "error": null
+        },
+        {
+          "stage": "sitemap-child",
+          "url": "https://xsolla.com/sitemap/pages.xml",
+          "outcome": "ok",
+          "status_code": 200,
+          "final_url": "https://xsolla.com/sitemap/pages.xml",
+          "content_type": "text/xml",
+          "item_count": 167,
           "error": null
         },
         {
@@ -8974,6 +8583,106 @@
         },
         {
           "stage": "article-enrich",
+          "url": "https://xsolla.com/partner-spotlight/turning-creator-campaigns-into-ongoing-content",
+          "outcome": "ok",
+          "status_code": 200,
+          "final_url": "https://xsolla.com/partner-spotlight/turning-creator-campaigns-into-ongoing-content",
+          "content_type": "text/html",
+          "item_count": 1,
+          "error": null
+        },
+        {
+          "stage": "article-enrich",
+          "url": "https://xsolla.com/blog",
+          "outcome": "ok",
+          "status_code": 200,
+          "final_url": "https://xsolla.com/blog",
+          "content_type": "text/html",
+          "item_count": 1,
+          "error": null
+        },
+        {
+          "stage": "article-enrich",
+          "url": "https://xsolla.com/newsroom/xsolla-elevates-game-commerce-with-a-vision-of-equal-access-showcasing-innovative-solutions-at-gdc-2024",
+          "outcome": "ok",
+          "status_code": 200,
+          "final_url": "https://xsolla.com/newsroom/xsolla-elevates-game-commerce-with-a-vision-of-equal-access-showcasing-innovative-solutions-at-gdc-2024",
+          "content_type": "text/html",
+          "item_count": 1,
+          "error": null
+        },
+        {
+          "stage": "article-enrich",
+          "url": "https://xsolla.com/newsroom/xsolla-to-showcase-innovative-solutions-for-cloud-gaming-digital-distribution-and-creating-more-ways-to-p-l-ay-with-mastercard-at-gdc-2023",
+          "outcome": "ok",
+          "status_code": 200,
+          "final_url": "https://xsolla.com/newsroom/xsolla-to-showcase-innovative-solutions-for-cloud-gaming-digital-distribution-and-creating-more-ways-to-p-l-ay-with-mastercard-at-gdc-2023",
+          "content_type": "text/html",
+          "item_count": 1,
+          "error": null
+        },
+        {
+          "stage": "article-enrich",
+          "url": "https://xsolla.com/parental-controls",
+          "outcome": "ok",
+          "status_code": 200,
+          "final_url": "https://xsolla.com/parental-controls",
+          "content_type": "text/html",
+          "item_count": 1,
+          "error": null
+        },
+        {
+          "stage": "article-enrich",
+          "url": "https://xsolla.com/newsroom/empowering-developers-to-monetize-anywhere-xsolla-expands-platform-support-for-cross-platform-direct-to-consumer-commerce",
+          "outcome": "ok",
+          "status_code": 200,
+          "final_url": "https://xsolla.com/newsroom/empowering-developers-to-monetize-anywhere-xsolla-expands-platform-support-for-cross-platform-direct-to-consumer-commerce",
+          "content_type": "text/html",
+          "item_count": 1,
+          "error": null
+        },
+        {
+          "stage": "article-enrich",
+          "url": "https://xsolla.com/catalog-management",
+          "outcome": "ok",
+          "status_code": 200,
+          "final_url": "https://xsolla.com/catalog-management",
+          "content_type": "text/html",
+          "item_count": 1,
+          "error": null
+        },
+        {
+          "stage": "article-enrich",
+          "url": "https://xsolla.com/blog/run-a-winter-sale-in-your-pc-game-store-2026",
+          "outcome": "ok",
+          "status_code": 200,
+          "final_url": "https://xsolla.com/blog/run-a-winter-sale-in-your-pc-game-store-2026",
+          "content_type": "text/html",
+          "item_count": 1,
+          "error": null
+        },
+        {
+          "stage": "article-enrich",
+          "url": "https://xsolla.com/blog/xsolla-and-stevenage-fc-gaming-without-barriers-inclusion",
+          "outcome": "ok",
+          "status_code": 200,
+          "final_url": "https://xsolla.com/blog/xsolla-and-stevenage-fc-gaming-without-barriers-inclusion",
+          "content_type": "text/html",
+          "item_count": 1,
+          "error": null
+        },
+        {
+          "stage": "article-enrich",
+          "url": "https://xsolla.com/blog/meet-cape-town-s-game-development-community-from-playtopia-to-xsolla-connect",
+          "outcome": "ok",
+          "status_code": 200,
+          "final_url": "https://xsolla.com/blog/meet-cape-town-s-game-development-community-from-playtopia-to-xsolla-connect",
+          "content_type": "text/html",
+          "item_count": 1,
+          "error": null
+        },
+        {
+          "stage": "article-enrich",
           "url": "https://xsolla.com/blog/a-new-investment-fund-takes-shape-for-game-studios-in-azerbaijan-and-the-wider-region",
           "outcome": "ok",
           "status_code": 200,
@@ -8991,26 +8700,6 @@
           "content_type": "text/html",
           "item_count": 1,
           "error": null
-        },
-        {
-          "stage": "article-enrich",
-          "url": "https://xsolla.com/partner-spotlight/turning-creator-campaigns-into-ongoing-content",
-          "outcome": "ok",
-          "status_code": 200,
-          "final_url": "https://xsolla.com/partner-spotlight/turning-creator-campaigns-into-ongoing-content",
-          "content_type": "text/html",
-          "item_count": 1,
-          "error": null
-        },
-        {
-          "stage": "article-enrich",
-          "url": "https://xsolla.com/sctl/xsolla-japan",
-          "outcome": "ok",
-          "status_code": 200,
-          "final_url": "https://xsolla.com/sctl/xsolla-japan",
-          "content_type": "text/html",
-          "item_count": 1,
-          "error": null
         }
       ],
       "rejection_summary": {},
@@ -9021,12 +8710,12 @@
       "source_id": "xsolla-ru",
       "source_name": "Xsolla RU",
       "status": "warning",
-      "checked_at": "2026-12-03T06:39:55Z",
+      "checked_at": "2026-12-04T06:29:14Z",
       "method": "none",
       "fetched_count": 0,
       "accepted_count": 0,
       "new_count": 0,
-      "elapsed_ms": 1307,
+      "elapsed_ms": 1581,
       "error": "No accepted recent dated articles",
       "failure_kind": "no_recent_articles",
       "discovered_feeds": [],
@@ -9133,12 +8822,12 @@
       "source_id": "secrets-tbank-ru",
       "source_name": "Бизнес-секреты",
       "status": "warning",
-      "checked_at": "2026-12-03T06:38:56Z",
+      "checked_at": "2026-12-04T06:28:26Z",
       "method": "none",
       "fetched_count": 0,
       "accepted_count": 0,
       "new_count": 0,
-      "elapsed_ms": 1277,
+      "elapsed_ms": 631,
       "error": "No accepted recent dated articles",
       "failure_kind": "tls",
       "discovered_feeds": [],
@@ -9240,12 +8929,12 @@
       "source_id": "kinzhal-media",
       "source_name": "Кинжал",
       "status": "ok",
-      "checked_at": "2026-12-03T06:39:05Z",
+      "checked_at": "2026-12-04T06:28:35Z",
       "method": "feed",
       "fetched_count": 30,
       "accepted_count": 4,
-      "new_count": 0,
-      "elapsed_ms": 2132,
+      "new_count": 1,
+      "elapsed_ms": 3733,
       "error": null,
       "failure_kind": null,
       "discovered_feeds": [
@@ -9279,9 +8968,9 @@
       },
       "rejection_examples": {
         "too_old": [
+          "https://kinzhal.media/5let",
           "https://kinzhal.media/sorevnovatel",
-          "https://kinzhal.media/chto-takoe-trudogolizm",
-          "https://kinzhal.media/pokolenie-beta"
+          "https://kinzhal.media/chto-takoe-trudogolizm"
         ]
       },
       "manual_check": null
@@ -9290,12 +8979,12 @@
       "source_id": "t-j-ru",
       "source_name": "Т—Ж",
       "status": "ok",
-      "checked_at": "2026-12-03T06:39:07Z",
+      "checked_at": "2026-12-04T06:28:36Z",
       "method": "sitemap",
       "fetched_count": 12,
       "accepted_count": 12,
       "new_count": 12,
-      "elapsed_ms": 13315,
+      "elapsed_ms": 16711,
       "error": null,
       "failure_kind": null,
       "discovered_feeds": [],
@@ -9400,7 +9089,7 @@
           "status_code": 200,
           "final_url": "https://t-j.ru/sitemap-articles.xml",
           "content_type": "application/xml",
-          "item_count": 65054,
+          "item_count": 65192,
           "error": null
         },
         {
@@ -9420,7 +9109,7 @@
           "status_code": 200,
           "final_url": "https://t-j.ru/sitemap-tags.xml",
           "content_type": "application/xml",
-          "item_count": 1819,
+          "item_count": 1821,
           "error": null
         },
         {
@@ -9455,120 +9144,120 @@
         },
         {
           "stage": "article-enrich",
-          "url": "https://t-j.ru/gta6-best-cars/",
+          "url": "https://t-j.ru/pishu-blog-s-pomoshchiu-neiroseti-i-ne-schitaiu-chto-eto-nechestno/",
           "outcome": "ok",
           "status_code": 200,
-          "final_url": "https://t-j.ru/cdwuid/mc-probe?o=L2d0YTYtYmVzdC1jYXJzLw",
+          "final_url": "https://t-j.ru/cdwuid/mc-probe?o=L3Bpc2h1LWJsb2ctcy1wb21vc2hjaGl1LW5laXJvc2V0aS1pLW5lLXNjaGl0YWl1LWNodG8tZXRvLW5lY2hlc3Ruby8",
           "content_type": "text/html",
           "item_count": 1,
           "error": null
         },
         {
           "stage": "article-enrich",
-          "url": "https://t-j.ru/new-year-gifts-for-him/",
+          "url": "https://t-j.ru/ushla-epokha-uorren-baffett-1930-2026/",
           "outcome": "ok",
           "status_code": 200,
-          "final_url": "https://t-j.ru/cdwuid/mc-probe?o=L25ldy15ZWFyLWdpZnRzLWZvci1oaW0v",
+          "final_url": "https://t-j.ru/cdwuid/mc-probe?o=L3VzaGxhLWVwb2toYS11b3JyZW4tYmFmZmV0dC0xOTMwLTIwMjYv",
           "content_type": "text/html",
           "item_count": 1,
           "error": null
         },
         {
           "stage": "article-enrich",
-          "url": "https://t-j.ru/what-is-coriander/",
+          "url": "https://t-j.ru/podpisalis-na-kanal-v-telegram-a-teper-poprobuite-ego-naiti/",
           "outcome": "ok",
           "status_code": 200,
-          "final_url": "https://t-j.ru/cdwuid/mc-probe?o=L3doYXQtaXMtY29yaWFuZGVyLw",
+          "final_url": "https://t-j.ru/cdwuid/mc-probe?o=L3BvZHBpc2FsaXMtbmEta2FuYWwtdi10ZWxlZ3JhbS1hLXRlcGVyLXBvcHJvYnVpdGUtZWdvLW5haXRpLw",
           "content_type": "text/html",
           "item_count": 1,
           "error": null
         },
         {
           "stage": "article-enrich",
-          "url": "https://t-j.ru/kurs-dobra-2026/",
+          "url": "https://t-j.ru/food-tasting-gribnoe-morozhenoe/",
           "outcome": "ok",
           "status_code": 200,
-          "final_url": "https://t-j.ru/cdwuid/mc-probe?o=L2t1cnMtZG9icmEtMjAyNi8",
+          "final_url": "https://t-j.ru/cdwuid/mc-probe?o=L2Zvb2QtdGFzdGluZy1ncmlibm9lLW1vcm96aGVub2Uv",
           "content_type": "text/html",
           "item_count": 1,
           "error": null
         },
         {
           "stage": "article-enrich",
-          "url": "https://t-j.ru/list/freeze-house/",
+          "url": "https://t-j.ru/opros-pro-uvolnenie-rez-2026/",
           "outcome": "ok",
           "status_code": 200,
-          "final_url": "https://t-j.ru/cdwuid/mc-probe?o=L2xpc3QvZnJlZXplLWhvdXNlLw",
+          "final_url": "https://t-j.ru/cdwuid/mc-probe?o=L29wcm9zLXByby11dm9sbmVuaWUtcmV6LTIwMjYv",
           "content_type": "text/html",
           "item_count": 1,
           "error": null
         },
         {
           "stage": "article-enrich",
-          "url": "https://t-j.ru/eukharis-v-nachale-dekabria/",
+          "url": "https://t-j.ru/tennis-v-98/",
           "outcome": "ok",
           "status_code": 200,
-          "final_url": "https://t-j.ru/cdwuid/mc-probe?o=L2V1a2hhcmlzLXYtbmFjaGFsZS1kZWthYnJpYS8",
+          "final_url": "https://t-j.ru/cdwuid/mc-probe?o=L3Rlbm5pcy12LTk4Lw",
           "content_type": "text/html",
           "item_count": 1,
           "error": null
         },
         {
           "stage": "article-enrich",
-          "url": "https://t-j.ru/stoit-li-ukhazhivat-za-lukovitsei-tsiklamena/",
+          "url": "https://t-j.ru/holiday-heart/",
           "outcome": "ok",
           "status_code": 200,
-          "final_url": "https://t-j.ru/cdwuid/mc-probe?o=L3N0b2l0LWxpLXVraGF6aGl2YXQtemEtbHVrb3ZpdHNlaS10c2lrbGFtZW5hLw",
+          "final_url": "https://t-j.ru/cdwuid/mc-probe?o=L2hvbGlkYXktaGVhcnQv",
           "content_type": "text/html",
           "item_count": 1,
           "error": null
         },
         {
           "stage": "article-enrich",
-          "url": "https://t-j.ru/meditsina-ne-dolzhna-byt-besplatnoi-opinion/",
+          "url": "https://t-j.ru/short/women-psychology-books/",
           "outcome": "ok",
           "status_code": 200,
-          "final_url": "https://t-j.ru/cdwuid/mc-probe?o=L21lZGl0c2luYS1uZS1kb2x6aG5hLWJ5dC1iZXNwbGF0bm9pLW9waW5pb24v",
+          "final_url": "https://t-j.ru/cdwuid/mc-probe?o=L3Nob3J0L3dvbWVuLXBzeWNob2xvZ3ktYm9va3Mv",
           "content_type": "text/html",
           "item_count": 1,
           "error": null
         },
         {
           "stage": "article-enrich",
-          "url": "https://t-j.ru/korporatsii-liubiat-zhenshchin-do-45-hate/",
+          "url": "https://t-j.ru/news/ulysses-joyce-new-translation/",
           "outcome": "ok",
           "status_code": 200,
-          "final_url": "https://t-j.ru/cdwuid/mc-probe?o=L2tvcnBvcmF0c2lpLWxpdWJpYXQtemhlbnNoY2hpbi1kby00NS1oYXRlLw",
+          "final_url": "https://t-j.ru/cdwuid/mc-probe?o=L25ld3MvdWx5c3Nlcy1qb3ljZS1uZXctdHJhbnNsYXRpb24v",
           "content_type": "text/html",
           "item_count": 1,
           "error": null
         },
         {
           "stage": "article-enrich",
-          "url": "https://t-j.ru/diary-uchitel-repetitor-lenoblast-130k/",
+          "url": "https://t-j.ru/mini-krossvord-269/",
           "outcome": "ok",
           "status_code": 200,
-          "final_url": "https://t-j.ru/cdwuid/mc-probe?o=L2RpYXJ5LXVjaGl0ZWwtcmVwZXRpdG9yLWxlbm9ibGFzdC0xMzBrLw",
+          "final_url": "https://t-j.ru/cdwuid/mc-probe?o=L21pbmkta3Jvc3N2b3JkLTI2OS8",
           "content_type": "text/html",
           "item_count": 1,
           "error": null
         },
         {
           "stage": "article-enrich",
-          "url": "https://t-j.ru/how-to-watch-conjuring/",
+          "url": "https://t-j.ru/short/ski-turkey/",
           "outcome": "ok",
           "status_code": 200,
-          "final_url": "https://t-j.ru/cdwuid/mc-probe?o=L2hvdy10by13YXRjaC1jb25qdXJpbmcv",
+          "final_url": "https://t-j.ru/cdwuid/mc-probe?o=L3Nob3J0L3NraS10dXJrZXkv",
           "content_type": "text/html",
           "item_count": 1,
           "error": null
         },
         {
           "stage": "article-enrich",
-          "url": "https://t-j.ru/mini-krossvord-268/",
+          "url": "https://t-j.ru/warren-buffett-definitive-biography/",
           "outcome": "ok",
           "status_code": 200,
-          "final_url": "https://t-j.ru/cdwuid/mc-probe?o=L21pbmkta3Jvc3N2b3JkLTI2OC8",
+          "final_url": "https://t-j.ru/cdwuid/mc-probe?o=L3dhcnJlbi1idWZmZXR0LWRlZmluaXRpdmUtYmlvZ3JhcGh5Lw",
           "content_type": "text/html",
           "item_count": 1,
           "error": null
