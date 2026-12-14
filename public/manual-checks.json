@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T06:32:30Z",
-  "count": 19,
+  "generated_at": "2026-12-14T06:45:29Z",
+  "count": 21,
   "checks": [
     {
       "source_id": "appfigures-com",
@@ -103,6 +103,15 @@
       "instruction": "Проверить URL в обычном браузере. Если открывается, найти официальный RSS или подтвердить необходимость внешнего RSS-прокси."
     },
     {
+      "source_id": "metacoregames-com",
+      "source_name": "Metacore",
+      "failure_kind": "timeout",
+      "priority": "medium",
+      "reason": "sitemap_needs_path_filter",
+      "url": "https://metacoregames.com/sitemap.xml",
+      "instruction": "Открыть sitemap и указать, какой дочерний sitemap или URL-префикс содержит именно новости: /blog/, /news/, /insights/ или другой."
+    },
+    {
       "source_id": "say-games",
       "source_name": "SayGames",
       "failure_kind": "no_articles_found",
@@ -110,6 +119,15 @@
       "reason": "source_structure_unknown",
       "url": "https://say.games/",
       "instruction": "Найти на сайте раздел новостей, официальный RSS или sitemap с публикациями и прислать URL."
+    },
+    {
+      "source_id": "go-sensortower-com",
+      "source_name": "Sensor Tower Resources",
+      "failure_kind": "timeout",
+      "priority": "high",
+      "reason": "redirected_to_other_domain",
+      "url": "https://go.sensortower.com/",
+      "instruction": "Открыть источник и подтвердить, что редирект на sensortower.com ожидаем. Если бренд поглощён или закрыт — удалить либо объединить источник."
     },
     {
       "source_id": "tech-eu",
