@@ -1,16 +1,8 @@
 # Что желательно проверить вручную
 
-Обновлено: `2026-12-14T06:45:29Z`
+Обновлено: `2026-12-15T06:35:44Z`
 
 Источники с обычным статусом `no_recent_articles` сюда не включаются: они технически исправны, но не публиковались в текущем окне.
-
-## Sensor Tower Resources (`go-sensortower-com`)
-
-- Приоритет: **high**
-- Причина: `redirected_to_other_domain`
-- Проверить: https://go.sensortower.com/
-- Действие: Открыть источник и подтвердить, что редирект на sensortower.com ожидаем. Если бренд поглощён или закрыт — удалить либо объединить источник.
-- Отбраковка: `{}`
 
 ## Appfigures (`appfigures-com`)
 
@@ -36,22 +28,6 @@
 - Действие: Проверить URL в обычном браузере. Если открывается, найти официальный RSS или подтвердить необходимость внешнего RSS-прокси.
 - Отбраковка: `{}`
 
-## Elite Game Developers (`elitegamedevelopers-substack-com`)
-
-- Приоритет: **medium**
-- Причина: `blocked_on_github_runner`
-- Проверить: https://elitegamedevelopers.substack.com/
-- Действие: Проверить URL в обычном браузере. Если открывается, найти официальный RSS или подтвердить необходимость внешнего RSS-прокси.
-- Отбраковка: `{}`
-
-## GamingonPhone (`gamingonphone-com`)
-
-- Приоритет: **medium**
-- Причина: `blocked_on_github_runner`
-- Проверить: https://gamingonphone.com/
-- Действие: Проверить URL в обычном браузере. Если открывается, найти официальный RSS или подтвердить необходимость внешнего RSS-прокси.
-- Отбраковка: `{}`
-
 ## Liquid & Grit (`blog-liquidandgrit-com`)
 
 - Приоритет: **medium**
@@ -60,43 +36,19 @@
 - Действие: Проверить URL в обычном браузере. Если открывается, найти официальный RSS или подтвердить необходимость внешнего RSS-прокси.
 - Отбраковка: `{"too_old": 10}`
 
-## Matej Lancaric Substack (`lancaric-substack-com`)
-
-- Приоритет: **medium**
-- Причина: `blocked_on_github_runner`
-- Проверить: https://lancaric.substack.com/
-- Действие: Проверить URL в обычном браузере. Если открывается, найти официальный RSS или подтвердить необходимость внешнего RSS-прокси.
-- Отбраковка: `{}`
-
-## Metacore (`metacoregames-com`)
-
-- Приоритет: **medium**
-- Причина: `sitemap_needs_path_filter`
-- Проверить: https://metacoregames.com/sitemap.xml
-- Действие: Открыть sitemap и указать, какой дочерний sitemap или URL-префикс содержит именно новости: /blog/, /news/, /insights/ или другой.
-- Отбраковка: `{}`
-
-## Tech.eu (`tech-eu`)
-
-- Приоритет: **medium**
-- Причина: `blocked_on_github_runner`
-- Проверить: https://tech.eu/
-- Действие: Проверить URL в обычном браузере. Если открывается, найти официальный RSS или подтвердить необходимость внешнего RSS-прокси.
-- Отбраковка: `{}`
-
-## TechBriefly (`techbriefly-com`)
-
-- Приоритет: **medium**
-- Причина: `blocked_on_github_runner`
-- Проверить: https://techbriefly.com/
-- Действие: Проверить URL в обычном браузере. Если открывается, найти официальный RSS или подтвердить необходимость внешнего RSS-прокси.
-- Отбраковка: `{}`
-
 ## AppQuantum (`appquantum-com`)
 
 - Приоритет: **low**
 - Причина: `source_structure_unknown`
 - Проверить: https://appquantum.com/
+- Действие: Найти на сайте раздел новостей, официальный RSS или sitemap с публикациями и прислать URL.
+- Отбраковка: `{}`
+
+## citybiz (`citybiz-co`)
+
+- Приоритет: **low**
+- Причина: `source_structure_unknown`
+- Проверить: https://citybiz.co/
 - Действие: Найти на сайте раздел новостей, официальный RSS или sitemap с публикациями и прислать URL.
 - Отбраковка: `{}`
 
@@ -124,11 +76,51 @@
 - Действие: Найти на сайте раздел новостей, официальный RSS или sitemap с публикациями и прислать URL.
 - Отбраковка: `{}`
 
+## Mobidictum (`mobidictum-com`)
+
+- Приоритет: **low**
+- Причина: `source_structure_unknown`
+- Проверить: https://mobidictum.com/
+- Действие: Найти на сайте раздел новостей, официальный RSS или sitemap с публикациями и прислать URL.
+- Отбраковка: `{}`
+
+## MobileAction / MAF (`maf-ad`)
+
+- Приоритет: **low**
+- Причина: `source_structure_unknown`
+- Проверить: https://maf.ad/
+- Действие: Найти на сайте раздел новостей, официальный RSS или sitemap с публикациями и прислать URL.
+- Отбраковка: `{}`
+
+## Naavik (`naavik-co`)
+
+- Приоритет: **low**
+- Причина: `source_structure_unknown`
+- Проверить: https://naavik.co/
+- Действие: Найти на сайте раздел новостей, официальный RSS или sitemap с публикациями и прислать URL.
+- Отбраковка: `{}`
+
 ## SayGames (`say-games`)
 
 - Приоритет: **low**
 - Причина: `source_structure_unknown`
 - Проверить: https://say.games/
+- Действие: Найти на сайте раздел новостей, официальный RSS или sitemap с публикациями и прислать URL.
+- Отбраковка: `{}`
+
+## Tenjin (`tenjin-com`)
+
+- Приоритет: **low**
+- Причина: `source_structure_unknown`
+- Проверить: https://tenjin.com/
+- Действие: Найти на сайте раздел новостей, официальный RSS или sitemap с публикациями и прислать URL.
+- Отбраковка: `{}`
+
+## Tenjin Blog (`blog-tenjin-com`)
+
+- Приоритет: **low**
+- Причина: `source_structure_unknown`
+- Проверить: https://blog.tenjin.com/
 - Действие: Найти на сайте раздел новостей, официальный RSS или sitemap с публикациями и прислать URL.
 - Отбраковка: `{}`
 

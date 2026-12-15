@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T06:45:29Z",
-  "count": 21,
+  "generated_at": "2026-12-15T06:35:44Z",
+  "count": 20,
   "checks": [
     {
       "source_id": "appfigures-com",
@@ -40,22 +40,13 @@
       "instruction": "Проверить URL в обычном браузере. Если открывается, найти официальный RSS или подтвердить необходимость внешнего RSS-прокси."
     },
     {
-      "source_id": "elitegamedevelopers-substack-com",
-      "source_name": "Elite Game Developers",
-      "failure_kind": "blocked",
-      "priority": "medium",
-      "reason": "blocked_on_github_runner",
-      "url": "https://elitegamedevelopers.substack.com/",
-      "instruction": "Проверить URL в обычном браузере. Если открывается, найти официальный RSS или подтвердить необходимость внешнего RSS-прокси."
-    },
-    {
-      "source_id": "gamingonphone-com",
-      "source_name": "GamingonPhone",
-      "failure_kind": "blocked",
-      "priority": "medium",
-      "reason": "blocked_on_github_runner",
-      "url": "https://gamingonphone.com/",
-      "instruction": "Проверить URL в обычном браузере. Если открывается, найти официальный RSS или подтвердить необходимость внешнего RSS-прокси."
+      "source_id": "citybiz-co",
+      "source_name": "citybiz",
+      "failure_kind": "unknown",
+      "priority": "low",
+      "reason": "source_structure_unknown",
+      "url": "https://citybiz.co/",
+      "instruction": "Найти на сайте раздел новостей, официальный RSS или sitemap с публикациями и прислать URL."
     },
     {
       "source_id": "homagames-com",
@@ -94,22 +85,31 @@
       "instruction": "Проверить URL в обычном браузере. Если открывается, найти официальный RSS или подтвердить необходимость внешнего RSS-прокси."
     },
     {
-      "source_id": "lancaric-substack-com",
-      "source_name": "Matej Lancaric Substack",
-      "failure_kind": "blocked",
-      "priority": "medium",
-      "reason": "blocked_on_github_runner",
-      "url": "https://lancaric.substack.com/",
-      "instruction": "Проверить URL в обычном браузере. Если открывается, найти официальный RSS или подтвердить необходимость внешнего RSS-прокси."
+      "source_id": "mobidictum-com",
+      "source_name": "Mobidictum",
+      "failure_kind": "unknown",
+      "priority": "low",
+      "reason": "source_structure_unknown",
+      "url": "https://mobidictum.com/",
+      "instruction": "Найти на сайте раздел новостей, официальный RSS или sitemap с публикациями и прислать URL."
     },
     {
-      "source_id": "metacoregames-com",
-      "source_name": "Metacore",
-      "failure_kind": "timeout",
-      "priority": "medium",
-      "reason": "sitemap_needs_path_filter",
-      "url": "https://metacoregames.com/sitemap.xml",
-      "instruction": "Открыть sitemap и указать, какой дочерний sitemap или URL-префикс содержит именно новости: /blog/, /news/, /insights/ или другой."
+      "source_id": "maf-ad",
+      "source_name": "MobileAction / MAF",
+      "failure_kind": "unknown",
+      "priority": "low",
+      "reason": "source_structure_unknown",
+      "url": "https://maf.ad/",
+      "instruction": "Найти на сайте раздел новостей, официальный RSS или sitemap с публикациями и прислать URL."
+    },
+    {
+      "source_id": "naavik-co",
+      "source_name": "Naavik",
+      "failure_kind": "unknown",
+      "priority": "low",
+      "reason": "source_structure_unknown",
+      "url": "https://naavik.co/",
+      "instruction": "Найти на сайте раздел новостей, официальный RSS или sitemap с публикациями и прислать URL."
     },
     {
       "source_id": "say-games",
@@ -121,31 +121,22 @@
       "instruction": "Найти на сайте раздел новостей, официальный RSS или sitemap с публикациями и прислать URL."
     },
     {
-      "source_id": "go-sensortower-com",
-      "source_name": "Sensor Tower Resources",
+      "source_id": "tenjin-com",
+      "source_name": "Tenjin",
       "failure_kind": "timeout",
-      "priority": "high",
-      "reason": "redirected_to_other_domain",
-      "url": "https://go.sensortower.com/",
-      "instruction": "Открыть источник и подтвердить, что редирект на sensortower.com ожидаем. Если бренд поглощён или закрыт — удалить либо объединить источник."
+      "priority": "low",
+      "reason": "source_structure_unknown",
+      "url": "https://tenjin.com/",
+      "instruction": "Найти на сайте раздел новостей, официальный RSS или sitemap с публикациями и прислать URL."
     },
     {
-      "source_id": "tech-eu",
-      "source_name": "Tech.eu",
-      "failure_kind": "blocked",
-      "priority": "medium",
-      "reason": "blocked_on_github_runner",
-      "url": "https://tech.eu/",
-      "instruction": "Проверить URL в обычном браузере. Если открывается, найти официальный RSS или подтвердить необходимость внешнего RSS-прокси."
-    },
-    {
-      "source_id": "techbriefly-com",
-      "source_name": "TechBriefly",
-      "failure_kind": "blocked",
-      "priority": "medium",
-      "reason": "blocked_on_github_runner",
-      "url": "https://techbriefly.com/",
-      "instruction": "Проверить URL в обычном браузере. Если открывается, найти официальный RSS или подтвердить необходимость внешнего RSS-прокси."
+      "source_id": "blog-tenjin-com",
+      "source_name": "Tenjin Blog",
+      "failure_kind": "timeout",
+      "priority": "low",
+      "reason": "source_structure_unknown",
+      "url": "https://blog.tenjin.com/",
+      "instruction": "Найти на сайте раздел новостей, официальный RSS или sitemap с публикациями и прислать URL."
     },
     {
       "source_id": "resources-tenjin-com",
