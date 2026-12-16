@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T06:35:44Z",
-  "count": 20,
+  "generated_at": "2026-12-16T06:27:17Z",
+  "count": 23,
   "checks": [
     {
       "source_id": "appfigures-com",
@@ -49,6 +49,15 @@
       "instruction": "Найти на сайте раздел новостей, официальный RSS или sitemap с публикациями и прислать URL."
     },
     {
+      "source_id": "gamingonphone-com",
+      "source_name": "GamingonPhone",
+      "failure_kind": "blocked",
+      "priority": "medium",
+      "reason": "blocked_on_github_runner",
+      "url": "https://gamingonphone.com/",
+      "instruction": "Проверить URL в обычном браузере. Если открывается, найти официальный RSS или подтвердить необходимость внешнего RSS-прокси."
+    },
+    {
       "source_id": "homagames-com",
       "source_name": "Homa",
       "failure_kind": "no_articles_found",
@@ -85,6 +94,15 @@
       "instruction": "Проверить URL в обычном браузере. Если открывается, найти официальный RSS или подтвердить необходимость внешнего RSS-прокси."
     },
     {
+      "source_id": "metacoregames-com",
+      "source_name": "Metacore",
+      "failure_kind": "timeout",
+      "priority": "medium",
+      "reason": "sitemap_needs_path_filter",
+      "url": "https://metacoregames.com/sitemap.xml",
+      "instruction": "Открыть sitemap и указать, какой дочерний sitemap или URL-префикс содержит именно новости: /blog/, /news/, /insights/ или другой."
+    },
+    {
       "source_id": "mobidictum-com",
       "source_name": "Mobidictum",
       "failure_kind": "unknown",
@@ -119,6 +137,15 @@
       "reason": "source_structure_unknown",
       "url": "https://say.games/",
       "instruction": "Найти на сайте раздел новостей, официальный RSS или sitemap с публикациями и прислать URL."
+    },
+    {
+      "source_id": "techbriefly-com",
+      "source_name": "TechBriefly",
+      "failure_kind": "blocked",
+      "priority": "medium",
+      "reason": "blocked_on_github_runner",
+      "url": "https://techbriefly.com/",
+      "instruction": "Проверить URL в обычном браузере. Если открывается, найти официальный RSS или подтвердить необходимость внешнего RSS-прокси."
     },
     {
       "source_id": "tenjin-com",
