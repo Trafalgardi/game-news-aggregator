@@ -1,12 +1,12 @@
 # Диагностика источников
 
-Обновлено: `2026-12-17T06:27:31Z`
+Обновлено: `2026-12-18T06:27:16Z`
 
 Исключено вручную: **5**
 
 ## Сводка
 
-- `no_recent_articles`: **27**
+- `no_recent_articles`: **26**
 - `blocked`: **9**
 - `no_articles_found`: **5**
 - `timeout`: **3**
@@ -23,7 +23,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `659 ms`
+- Время: `568 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `9`
 
@@ -45,7 +45,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `4200 ms`
+- Время: `4826 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `12`
 
@@ -70,7 +70,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `2122 ms`
+- Время: `1939 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `9`
 
@@ -92,7 +92,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `1073 ms`
+- Время: `1363 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `8`
 
@@ -105,6 +105,21 @@
   - `robots` → `error` — https://hybridcasual.appquantum.com/robots.txt — HTTPError: 403 Client Error: Forbidden for url: https://hybridcasual.appquantum.com/robots.txt
   - `sitemap` → `error` — https://hybridcasual.appquantum.com/sitemap.xml — HTTPError: 403 Client Error: Forbidden for url: https://hybridcasual.appquantum.com/sitemap.xml
 
+### AppsFlyer (`appsflyer-com`)
+
+- Статус: `warning`
+- Категория: `no_recent_articles`
+- Метод: `feed-common`
+- Получено кандидатов: `10`
+- Принято: `0`
+- Причины отбраковки: `{"too_old": 10}`
+- Время: `854 ms`
+- Ошибка: `No accepted recent dated articles`
+- Попыток: `2`
+
+  - `homepage` → `ok` — https://appsflyer.com/
+  - `feed-common` → `ok` — https://www.appsflyer.com:443/feed
+
 ### Apptica (`apptica-com`)
 
 - Статус: `warning`
@@ -113,7 +128,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `5297 ms`
+- Время: `5542 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `11`
 
@@ -129,21 +144,6 @@
   - `sitemap-child` → `ok` — https://apptica.com/sitemap-0.xml
   - `sitemap-child` → `ok` — https://apptica.com/blog/sitemap.xml
 
-### Azur Games Blog (`azurgames-com`)
-
-- Статус: `warning`
-- Категория: `no_recent_articles`
-- Метод: `feed-common`
-- Получено кандидатов: `9`
-- Принято: `0`
-- Причины отбраковки: `{"too_old": 9}`
-- Время: `1885 ms`
-- Ошибка: `No accepted recent dated articles`
-- Попыток: `2`
-
-  - `homepage` → `ok` — https://azurgames.com/
-  - `feed-common` → `ok` — https://azurgames.com/feed
-
 ### Business of Apps (`businessofapps-com`)
 
 - Статус: `warning`
@@ -152,7 +152,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `408 ms`
+- Время: `425 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `8`
 
@@ -173,7 +173,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `3015 ms`
+- Время: `1295 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `9`
 
@@ -195,7 +195,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `1804 ms`
+- Время: `1842 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `14`
 
@@ -222,7 +222,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `591 ms`
+- Время: `1196 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `9`
 
@@ -244,7 +244,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `249 ms`
+- Время: `381 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `8`
 
@@ -257,6 +257,21 @@
   - `robots` → `error` — https://elitegamedevelopers.substack.com/robots.txt — HTTPError: 403 Client Error: Forbidden for url: https://elitegamedevelopers.substack.com/robots.txt
   - `sitemap` → `error` — https://elitegamedevelopers.substack.com/sitemap.xml — HTTPError: 403 Client Error: Forbidden for url: https://elitegamedevelopers.substack.com/sitemap.xml
 
+### GameRefinery (`gamerefinery-com`)
+
+- Статус: `warning`
+- Категория: `no_recent_articles`
+- Метод: `feed`
+- Получено кандидатов: `10`
+- Принято: `0`
+- Причины отбраковки: `{"too_old": 10}`
+- Время: `2169 ms`
+- Ошибка: `No accepted recent dated articles`
+- Попыток: `2`
+
+  - `homepage` → `ok` — https://gamerefinery.com/
+  - `feed-discovered` → `ok` — https://www.gamerefinery.com/feed/
+
 ### GamingonPhone (`gamingonphone-com`)
 
 - Статус: `warning`
@@ -265,7 +280,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `298 ms`
+- Время: `425 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `8`
 
@@ -286,7 +301,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `371 ms`
+- Время: `978 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `9`
 
@@ -308,7 +323,7 @@
 - Получено кандидатов: `10`
 - Принято: `0`
 - Причины отбраковки: `{"too_old": 10}`
-- Время: `822 ms`
+- Время: `834 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `2`
 
@@ -323,7 +338,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `67921 ms`
+- Время: `70464 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `8`
 
@@ -344,7 +359,7 @@
 - Получено кандидатов: `11`
 - Принято: `0`
 - Причины отбраковки: `{"too_old": 11}`
-- Время: `753 ms`
+- Время: `642 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `2`
 
@@ -359,7 +374,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `1411 ms`
+- Время: `2479 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `8`
 
@@ -380,7 +395,7 @@
 - Получено кандидатов: `10`
 - Принято: `0`
 - Причины отбраковки: `{"too_old": 10}`
-- Время: `245 ms`
+- Время: `388 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `2`
 
@@ -395,7 +410,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `12399 ms`
+- Время: `12617 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `15`
 
@@ -423,7 +438,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `631 ms`
+- Время: `608 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `8`
 
@@ -444,7 +459,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `648 ms`
+- Время: `828 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `9`
 
@@ -466,7 +481,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `10749 ms`
+- Время: `9758 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `9`
 
@@ -488,39 +503,27 @@
 - Получено кандидатов: `10`
 - Принято: `0`
 - Причины отбраковки: `{"too_old": 10}`
-- Время: `2411 ms`
+- Время: `3953 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `2`
 
   - `homepage` → `ok` — https://maf.ad/
   - `feed-discovered` → `ok` — https://maf.ad/en/feed/
 
-### Playgama (`wiki-playgama-com`)
+### PreMortem Games (`premortem-games`)
 
 - Статус: `warning`
 - Категория: `no_recent_articles`
-- Метод: `sitemap`
-- Получено кандидатов: `2`
+- Метод: `feed`
+- Получено кандидатов: `10`
 - Принято: `0`
-- Причины отбраковки: `{"too_old": 2}`
-- Время: `4455 ms`
+- Причины отбраковки: `{"too_old": 10}`
+- Время: `1698 ms`
 - Ошибка: `No accepted recent dated articles`
-- Попыток: `14`
+- Попыток: `2`
 
-  - `homepage` → `ok` — https://wiki.playgama.com/
-  - `feed-common` → `error` — https://wiki.playgama.com/playgama/feed — HTTPError: 404 Client Error: Not Found for url: https://wiki.playgama.com/playgama/feed
-  - `feed-common` → `error` — https://wiki.playgama.com/playgama/rss — HTTPError: 404 Client Error: Not Found for url: https://wiki.playgama.com/playgama/rss
-  - `feed-common` → `error` — https://wiki.playgama.com/playgama/rss.xml — HTTPError: 404 Client Error: Not Found for url: https://wiki.playgama.com/playgama/rss.xml
-  - `feed-common` → `error` — https://wiki.playgama.com/playgama/feed.xml — HTTPError: 404 Client Error: Not Found for url: https://wiki.playgama.com/playgama/feed.xml
-  - `feed-common` → `error` — https://wiki.playgama.com/playgama/atom.xml — HTTPError: 404 Client Error: Not Found for url: https://wiki.playgama.com/playgama/atom.xml
-  - `html-listing` → `empty` — https://wiki.playgama.com/playgama
-  - `robots` → `ok` — https://wiki.playgama.com/robots.txt
-  - `sitemap` → `ok` — https://wiki.playgama.com/playgama/sitemap.xml
-  - `sitemap-child` → `ok` — https://wiki.playgama.com/playgama/sitemap-pages.xml
-  - `sitemap-child` → `ok` — https://wiki.playgama.com/playgama/how-to-fix-issues/sitemap-pages.xml
-  - `sitemap-child` → `ok` — https://wiki.playgama.com/playgama/bridge-sdk-v1/sitemap-pages.xml
-  - `article-enrich` → `ok` — https://wiki.playgama.com/playgama/mcp/tools
-  - `article-enrich` → `ok` — https://wiki.playgama.com/playgama/mcp
+  - `homepage` → `ok` — https://premortem.games/
+  - `feed-discovered` → `ok` — https://premortem.games/feed/
 
 ### ProGameDev (`progamedev-net`)
 
@@ -530,7 +533,7 @@
 - Получено кандидатов: `10`
 - Принято: `0`
 - Причины отбраковки: `{"too_old": 10}`
-- Время: `2050 ms`
+- Время: `2539 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `2`
 
@@ -545,7 +548,7 @@
 - Получено кандидатов: `9`
 - Принято: `0`
 - Причины отбраковки: `{"too_old": 9}`
-- Время: `4256 ms`
+- Время: `4615 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `2`
 
@@ -560,7 +563,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `926 ms`
+- Время: `790 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `9`
 
@@ -582,7 +585,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `2565 ms`
+- Время: `2396 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `15`
 
@@ -610,7 +613,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `4563 ms`
+- Время: `6381 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `15`
 
@@ -638,7 +641,7 @@
 - Получено кандидатов: `10`
 - Принято: `0`
 - Причины отбраковки: `{"too_old": 10}`
-- Время: `1073 ms`
+- Время: `886 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `2`
 
@@ -653,7 +656,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `2766 ms`
+- Время: `3567 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `9`
 
@@ -675,7 +678,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `437 ms`
+- Время: `570 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `8`
 
@@ -696,7 +699,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `322 ms`
+- Время: `405 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `8`
 
@@ -709,36 +712,6 @@
   - `robots` → `error` — https://techbriefly.com/robots.txt — HTTPError: 403 Client Error: Forbidden for url: https://techbriefly.com/robots.txt
   - `sitemap` → `error` — https://techbriefly.com/sitemap.xml — HTTPError: 403 Client Error: Forbidden for url: https://techbriefly.com/sitemap.xml
 
-### Tenjin (`tenjin-com`)
-
-- Статус: `warning`
-- Категория: `no_recent_articles`
-- Метод: `feed`
-- Получено кандидатов: `10`
-- Принято: `0`
-- Причины отбраковки: `{"too_old": 10}`
-- Время: `273 ms`
-- Ошибка: `No accepted recent dated articles`
-- Попыток: `2`
-
-  - `homepage` → `ok` — https://tenjin.com/
-  - `feed-discovered` → `ok` — https://tenjin.com/feed/
-
-### Tenjin Blog (`blog-tenjin-com`)
-
-- Статус: `warning`
-- Категория: `no_recent_articles`
-- Метод: `feed`
-- Получено кандидатов: `10`
-- Принято: `0`
-- Причины отбраковки: `{"too_old": 10}`
-- Время: `1555 ms`
-- Ошибка: `No accepted recent dated articles`
-- Попыток: `2`
-
-  - `homepage` → `ok` — https://blog.tenjin.com/
-  - `feed-discovered` → `ok` — https://tenjin.com/feed/
-
 ### Tenjin Resources (`resources-tenjin-com`)
 
 - Статус: `warning`
@@ -747,7 +720,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `1412 ms`
+- Время: `2695 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `8`
 
@@ -768,7 +741,7 @@
 - Получено кандидатов: `20`
 - Принято: `0`
 - Причины отбраковки: `{"too_old": 20}`
-- Время: `1447 ms`
+- Время: `1650 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `2`
 
@@ -783,7 +756,7 @@
 - Получено кандидатов: `40`
 - Принято: `0`
 - Причины отбраковки: `{"too_old": 40}`
-- Время: `1641 ms`
+- Время: `1662 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `2`
 
@@ -798,7 +771,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `64469 ms`
+- Время: `64739 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `8`
 
@@ -819,7 +792,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `64626 ms`
+- Время: `65020 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `8`
 
@@ -840,7 +813,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `259 ms`
+- Время: `433 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `9`
 
@@ -862,7 +835,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `5984 ms`
+- Время: `9607 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `21`
 
@@ -896,7 +869,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `199 ms`
+- Время: `551 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `9`
 
@@ -918,7 +891,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `3533 ms`
+- Время: `850 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `9`
 
@@ -940,7 +913,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `1485 ms`
+- Время: `1894 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `9`
 
@@ -962,7 +935,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `2637 ms`
+- Время: `2195 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `8`
 
