@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "last_run_at": "2026-12-18T06:27:16Z",
+  "last_run_at": "2026-12-19T06:25:14Z",
   "sources": {
     "80-lv": {
-      "last_checked_at": "2026-12-18T06:25:18Z",
+      "last_checked_at": "2026-12-19T06:23:15Z",
       "status": "ok",
       "method": "feed-common",
       "new_count": 10,
@@ -18,10 +18,10 @@
       "manual_check": null
     },
     "app2top-ru": {
-      "last_checked_at": "2026-12-18T06:25:15Z",
+      "last_checked_at": "2026-12-19T06:23:13Z",
       "status": "ok",
       "method": "feed",
-      "new_count": 13,
+      "new_count": 9,
       "consecutive_errors": 0,
       "last_error": null,
       "failure_kind": null,
@@ -37,10 +37,10 @@
       "manual_check": null
     },
     "appmagic-rocks": {
-      "last_checked_at": "2026-12-18T06:25:26Z",
+      "last_checked_at": "2026-12-19T06:23:25Z",
       "status": "ok",
       "method": "sitemap",
-      "new_count": 0,
+      "new_count": 1,
       "consecutive_errors": 0,
       "last_error": null,
       "failure_kind": null,
@@ -55,12 +55,12 @@
         "https://appmagic.rocks/sitemap.xml"
       ],
       "rejection_summary": {
-        "too_old": 10
+        "too_old": 9
       },
       "manual_check": null
     },
     "appquantum-com": {
-      "last_checked_at": "2026-12-18T06:25:35Z",
+      "last_checked_at": "2026-12-19T06:23:35Z",
       "status": "warning",
       "method": "none",
       "new_count": 0,
@@ -80,10 +80,10 @@
       }
     },
     "azurgames-com": {
-      "last_checked_at": "2026-12-18T06:25:27Z",
+      "last_checked_at": "2026-12-19T06:23:26Z",
       "status": "ok",
       "method": "feed-common",
-      "new_count": 1,
+      "new_count": 0,
       "consecutive_errors": 0,
       "last_error": null,
       "failure_kind": null,
@@ -97,7 +97,7 @@
       "manual_check": null
     },
     "businessofapps-com": {
-      "last_checked_at": "2026-12-18T06:25:17Z",
+      "last_checked_at": "2026-12-19T06:23:14Z",
       "status": "warning",
       "method": "none",
       "new_count": 0,
@@ -117,7 +117,7 @@
       }
     },
     "crazylabs-com": {
-      "last_checked_at": "2026-12-18T06:25:34Z",
+      "last_checked_at": "2026-12-19T06:23:33Z",
       "status": "warning",
       "method": "none",
       "new_count": 0,
@@ -132,10 +132,10 @@
       "manual_check": null
     },
     "deconstructoroffun-com": {
-      "last_checked_at": "2026-12-18T06:25:12Z",
+      "last_checked_at": "2026-12-19T06:23:10Z",
       "status": "ok",
       "method": "sitemap",
-      "new_count": 1,
+      "new_count": 0,
       "consecutive_errors": 0,
       "last_error": null,
       "failure_kind": null,
@@ -147,10 +147,10 @@
       "manual_check": null
     },
     "dev-by": {
-      "last_checked_at": "2026-12-18T06:25:18Z",
+      "last_checked_at": "2026-12-19T06:23:15Z",
       "status": "ok",
       "method": "feed-common",
-      "new_count": 10,
+      "new_count": 11,
       "consecutive_errors": 0,
       "last_error": null,
       "failure_kind": null,
@@ -163,10 +163,10 @@
       "manual_check": null
     },
     "devby-io": {
-      "last_checked_at": "2026-12-18T06:25:23Z",
+      "last_checked_at": "2026-12-19T06:23:21Z",
       "status": "ok",
       "method": "feed-common",
-      "new_count": 10,
+      "new_count": 11,
       "consecutive_errors": 0,
       "last_error": null,
       "failure_kind": null,
@@ -179,7 +179,7 @@
       "manual_check": null
     },
     "dtf-ru": {
-      "last_checked_at": "2026-12-18T06:25:17Z",
+      "last_checked_at": "2026-12-19T06:23:15Z",
       "status": "ok",
       "method": "feed-common",
       "new_count": 12,
@@ -194,7 +194,7 @@
       "manual_check": null
     },
     "gamedeveloper-com": {
-      "last_checked_at": "2026-12-18T06:25:20Z",
+      "last_checked_at": "2026-12-19T06:23:17Z",
       "status": "ok",
       "method": "feed-common",
       "new_count": 4,
@@ -207,12 +207,12 @@
       ],
       "discovered_sitemaps": [],
       "rejection_summary": {
-        "too_old": 32
+        "too_old": 31
       },
       "manual_check": null
     },
     "gameanalytics-com": {
-      "last_checked_at": "2026-12-18T06:25:34Z",
+      "last_checked_at": "2026-12-19T06:23:34Z",
       "status": "ok",
       "method": "sitemap",
       "new_count": 0,
@@ -231,10 +231,10 @@
       "manual_check": null
     },
     "newsletter-gamediscover-co": {
-      "last_checked_at": "2026-12-18T06:25:12Z",
+      "last_checked_at": "2026-12-19T06:23:10Z",
       "status": "ok",
       "method": "feed",
-      "new_count": 0,
+      "new_count": 1,
       "consecutive_errors": 0,
       "last_error": null,
       "failure_kind": null,
@@ -248,7 +248,7 @@
       "manual_check": null
     },
     "gamerefinery-com": {
-      "last_checked_at": "2026-12-18T06:25:32Z",
+      "last_checked_at": "2026-12-19T06:23:29Z",
       "status": "warning",
       "method": "feed",
       "new_count": 0,
@@ -266,10 +266,10 @@
       "manual_check": null
     },
     "gamesindustry-biz": {
-      "last_checked_at": "2026-12-18T06:25:15Z",
+      "last_checked_at": "2026-12-19T06:23:13Z",
       "status": "ok",
       "method": "feed",
-      "new_count": 6,
+      "new_count": 5,
       "consecutive_errors": 0,
       "last_error": null,
       "failure_kind": null,
@@ -278,12 +278,12 @@
       ],
       "discovered_sitemaps": [],
       "rejection_summary": {
-        "too_old": 15
+        "too_old": 17
       },
       "manual_check": null
     },
     "gamingonphone-com": {
-      "last_checked_at": "2026-12-18T06:25:21Z",
+      "last_checked_at": "2026-12-19T06:23:18Z",
       "status": "warning",
       "method": "none",
       "new_count": 0,
@@ -303,7 +303,7 @@
       }
     },
     "homagames-com": {
-      "last_checked_at": "2026-12-18T06:25:35Z",
+      "last_checked_at": "2026-12-19T06:23:36Z",
       "status": "warning",
       "method": "none",
       "new_count": 0,
@@ -323,7 +323,7 @@
       }
     },
     "howtomarketagame-com": {
-      "last_checked_at": "2026-12-18T06:25:12Z",
+      "last_checked_at": "2026-12-19T06:23:10Z",
       "status": "warning",
       "method": "feed",
       "new_count": 0,
@@ -341,42 +341,47 @@
       "manual_check": null
     },
     "mobidictum-com": {
-      "last_checked_at": "2026-12-18T06:25:16Z",
-      "status": "ok",
-      "method": "feed",
-      "new_count": 3,
-      "consecutive_errors": 0,
-      "last_error": null,
-      "failure_kind": null,
-      "discovered_feeds": [
-        "https://mobidictum.com/feed/"
-      ],
-      "discovered_sitemaps": [],
-      "rejection_summary": {
-        "too_old": 1
-      },
-      "manual_check": null
-    },
-    "maf-ad": {
-      "last_checked_at": "2026-12-18T06:25:28Z",
+      "last_checked_at": "2026-12-19T06:23:14Z",
       "status": "warning",
-      "method": "feed",
+      "method": "none",
       "new_count": 0,
       "consecutive_errors": 0,
       "last_error": "No accepted recent dated articles",
-      "failure_kind": "no_recent_articles",
-      "discovered_feeds": [
-        "https://maf.ad/en/feed/",
-        "https://maf.ad/en/comments/feed/"
+      "failure_kind": "unknown",
+      "discovered_feeds": [],
+      "discovered_sitemaps": [
+        "https://mobidictum.com/sitemap_index.xml"
       ],
-      "discovered_sitemaps": [],
-      "rejection_summary": {
-        "too_old": 10
-      },
-      "manual_check": null
+      "rejection_summary": {},
+      "manual_check": {
+        "priority": "low",
+        "reason": "source_structure_unknown",
+        "url": "https://mobidictum.com/",
+        "instruction": "Найти на сайте раздел новостей, официальный RSS или sitemap с публикациями и прислать URL."
+      }
+    },
+    "maf-ad": {
+      "last_checked_at": "2026-12-19T06:23:27Z",
+      "status": "warning",
+      "method": "none",
+      "new_count": 0,
+      "consecutive_errors": 0,
+      "last_error": "No accepted recent dated articles",
+      "failure_kind": "unknown",
+      "discovered_feeds": [],
+      "discovered_sitemaps": [
+        "https://maf.ad/sitemap_index.xml"
+      ],
+      "rejection_summary": {},
+      "manual_check": {
+        "priority": "low",
+        "reason": "source_structure_unknown",
+        "url": "https://maf.ad/",
+        "instruction": "Найти на сайте раздел новостей, официальный RSS или sitemap с публикациями и прислать URL."
+      }
     },
     "mobilegamer-biz": {
-      "last_checked_at": "2026-12-18T06:25:15Z",
+      "last_checked_at": "2026-12-19T06:23:13Z",
       "status": "ok",
       "method": "feed",
       "new_count": 1,
@@ -392,28 +397,30 @@
       "manual_check": null
     },
     "naavik-co": {
-      "last_checked_at": "2026-12-18T06:25:12Z",
-      "status": "ok",
-      "method": "feed",
+      "last_checked_at": "2026-12-19T06:23:11Z",
+      "status": "warning",
+      "method": "none",
       "new_count": 0,
       "consecutive_errors": 0,
-      "last_error": null,
-      "failure_kind": null,
-      "discovered_feeds": [
-        "https://naavik.co/feed/",
-        "https://naavik.co/comments/feed/"
+      "last_error": "No accepted recent dated articles",
+      "failure_kind": "unknown",
+      "discovered_feeds": [],
+      "discovered_sitemaps": [
+        "https://naavik.co/sitemap_index.xml"
       ],
-      "discovered_sitemaps": [],
-      "rejection_summary": {
-        "too_old": 9
-      },
-      "manual_check": null
+      "rejection_summary": {},
+      "manual_check": {
+        "priority": "low",
+        "reason": "source_structure_unknown",
+        "url": "https://naavik.co/",
+        "instruction": "Найти на сайте раздел новостей, официальный RSS или sitemap с публикациями и прислать URL."
+      }
     },
     "pocketgamer-biz": {
-      "last_checked_at": "2026-12-18T06:25:14Z",
+      "last_checked_at": "2026-12-19T06:23:13Z",
       "status": "ok",
       "method": "feed-common",
-      "new_count": 9,
+      "new_count": 10,
       "consecutive_errors": 0,
       "last_error": null,
       "failure_kind": null,
@@ -427,7 +434,7 @@
       "manual_check": null
     },
     "supersonic-com": {
-      "last_checked_at": "2026-12-18T06:25:26Z",
+      "last_checked_at": "2026-12-19T06:23:25Z",
       "status": "warning",
       "method": "feed",
       "new_count": 0,
@@ -445,7 +452,7 @@
       "manual_check": null
     },
     "tap-nation-io": {
-      "last_checked_at": "2026-12-18T06:25:29Z",
+      "last_checked_at": "2026-12-19T06:23:28Z",
       "status": "warning",
       "method": "none",
       "new_count": 0,
@@ -460,7 +467,7 @@
       "manual_check": null
     },
     "blog-udonis-co": {
-      "last_checked_at": "2026-12-18T06:25:33Z",
+      "last_checked_at": "2026-12-19T06:23:32Z",
       "status": "warning",
       "method": "feed",
       "new_count": 0,
@@ -477,7 +484,7 @@
       "manual_check": null
     },
     "blog-unity-com": {
-      "last_checked_at": "2026-12-18T06:26:01Z",
+      "last_checked_at": "2026-12-19T06:24:00Z",
       "status": "warning",
       "method": "none",
       "new_count": 0,
@@ -497,7 +504,7 @@
       }
     },
     "venturebeat-com": {
-      "last_checked_at": "2026-12-18T06:25:18Z",
+      "last_checked_at": "2026-12-19T06:23:15Z",
       "status": "warning",
       "method": "none",
       "new_count": 0,
@@ -518,10 +525,10 @@
       }
     },
     "appdevelopermagazine-com": {
-      "last_checked_at": "2026-12-18T06:25:18Z",
+      "last_checked_at": "2026-12-19T06:23:16Z",
       "status": "ok",
       "method": "feed",
-      "new_count": 18,
+      "new_count": 24,
       "consecutive_errors": 0,
       "last_error": null,
       "failure_kind": null,
@@ -534,7 +541,7 @@
       "manual_check": null
     },
     "appfigures-com": {
-      "last_checked_at": "2026-12-18T06:25:47Z",
+      "last_checked_at": "2026-12-19T06:23:50Z",
       "status": "warning",
       "method": "none",
       "new_count": 0,
@@ -554,7 +561,7 @@
       }
     },
     "appodeal-com": {
-      "last_checked_at": "2026-12-18T06:25:47Z",
+      "last_checked_at": "2026-12-19T06:23:50Z",
       "status": "warning",
       "method": "none",
       "new_count": 0,
@@ -571,7 +578,7 @@
       "manual_check": null
     },
     "hybridcasual-appquantum-com": {
-      "last_checked_at": "2026-12-18T06:25:46Z",
+      "last_checked_at": "2026-12-19T06:23:48Z",
       "status": "warning",
       "method": "none",
       "new_count": 0,
@@ -591,7 +598,7 @@
       }
     },
     "appsflyer-com": {
-      "last_checked_at": "2026-12-18T06:25:47Z",
+      "last_checked_at": "2026-12-19T06:23:50Z",
       "status": "warning",
       "method": "feed-common",
       "new_count": 0,
@@ -608,7 +615,7 @@
       "manual_check": null
     },
     "apptica-com": {
-      "last_checked_at": "2026-12-18T06:25:38Z",
+      "last_checked_at": "2026-12-19T06:23:41Z",
       "status": "warning",
       "method": "none",
       "new_count": 0,
@@ -629,10 +636,10 @@
       "manual_check": null
     },
     "blockchaingamer-biz": {
-      "last_checked_at": "2026-12-18T06:25:19Z",
+      "last_checked_at": "2026-12-19T06:23:16Z",
       "status": "ok",
       "method": "feed",
-      "new_count": 2,
+      "new_count": 1,
       "consecutive_errors": 0,
       "last_error": null,
       "failure_kind": null,
@@ -642,31 +649,35 @@
       ],
       "discovered_sitemaps": [],
       "rejection_summary": {
-        "too_old": 3
+        "too_old": 2
       },
       "manual_check": null
     },
     "citybiz-co": {
-      "last_checked_at": "2026-12-18T06:25:23Z",
-      "status": "ok",
-      "method": "feed",
-      "new_count": 10,
+      "last_checked_at": "2026-12-19T06:23:21Z",
+      "status": "warning",
+      "method": "none",
+      "new_count": 0,
       "consecutive_errors": 0,
-      "last_error": null,
-      "failure_kind": null,
-      "discovered_feeds": [
-        "https://www.citybiz.co/feed/",
-        "https://www.citybiz.co/comments/feed/"
+      "last_error": "No accepted recent dated articles",
+      "failure_kind": "unknown",
+      "discovered_feeds": [],
+      "discovered_sitemaps": [
+        "https://citybiz.co/sitemap.xml"
       ],
-      "discovered_sitemaps": [],
       "rejection_summary": {},
-      "manual_check": null
+      "manual_check": {
+        "priority": "low",
+        "reason": "source_structure_unknown",
+        "url": "https://citybiz.co/",
+        "instruction": "Найти на сайте раздел новостей, официальный RSS или sitemap с публикациями и прислать URL."
+      }
     },
     "calcalistech-com": {
-      "last_checked_at": "2026-12-18T06:25:19Z",
+      "last_checked_at": "2026-12-19T06:23:16Z",
       "status": "ok",
       "method": "sitemap",
-      "new_count": 4,
+      "new_count": 10,
       "consecutive_errors": 0,
       "last_error": null,
       "failure_kind": null,
@@ -680,13 +691,11 @@
         "https://www.calcalist.co.il/api/google_site_map_image",
         "https://www.calcalist.co.il/api/google_site_map_video"
       ],
-      "rejection_summary": {
-        "too_old": 7
-      },
+      "rejection_summary": {},
       "manual_check": null
     },
     "data-ai": {
-      "last_checked_at": "2026-12-18T06:25:45Z",
+      "last_checked_at": "2026-12-19T06:23:48Z",
       "status": "warning",
       "method": "none",
       "new_count": 0,
@@ -710,7 +719,7 @@
       "manual_check": null
     },
     "playducky-com": {
-      "last_checked_at": "2026-12-18T06:25:47Z",
+      "last_checked_at": "2026-12-19T06:23:51Z",
       "status": "warning",
       "method": "none",
       "new_count": 0,
@@ -725,7 +734,7 @@
       "manual_check": null
     },
     "elitegamedevelopers-substack-com": {
-      "last_checked_at": "2026-12-18T06:25:12Z",
+      "last_checked_at": "2026-12-19T06:23:10Z",
       "status": "warning",
       "method": "none",
       "new_count": 0,
@@ -745,7 +754,7 @@
       }
     },
     "gamespress-com": {
-      "last_checked_at": "2026-12-18T06:25:20Z",
+      "last_checked_at": "2026-12-19T06:23:17Z",
       "status": "ok",
       "method": "feed",
       "new_count": 20,
@@ -762,7 +771,7 @@
       "manual_check": null
     },
     "hackernoon-com": {
-      "last_checked_at": "2026-12-18T06:25:21Z",
+      "last_checked_at": "2026-12-19T06:23:19Z",
       "status": "ok",
       "method": "feed-common",
       "new_count": 20,
@@ -777,7 +786,7 @@
       "manual_check": null
     },
     "is-com": {
-      "last_checked_at": "2026-12-18T06:26:05Z",
+      "last_checked_at": "2026-12-19T06:24:04Z",
       "status": "warning",
       "method": "none",
       "new_count": 0,
@@ -797,10 +806,10 @@
       }
     },
     "kwalee-com": {
-      "last_checked_at": "2026-12-18T06:25:37Z",
+      "last_checked_at": "2026-12-19T06:23:39Z",
       "status": "ok",
       "method": "sitemap",
-      "new_count": 12,
+      "new_count": 0,
       "consecutive_errors": 0,
       "last_error": null,
       "failure_kind": null,
@@ -812,7 +821,7 @@
       "manual_check": null
     },
     "liftoff-io": {
-      "last_checked_at": "2026-12-18T06:25:37Z",
+      "last_checked_at": "2026-12-19T06:23:39Z",
       "status": "warning",
       "method": "feed-common",
       "new_count": 0,
@@ -829,7 +838,7 @@
       "manual_check": null
     },
     "content-liftoff-io": {
-      "last_checked_at": "2026-12-18T06:25:38Z",
+      "last_checked_at": "2026-12-19T06:23:42Z",
       "status": "warning",
       "method": "none",
       "new_count": 0,
@@ -849,7 +858,7 @@
       }
     },
     "blog-liquidandgrit-com": {
-      "last_checked_at": "2026-12-18T06:25:48Z",
+      "last_checked_at": "2026-12-19T06:23:51Z",
       "status": "warning",
       "method": "feed-common",
       "new_count": 0,
@@ -871,7 +880,7 @@
       }
     },
     "lancaric-me": {
-      "last_checked_at": "2026-12-18T06:25:12Z",
+      "last_checked_at": "2026-12-19T06:23:10Z",
       "status": "warning",
       "method": "none",
       "new_count": 0,
@@ -888,7 +897,7 @@
       "manual_check": null
     },
     "lancaric-substack-com": {
-      "last_checked_at": "2026-12-18T06:25:12Z",
+      "last_checked_at": "2026-12-19T06:23:11Z",
       "status": "warning",
       "method": "none",
       "new_count": 0,
@@ -908,7 +917,7 @@
       }
     },
     "corporate-mattel-com": {
-      "last_checked_at": "2026-12-18T06:25:48Z",
+      "last_checked_at": "2026-12-19T06:23:51Z",
       "status": "warning",
       "method": "none",
       "new_count": 0,
@@ -923,7 +932,7 @@
       "manual_check": null
     },
     "maxpowergaming-co": {
-      "last_checked_at": "2026-12-18T06:25:32Z",
+      "last_checked_at": "2026-12-19T06:23:29Z",
       "status": "ok",
       "method": "feed",
       "new_count": 0,
@@ -940,7 +949,7 @@
       "manual_check": null
     },
     "metacoregames-com": {
-      "last_checked_at": "2026-12-18T06:25:49Z",
+      "last_checked_at": "2026-12-19T06:23:51Z",
       "status": "warning",
       "method": "none",
       "new_count": 0,
@@ -957,7 +966,7 @@
       "manual_check": null
     },
     "mintegral-com": {
-      "last_checked_at": "2026-12-18T06:25:49Z",
+      "last_checked_at": "2026-12-19T06:23:51Z",
       "status": "ok",
       "method": "sitemap",
       "new_count": 0,
@@ -974,10 +983,10 @@
       "manual_check": null
     },
     "nintendo-com": {
-      "last_checked_at": "2026-12-18T06:25:35Z",
+      "last_checked_at": "2026-12-19T06:23:34Z",
       "status": "ok",
       "method": "sitemap",
-      "new_count": 2,
+      "new_count": 0,
       "consecutive_errors": 0,
       "last_error": null,
       "failure_kind": null,
@@ -1039,10 +1048,10 @@
       "manual_check": null
     },
     "tech-onliner-by": {
-      "last_checked_at": "2026-12-18T06:25:21Z",
+      "last_checked_at": "2026-12-19T06:23:19Z",
       "status": "ok",
       "method": "feed",
-      "new_count": 13,
+      "new_count": 8,
       "consecutive_errors": 0,
       "last_error": null,
       "failure_kind": null,
@@ -1054,10 +1063,10 @@
       "manual_check": null
     },
     "pcgamer-com": {
-      "last_checked_at": "2026-12-18T06:25:22Z",
+      "last_checked_at": "2026-12-19T06:23:19Z",
       "status": "ok",
       "method": "feed",
-      "new_count": 20,
+      "new_count": 16,
       "consecutive_errors": 0,
       "last_error": null,
       "failure_kind": null,
@@ -1069,7 +1078,7 @@
       "manual_check": null
     },
     "blog-photonengine-com": {
-      "last_checked_at": "2026-12-18T06:25:51Z",
+      "last_checked_at": "2026-12-19T06:23:52Z",
       "status": "ok",
       "method": "feed",
       "new_count": 0,
@@ -1086,10 +1095,10 @@
       "manual_check": null
     },
     "wiki-playgama-com": {
-      "last_checked_at": "2026-12-18T06:25:41Z",
+      "last_checked_at": "2026-12-19T06:23:43Z",
       "status": "ok",
       "method": "sitemap",
-      "new_count": 1,
+      "new_count": 0,
       "consecutive_errors": 0,
       "last_error": null,
       "failure_kind": null,
@@ -1098,12 +1107,12 @@
         "https://wiki.playgama.com/playgama/sitemap.xml"
       ],
       "rejection_summary": {
-        "too_old": 3
+        "too_old": 2
       },
       "manual_check": null
     },
     "pocketgamer-com": {
-      "last_checked_at": "2026-12-18T06:25:17Z",
+      "last_checked_at": "2026-12-19T06:23:14Z",
       "status": "ok",
       "method": "feed-common",
       "new_count": 8,
@@ -1118,7 +1127,7 @@
       "manual_check": null
     },
     "premortem-games": {
-      "last_checked_at": "2026-12-18T06:25:12Z",
+      "last_checked_at": "2026-12-19T06:23:11Z",
       "status": "warning",
       "method": "feed",
       "new_count": 0,
@@ -1137,7 +1146,7 @@
       "manual_check": null
     },
     "progamedev-net": {
-      "last_checked_at": "2026-12-18T06:25:12Z",
+      "last_checked_at": "2026-12-19T06:23:10Z",
       "status": "warning",
       "method": "feed",
       "new_count": 0,
@@ -1155,7 +1164,7 @@
       "manual_check": null
     },
     "qubicgames-com": {
-      "last_checked_at": "2026-12-18T06:25:51Z",
+      "last_checked_at": "2026-12-19T06:23:52Z",
       "status": "warning",
       "method": "feed-common",
       "new_count": 0,
@@ -1172,10 +1181,10 @@
       "manual_check": null
     },
     "revenuecat-com": {
-      "last_checked_at": "2026-12-18T06:25:43Z",
+      "last_checked_at": "2026-12-19T06:23:44Z",
       "status": "ok",
       "method": "feed-common",
-      "new_count": 2,
+      "new_count": 1,
       "consecutive_errors": 0,
       "last_error": null,
       "failure_kind": null,
@@ -1189,7 +1198,7 @@
       "manual_check": null
     },
     "rotrends-com": {
-      "last_checked_at": "2026-12-18T06:25:52Z",
+      "last_checked_at": "2026-12-19T06:23:53Z",
       "status": "ok",
       "method": "sitemap",
       "new_count": 0,
@@ -1204,10 +1213,10 @@
       "manual_check": null
     },
     "rockpapershotgun-com": {
-      "last_checked_at": "2026-12-18T06:25:16Z",
+      "last_checked_at": "2026-12-19T06:23:14Z",
       "status": "ok",
       "method": "feed",
-      "new_count": 10,
+      "new_count": 9,
       "consecutive_errors": 0,
       "last_error": null,
       "failure_kind": null,
@@ -1219,7 +1228,7 @@
       "manual_check": null
     },
     "say-games": {
-      "last_checked_at": "2026-12-18T06:25:56Z",
+      "last_checked_at": "2026-12-19T06:23:56Z",
       "status": "warning",
       "method": "none",
       "new_count": 0,
@@ -1239,7 +1248,7 @@
       }
     },
     "sensortower-com": {
-      "last_checked_at": "2026-12-18T06:25:44Z",
+      "last_checked_at": "2026-12-19T06:23:45Z",
       "status": "warning",
       "method": "none",
       "new_count": 0,
@@ -1254,7 +1263,7 @@
       "manual_check": null
     },
     "go-sensortower-com": {
-      "last_checked_at": "2026-12-18T06:25:37Z",
+      "last_checked_at": "2026-12-19T06:23:40Z",
       "status": "warning",
       "method": "none",
       "new_count": 0,
@@ -1269,7 +1278,7 @@
       "manual_check": null
     },
     "singular-net": {
-      "last_checked_at": "2026-12-18T06:25:57Z",
+      "last_checked_at": "2026-12-19T06:23:57Z",
       "status": "ok",
       "method": "feed-common",
       "new_count": 0,
@@ -1286,7 +1295,7 @@
       "manual_check": null
     },
     "smartranking-ru": {
-      "last_checked_at": "2026-12-18T06:25:13Z",
+      "last_checked_at": "2026-12-19T06:23:11Z",
       "status": "ok",
       "method": "sitemap",
       "new_count": 1,
@@ -1301,7 +1310,7 @@
       "manual_check": null
     },
     "socialpeta-com": {
-      "last_checked_at": "2026-12-18T06:25:57Z",
+      "last_checked_at": "2026-12-19T06:23:57Z",
       "status": "ok",
       "method": "sitemap",
       "new_count": 0,
@@ -1316,7 +1325,7 @@
       "manual_check": null
     },
     "tech-eu": {
-      "last_checked_at": "2026-12-18T06:25:22Z",
+      "last_checked_at": "2026-12-19T06:23:20Z",
       "status": "warning",
       "method": "none",
       "new_count": 0,
@@ -1336,7 +1345,7 @@
       }
     },
     "techbriefly-com": {
-      "last_checked_at": "2026-12-18T06:25:23Z",
+      "last_checked_at": "2026-12-19T06:23:20Z",
       "status": "warning",
       "method": "none",
       "new_count": 0,
@@ -1356,10 +1365,10 @@
       }
     },
     "tenjin-com": {
-      "last_checked_at": "2026-12-18T06:25:44Z",
+      "last_checked_at": "2026-12-19T06:23:46Z",
       "status": "ok",
       "method": "feed",
-      "new_count": 1,
+      "new_count": 0,
       "consecutive_errors": 0,
       "last_error": null,
       "failure_kind": null,
@@ -1374,10 +1383,10 @@
       "manual_check": null
     },
     "blog-tenjin-com": {
-      "last_checked_at": "2026-12-18T06:25:58Z",
+      "last_checked_at": "2026-12-19T06:23:58Z",
       "status": "ok",
       "method": "feed",
-      "new_count": 1,
+      "new_count": 0,
       "consecutive_errors": 0,
       "last_error": null,
       "failure_kind": null,
@@ -1392,7 +1401,7 @@
       "manual_check": null
     },
     "resources-tenjin-com": {
-      "last_checked_at": "2026-12-18T06:25:59Z",
+      "last_checked_at": "2026-12-19T06:23:59Z",
       "status": "warning",
       "method": "none",
       "new_count": 0,
@@ -1412,7 +1421,7 @@
       }
     },
     "torick-ru": {
-      "last_checked_at": "2026-12-18T06:25:13Z",
+      "last_checked_at": "2026-12-19T06:23:12Z",
       "status": "warning",
       "method": "feed",
       "new_count": 0,
@@ -1430,7 +1439,7 @@
       "manual_check": null
     },
     "unity-com": {
-      "last_checked_at": "2026-12-18T06:25:45Z",
+      "last_checked_at": "2026-12-19T06:23:47Z",
       "status": "warning",
       "method": "none",
       "new_count": 0,
@@ -1450,7 +1459,7 @@
       }
     },
     "vkplay-ru": {
-      "last_checked_at": "2026-12-18T06:25:23Z",
+      "last_checked_at": "2026-12-19T06:23:21Z",
       "status": "warning",
       "method": "none",
       "new_count": 0,
@@ -1473,7 +1482,7 @@
       "manual_check": null
     },
     "voodoo-io": {
-      "last_checked_at": "2026-12-18T06:25:37Z",
+      "last_checked_at": "2026-12-19T06:23:40Z",
       "status": "warning",
       "method": "none",
       "new_count": 0,
@@ -1488,7 +1497,7 @@
       "manual_check": null
     },
     "blog-voodoo-io": {
-      "last_checked_at": "2026-12-18T06:25:36Z",
+      "last_checked_at": "2026-12-19T06:23:39Z",
       "status": "warning",
       "method": "none",
       "new_count": 0,
@@ -1503,10 +1512,10 @@
       "manual_check": null
     },
     "xsolla-com": {
-      "last_checked_at": "2026-12-18T06:26:02Z",
+      "last_checked_at": "2026-12-19T06:24:01Z",
       "status": "ok",
       "method": "sitemap",
-      "new_count": 1,
+      "new_count": 0,
       "consecutive_errors": 0,
       "last_error": null,
       "failure_kind": null,
@@ -1518,7 +1527,7 @@
       "manual_check": null
     },
     "xsolla-ru": {
-      "last_checked_at": "2026-12-18T06:26:04Z",
+      "last_checked_at": "2026-12-19T06:24:04Z",
       "status": "warning",
       "method": "none",
       "new_count": 0,
@@ -1533,7 +1542,7 @@
       "manual_check": null
     },
     "secrets-tbank-ru": {
-      "last_checked_at": "2026-12-18T06:25:14Z",
+      "last_checked_at": "2026-12-19T06:23:13Z",
       "status": "warning",
       "method": "none",
       "new_count": 0,
@@ -1553,10 +1562,10 @@
       }
     },
     "kinzhal-media": {
-      "last_checked_at": "2026-12-18T06:25:24Z",
+      "last_checked_at": "2026-12-19T06:23:22Z",
       "status": "ok",
       "method": "feed",
-      "new_count": 1,
+      "new_count": 0,
       "consecutive_errors": 0,
       "last_error": null,
       "failure_kind": null,
@@ -1565,12 +1574,12 @@
       ],
       "discovered_sitemaps": [],
       "rejection_summary": {
-        "too_old": 26
+        "too_old": 27
       },
       "manual_check": null
     },
     "t-j-ru": {
-      "last_checked_at": "2026-12-18T06:25:24Z",
+      "last_checked_at": "2026-12-19T06:23:24Z",
       "status": "ok",
       "method": "sitemap",
       "new_count": 12,
