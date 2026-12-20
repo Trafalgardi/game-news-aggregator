@@ -1,15 +1,14 @@
 # Диагностика источников
 
-Обновлено: `2026-12-19T06:25:14Z`
+Обновлено: `2026-12-20T06:26:03Z`
 
 Исключено вручную: **5**
 
 ## Сводка
 
-- `no_recent_articles`: **25**
+- `no_recent_articles`: **26**
 - `blocked`: **9**
 - `no_articles_found`: **5**
-- `unknown`: **4**
 - `timeout`: **3**
 - `rate_limited`: **1**
 - `tls`: **1**
@@ -24,7 +23,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `768 ms`
+- Время: `713 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `9`
 
@@ -46,7 +45,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `5984 ms`
+- Время: `5801 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `12`
 
@@ -71,7 +70,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `4018 ms`
+- Время: `1683 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `9`
 
@@ -93,7 +92,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `1632 ms`
+- Время: `1477 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `8`
 
@@ -114,7 +113,7 @@
 - Получено кандидатов: `10`
 - Принято: `0`
 - Причины отбраковки: `{"too_old": 10}`
-- Время: `757 ms`
+- Время: `955 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `2`
 
@@ -129,7 +128,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `6377 ms`
+- Время: `5697 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `11`
 
@@ -153,7 +152,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `328 ms`
+- Время: `441 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `8`
 
@@ -166,27 +165,6 @@
   - `robots` → `error` — https://businessofapps.com/robots.txt — HTTPError: 403 Client Error: Forbidden for url: https://businessofapps.com/robots.txt
   - `sitemap` → `error` — https://businessofapps.com/sitemap.xml — HTTPError: 403 Client Error: Forbidden for url: https://businessofapps.com/sitemap.xml
 
-### citybiz (`citybiz-co`)
-
-- Статус: `warning`
-- Категория: `unknown`
-- Метод: `none`
-- Получено кандидатов: `0`
-- Принято: `0`
-- Причины отбраковки: `{}`
-- Время: `1002 ms`
-- Ошибка: `No accepted recent dated articles`
-- Попыток: `8`
-
-  - `homepage` → `error` — https://citybiz.co/ — HTTPError: 415 Client Error: Unsupported Media Type for url: https://citybiz.co/
-  - `feed-common` → `error` — https://citybiz.co/feed — HTTPError: 415 Client Error: Unsupported Media Type for url: https://citybiz.co/feed
-  - `feed-common` → `error` — https://citybiz.co/rss — HTTPError: 415 Client Error: Unsupported Media Type for url: https://citybiz.co/rss
-  - `feed-common` → `error` — https://citybiz.co/rss.xml — HTTPError: 415 Client Error: Unsupported Media Type for url: https://citybiz.co/rss.xml
-  - `feed-common` → `error` — https://citybiz.co/feed.xml — HTTPError: 415 Client Error: Unsupported Media Type for url: https://citybiz.co/feed.xml
-  - `feed-common` → `error` — https://citybiz.co/atom.xml — HTTPError: 415 Client Error: Unsupported Media Type for url: https://citybiz.co/atom.xml
-  - `robots` → `ok` — https://citybiz.co/robots.txt
-  - `sitemap` → `error` — https://citybiz.co/sitemap.xml — HTTPError: 415 Client Error: Unsupported Media Type for url: https://citybiz.co/sitemap.xml
-
 ### CrazyLabs (`crazylabs-com`)
 
 - Статус: `warning`
@@ -195,7 +173,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `2894 ms`
+- Время: `1591 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `9`
 
@@ -217,7 +195,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `2542 ms`
+- Время: `1926 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `14`
 
@@ -244,7 +222,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `1622 ms`
+- Время: `784 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `9`
 
@@ -266,7 +244,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `221 ms`
+- Время: `338 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `8`
 
@@ -287,7 +265,7 @@
 - Получено кандидатов: `10`
 - Принято: `0`
 - Причины отбраковки: `{"too_old": 10}`
-- Время: `3645 ms`
+- Время: `2830 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `2`
 
@@ -302,7 +280,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `435 ms`
+- Время: `407 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `8`
 
@@ -323,7 +301,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `2869 ms`
+- Время: `788 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `9`
 
@@ -345,7 +323,7 @@
 - Получено кандидатов: `10`
 - Принято: `0`
 - Причины отбраковки: `{"too_old": 10}`
-- Время: `1066 ms`
+- Время: `1218 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `2`
 
@@ -360,7 +338,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `69628 ms`
+- Время: `68138 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `8`
 
@@ -381,7 +359,7 @@
 - Получено кандидатов: `11`
 - Принято: `0`
 - Причины отбраковки: `{"too_old": 11}`
-- Время: `806 ms`
+- Время: `646 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `2`
 
@@ -396,7 +374,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `2350 ms`
+- Время: `2587 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `8`
 
@@ -417,7 +395,7 @@
 - Получено кандидатов: `10`
 - Принято: `0`
 - Причины отбраковки: `{"too_old": 10}`
-- Время: `519 ms`
+- Время: `495 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `2`
 
@@ -432,7 +410,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `14596 ms`
+- Время: `12307 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `15`
 
@@ -460,7 +438,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `461 ms`
+- Время: `480 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `8`
 
@@ -481,7 +459,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `1044 ms`
+- Время: `896 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `9`
 
@@ -503,7 +481,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `12820 ms`
+- Время: `10962 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `9`
 
@@ -517,68 +495,20 @@
   - `robots` → `ok` — https://metacoregames.com/robots.txt
   - `sitemap` → `ok` — https://metacoregames.com/sitemap.xml
 
-### Mobidictum (`mobidictum-com`)
-
-- Статус: `warning`
-- Категория: `unknown`
-- Метод: `none`
-- Получено кандидатов: `0`
-- Принято: `0`
-- Причины отбраковки: `{}`
-- Время: `1807 ms`
-- Ошибка: `No accepted recent dated articles`
-- Попыток: `8`
-
-  - `homepage` → `error` — https://mobidictum.com/ — HTTPError: 415 Client Error: Unsupported Media Type for url: https://mobidictum.com/
-  - `feed-common` → `error` — https://mobidictum.com/feed — HTTPError: 415 Client Error: Unsupported Media Type for url: https://mobidictum.com/feed
-  - `feed-common` → `error` — https://mobidictum.com/rss — HTTPError: 415 Client Error: Unsupported Media Type for url: https://mobidictum.com/rss
-  - `feed-common` → `error` — https://mobidictum.com/rss.xml — HTTPError: 415 Client Error: Unsupported Media Type for url: https://mobidictum.com/rss.xml
-  - `feed-common` → `error` — https://mobidictum.com/feed.xml — HTTPError: 415 Client Error: Unsupported Media Type for url: https://mobidictum.com/feed.xml
-  - `feed-common` → `error` — https://mobidictum.com/atom.xml — HTTPError: 415 Client Error: Unsupported Media Type for url: https://mobidictum.com/atom.xml
-  - `robots` → `ok` — https://mobidictum.com/robots.txt
-  - `sitemap` → `error` — https://mobidictum.com/sitemap_index.xml — HTTPError: 415 Client Error: Unsupported Media Type for url: https://mobidictum.com/sitemap_index.xml
-
 ### MobileAction / MAF (`maf-ad`)
 
 - Статус: `warning`
-- Категория: `unknown`
-- Метод: `none`
-- Получено кандидатов: `0`
+- Категория: `no_recent_articles`
+- Метод: `feed`
+- Получено кандидатов: `10`
 - Принято: `0`
-- Причины отбраковки: `{}`
-- Время: `1524 ms`
+- Причины отбраковки: `{"too_old": 10}`
+- Время: `3133 ms`
 - Ошибка: `No accepted recent dated articles`
-- Попыток: `8`
+- Попыток: `2`
 
-  - `homepage` → `error` — https://maf.ad/ — HTTPError: 415 Client Error: Unsupported Media Type for url: https://maf.ad/
-  - `feed-common` → `error` — https://maf.ad/feed — HTTPError: 415 Client Error: Unsupported Media Type for url: https://maf.ad/feed
-  - `feed-common` → `error` — https://maf.ad/rss — HTTPError: 415 Client Error: Unsupported Media Type for url: https://maf.ad/rss
-  - `feed-common` → `error` — https://maf.ad/rss.xml — HTTPError: 415 Client Error: Unsupported Media Type for url: https://maf.ad/rss.xml
-  - `feed-common` → `error` — https://maf.ad/feed.xml — HTTPError: 415 Client Error: Unsupported Media Type for url: https://maf.ad/feed.xml
-  - `feed-common` → `error` — https://maf.ad/atom.xml — HTTPError: 415 Client Error: Unsupported Media Type for url: https://maf.ad/atom.xml
-  - `robots` → `ok` — https://maf.ad/robots.txt
-  - `sitemap` → `error` — https://maf.ad/sitemap_index.xml — HTTPError: 415 Client Error: Unsupported Media Type for url: https://maf.ad/sitemap_index.xml
-
-### Naavik (`naavik-co`)
-
-- Статус: `warning`
-- Категория: `unknown`
-- Метод: `none`
-- Получено кандидатов: `0`
-- Принято: `0`
-- Причины отбраковки: `{}`
-- Время: `1749 ms`
-- Ошибка: `No accepted recent dated articles`
-- Попыток: `8`
-
-  - `homepage` → `error` — https://naavik.co/ — HTTPError: 415 Client Error: Unsupported Media Type for url: https://naavik.co/
-  - `feed-common` → `error` — https://naavik.co/feed — HTTPError: 415 Client Error: Unsupported Media Type for url: https://naavik.co/feed
-  - `feed-common` → `error` — https://naavik.co/rss — HTTPError: 415 Client Error: Unsupported Media Type for url: https://naavik.co/rss
-  - `feed-common` → `error` — https://naavik.co/rss.xml — HTTPError: 415 Client Error: Unsupported Media Type for url: https://naavik.co/rss.xml
-  - `feed-common` → `error` — https://naavik.co/feed.xml — HTTPError: 415 Client Error: Unsupported Media Type for url: https://naavik.co/feed.xml
-  - `feed-common` → `error` — https://naavik.co/atom.xml — HTTPError: 415 Client Error: Unsupported Media Type for url: https://naavik.co/atom.xml
-  - `robots` → `ok` — https://naavik.co/robots.txt
-  - `sitemap` → `error` — https://naavik.co/sitemap_index.xml — HTTPError: 415 Client Error: Unsupported Media Type for url: https://naavik.co/sitemap_index.xml
+  - `homepage` → `ok` — https://maf.ad/
+  - `feed-discovered` → `ok` — https://maf.ad/en/feed/
 
 ### PreMortem Games (`premortem-games`)
 
@@ -588,7 +518,7 @@
 - Получено кандидатов: `10`
 - Принято: `0`
 - Причины отбраковки: `{"too_old": 10}`
-- Время: `2033 ms`
+- Время: `2357 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `2`
 
@@ -603,7 +533,7 @@
 - Получено кандидатов: `10`
 - Принято: `0`
 - Причины отбраковки: `{"too_old": 10}`
-- Время: `2358 ms`
+- Время: `2437 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `2`
 
@@ -618,7 +548,7 @@
 - Получено кандидатов: `9`
 - Принято: `0`
 - Причины отбраковки: `{"too_old": 9}`
-- Время: `5040 ms`
+- Время: `4294 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `2`
 
@@ -633,7 +563,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `1098 ms`
+- Время: `913 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `9`
 
@@ -655,7 +585,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `3575 ms`
+- Время: `1766 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `15`
 
@@ -683,7 +613,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `2413 ms`
+- Время: `3015 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `15`
 
@@ -711,7 +641,7 @@
 - Получено кандидатов: `10`
 - Принято: `0`
 - Причины отбраковки: `{"too_old": 10}`
-- Время: `1300 ms`
+- Время: `962 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `2`
 
@@ -726,7 +656,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `6280 ms`
+- Время: `2617 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `9`
 
@@ -748,7 +678,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `527 ms`
+- Время: `719 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `8`
 
@@ -769,7 +699,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `431 ms`
+- Время: `435 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `8`
 
@@ -790,7 +720,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `2155 ms`
+- Время: `2297 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `8`
 
@@ -811,7 +741,7 @@
 - Получено кандидатов: `20`
 - Принято: `0`
 - Причины отбраковки: `{"too_old": 20}`
-- Время: `2160 ms`
+- Время: `1569 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `2`
 
@@ -823,15 +753,15 @@
 - Статус: `warning`
 - Категория: `no_recent_articles`
 - Метод: `feed`
-- Получено кандидатов: `40`
+- Получено кандидатов: `20`
 - Принято: `0`
-- Причины отбраковки: `{"too_old": 40}`
-- Время: `1173 ms`
+- Причины отбраковки: `{"too_old": 20}`
+- Время: `6296 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `2`
 
   - `homepage` → `ok` — https://blog.udonis.co/
-  - `feed-discovered` → `ok` — https://www.blog.udonis.co/rss.xml
+  - `feed-discovered` → `ok` — https://www.blog.udonis.co/feed.xml
 
 ### Unity (`unity-com`)
 
@@ -841,7 +771,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `64955 ms`
+- Время: `64705 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `8`
 
@@ -862,7 +792,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `64951 ms`
+- Время: `65069 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `8`
 
@@ -883,7 +813,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `167 ms`
+- Время: `458 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `9`
 
@@ -905,7 +835,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `8622 ms`
+- Время: `10766 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `21`
 
@@ -939,7 +869,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `1233 ms`
+- Время: `1049 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `9`
 
@@ -961,7 +891,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `636 ms`
+- Время: `698 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `9`
 
@@ -983,7 +913,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `2240 ms`
+- Время: `1920 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `9`
 
@@ -1005,7 +935,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `1393 ms`
+- Время: `2417 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `8`
 
