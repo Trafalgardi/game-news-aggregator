@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T06:28:48Z",
-  "count": 22,
+  "generated_at": "2026-12-23T06:28:46Z",
+  "count": 26,
   "checks": [
     {
       "source_id": "appfigures-com",
@@ -49,6 +49,24 @@
       "instruction": "Найти на сайте раздел новостей, официальный RSS или sitemap с публикациями и прислать URL."
     },
     {
+      "source_id": "elitegamedevelopers-substack-com",
+      "source_name": "Elite Game Developers",
+      "failure_kind": "blocked",
+      "priority": "medium",
+      "reason": "blocked_on_github_runner",
+      "url": "https://elitegamedevelopers.substack.com/",
+      "instruction": "Проверить URL в обычном браузере. Если открывается, найти официальный RSS или подтвердить необходимость внешнего RSS-прокси."
+    },
+    {
+      "source_id": "gamingonphone-com",
+      "source_name": "GamingonPhone",
+      "failure_kind": "blocked",
+      "priority": "medium",
+      "reason": "blocked_on_github_runner",
+      "url": "https://gamingonphone.com/",
+      "instruction": "Проверить URL в обычном браузере. Если открывается, найти официальный RSS или подтвердить необходимость внешнего RSS-прокси."
+    },
+    {
       "source_id": "homagames-com",
       "source_name": "Homa",
       "failure_kind": "no_articles_found",
@@ -82,6 +100,15 @@
       "priority": "medium",
       "reason": "blocked_on_github_runner",
       "url": "https://blog.liquidandgrit.com/feed",
+      "instruction": "Проверить URL в обычном браузере. Если открывается, найти официальный RSS или подтвердить необходимость внешнего RSS-прокси."
+    },
+    {
+      "source_id": "lancaric-substack-com",
+      "source_name": "Matej Lancaric Substack",
+      "failure_kind": "blocked",
+      "priority": "medium",
+      "reason": "blocked_on_github_runner",
+      "url": "https://lancaric.substack.com/",
       "instruction": "Проверить URL в обычном браузере. Если открывается, найти официальный RSS или подтвердить необходимость внешнего RSS-прокси."
     },
     {
@@ -121,15 +148,6 @@
       "instruction": "Найти на сайте раздел новостей, официальный RSS или sitemap с публикациями и прислать URL."
     },
     {
-      "source_id": "qubicgames-com",
-      "source_name": "QubicGames",
-      "failure_kind": "no_articles_found",
-      "priority": "high",
-      "reason": "redirected_to_other_domain",
-      "url": "https://qubicgames.com/",
-      "instruction": "Открыть источник и подтвердить, что редирект на delist.progreso.pl ожидаем. Если бренд поглощён или закрыт — удалить либо объединить источник."
-    },
-    {
       "source_id": "say-games",
       "source_name": "SayGames",
       "failure_kind": "no_articles_found",
@@ -137,6 +155,24 @@
       "reason": "source_structure_unknown",
       "url": "https://say.games/",
       "instruction": "Найти на сайте раздел новостей, официальный RSS или sitemap с публикациями и прислать URL."
+    },
+    {
+      "source_id": "tech-eu",
+      "source_name": "Tech.eu",
+      "failure_kind": "blocked",
+      "priority": "medium",
+      "reason": "blocked_on_github_runner",
+      "url": "https://tech.eu/",
+      "instruction": "Проверить URL в обычном браузере. Если открывается, найти официальный RSS или подтвердить необходимость внешнего RSS-прокси."
+    },
+    {
+      "source_id": "techbriefly-com",
+      "source_name": "TechBriefly",
+      "failure_kind": "blocked",
+      "priority": "medium",
+      "reason": "blocked_on_github_runner",
+      "url": "https://techbriefly.com/",
+      "instruction": "Проверить URL в обычном браузере. Если открывается, найти официальный RSS или подтвердить необходимость внешнего RSS-прокси."
     },
     {
       "source_id": "tenjin-com",
