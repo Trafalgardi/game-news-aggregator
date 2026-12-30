@@ -1,15 +1,15 @@
 # Диагностика источников
 
-Обновлено: `2026-12-29T06:28:43Z`
+Обновлено: `2026-12-30T06:29:00Z`
 
 Исключено вручную: **5**
 
 ## Сводка
 
-- `no_recent_articles`: **34**
+- `no_recent_articles`: **32**
 - `blocked`: **9**
 - `no_articles_found`: **5**
-- `timeout`: **3**
+- `timeout`: **4**
 - `rate_limited`: **1**
 - `tls`: **1**
 
@@ -23,7 +23,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `743 ms`
+- Время: `1430 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `9`
 
@@ -37,6 +37,35 @@
   - `robots` → `ok` — https://appfigures.com/robots.txt
   - `sitemap` → `error` — https://appfigures.com/sitemap.xml — HTTPError: 403 Client Error: Forbidden for url: https://appfigures.com/sitemap.xml
 
+### AppMagic Blog (`appmagic-rocks`)
+
+- Статус: `warning`
+- Категория: `no_recent_articles`
+- Метод: `sitemap`
+- Получено кандидатов: `5`
+- Принято: `0`
+- Причины отбраковки: `{"too_old": 5}`
+- Время: `2793 ms`
+- Ошибка: `No accepted recent dated articles`
+- Попыток: `16`
+
+  - `homepage` → `ok` — https://appmagic.rocks/
+  - `feed-common` → `empty` — https://appmagic.rocks/feed
+  - `feed-common` → `empty` — https://appmagic.rocks/rss
+  - `feed-common` → `empty` — https://appmagic.rocks/rss.xml
+  - `feed-common` → `empty` — https://appmagic.rocks/feed.xml
+  - `feed-common` → `empty` — https://appmagic.rocks/atom.xml
+  - `html-listing` → `empty` — https://appmagic.rocks/
+  - `robots` → `ok` — https://appmagic.rocks/robots.txt
+  - `sitemap` → `ok` — https://appmagic.rocks/sitemap.xml
+  - `sitemap-child` → `ok` — https://appmagic.rocks/sitemap-static.xml
+  - `sitemap-child` → `ok` — https://appmagic.rocks/sitemap-blog.xml
+  - `article-enrich` → `ok` — https://appmagic.rocks/research/love-and-deepspace-monetization
+  - `article-enrich` → `ok` — https://appmagic.rocks/tool-descriptions/how-appmagic-collects-your-data
+  - `article-enrich` → `ok` — https://appmagic.rocks/tool-descriptions/why-we-need-your-data
+  - `article-enrich` → `ok` — https://appmagic.rocks/research/advanced-research-tools
+  - `article-enrich` → `ok` — https://appmagic.rocks/tool-descriptions/market-segment-analysis
+
 ### Appodeal (`appodeal-com`)
 
 - Статус: `warning`
@@ -45,7 +74,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `4653 ms`
+- Время: `3898 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `12`
 
@@ -70,7 +99,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `6761 ms`
+- Время: `8382 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `9`
 
@@ -92,7 +121,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `1391 ms`
+- Время: `1043 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `8`
 
@@ -113,7 +142,7 @@
 - Получено кандидатов: `10`
 - Принято: `0`
 - Причины отбраковки: `{"too_old": 10}`
-- Время: `822 ms`
+- Время: `490 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `2`
 
@@ -128,7 +157,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `5868 ms`
+- Время: `5358 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `11`
 
@@ -152,7 +181,7 @@
 - Получено кандидатов: `9`
 - Принято: `0`
 - Причины отбраковки: `{"too_old": 9}`
-- Время: `1808 ms`
+- Время: `1838 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `2`
 
@@ -167,7 +196,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `537 ms`
+- Время: `421 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `8`
 
@@ -188,7 +217,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `2846 ms`
+- Время: `2745 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `9`
 
@@ -210,7 +239,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `1961 ms`
+- Время: `1213 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `14`
 
@@ -237,7 +266,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `1047 ms`
+- Время: `922 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `9`
 
@@ -259,7 +288,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `404 ms`
+- Время: `489 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `8`
 
@@ -280,7 +309,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `4115 ms`
+- Время: `1649 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `9`
 
@@ -302,7 +331,7 @@
 - Получено кандидатов: `20`
 - Принято: `0`
 - Причины отбраковки: `{"too_old": 20}`
-- Время: `755 ms`
+- Время: `810 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `2`
 
@@ -317,7 +346,7 @@
 - Получено кандидатов: `10`
 - Принято: `0`
 - Причины отбраковки: `{"too_old": 10}`
-- Время: `2240 ms`
+- Время: `3040 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `2`
 
@@ -332,7 +361,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `369 ms`
+- Время: `470 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `8`
 
@@ -353,7 +382,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `735 ms`
+- Время: `732 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `9`
 
@@ -375,7 +404,7 @@
 - Получено кандидатов: `10`
 - Принято: `0`
 - Причины отбраковки: `{"too_old": 10}`
-- Время: `1078 ms`
+- Время: `460 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `2`
 
@@ -390,13 +419,13 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `63461 ms`
+- Время: `70993 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `8`
 
   - `homepage` → `error` — https://is.com/ — ConnectionError: HTTPSConnectionPool(host='unity.com', port=443): Max retries exceeded with url: /grow/ (Caused by ReadTimeoutError("HTTPSConnectionPool(host='unity.com', port=443): Read timed out. (read timeout=8)"))
   - `feed-common` → `error` — https://is.com/feed — ConnectionError: HTTPSConnectionPool(host='unity.com', port=443): Max retries exceeded with url: /grow/ (Caused by ReadTimeoutError("HTTPSConnectionPool(host='unity.com', port=443): Read timed out. (read timeout=8)"))
-  - `feed-common` → `error` — https://is.com/rss — SSLError: HTTPSConnectionPool(host='unity.com', port=443): Max retries exceeded with url: /grow/ (Caused by SSLError(SSLError(1, '[SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1011)')))
+  - `feed-common` → `error` — https://is.com/rss — ConnectionError: HTTPSConnectionPool(host='unity.com', port=443): Max retries exceeded with url: /grow/ (Caused by ReadTimeoutError("HTTPSConnectionPool(host='unity.com', port=443): Read timed out. (read timeout=8)"))
   - `feed-common` → `error` — https://is.com/rss.xml — ConnectionError: HTTPSConnectionPool(host='unity.com', port=443): Max retries exceeded with url: /grow/ (Caused by ReadTimeoutError("HTTPSConnectionPool(host='unity.com', port=443): Read timed out. (read timeout=8)"))
   - `feed-common` → `error` — https://is.com/feed.xml — ConnectionError: HTTPSConnectionPool(host='unity.com', port=443): Max retries exceeded with url: /grow/ (Caused by ReadTimeoutError("HTTPSConnectionPool(host='unity.com', port=443): Read timed out. (read timeout=8)"))
   - `feed-common` → `error` — https://is.com/atom.xml — ConnectionError: HTTPSConnectionPool(host='unity.com', port=443): Max retries exceeded with url: /grow/ (Caused by ReadTimeoutError("HTTPSConnectionPool(host='unity.com', port=443): Read timed out. (read timeout=8)"))
@@ -411,7 +440,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `3362 ms`
+- Время: `5044 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `9`
 
@@ -433,7 +462,7 @@
 - Получено кандидатов: `11`
 - Принято: `0`
 - Причины отбраковки: `{"too_old": 11}`
-- Время: `1234 ms`
+- Время: `848 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `2`
 
@@ -448,7 +477,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `2364 ms`
+- Время: `1521 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `8`
 
@@ -469,7 +498,7 @@
 - Получено кандидатов: `10`
 - Принято: `0`
 - Причины отбраковки: `{"too_old": 10}`
-- Время: `605 ms`
+- Время: `458 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `2`
 
@@ -484,7 +513,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `17336 ms`
+- Время: `13003 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `15`
 
@@ -512,7 +541,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `698 ms`
+- Время: `583 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `8`
 
@@ -533,7 +562,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `4146 ms`
+- Время: `675 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `9`
 
@@ -555,7 +584,7 @@
 - Получено кандидатов: `20`
 - Принято: `0`
 - Причины отбраковки: `{"too_old": 20}`
-- Время: `2638 ms`
+- Время: `303 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `2`
 
@@ -565,22 +594,21 @@
 ### Metacore (`metacoregames-com`)
 
 - Статус: `warning`
-- Категория: `no_recent_articles`
+- Категория: `timeout`
 - Метод: `none`
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `11554 ms`
+- Время: `41395 ms`
 - Ошибка: `No accepted recent dated articles`
-- Попыток: `9`
+- Попыток: `8`
 
-  - `homepage` → `ok` — https://metacoregames.com/
-  - `feed-common` → `empty` — https://metacoregames.com/feed
-  - `feed-common` → `empty` — https://metacoregames.com/rss
+  - `homepage` → `error` — https://metacoregames.com/ — ConnectionError: HTTPSConnectionPool(host='metacoregames.com', port=443): Max retries exceeded with url: / (Caused by ReadTimeoutError("HTTPSConnectionPool(host='metacoregames.com', port=443): Read timed out. (read timeout=8)"))
+  - `feed-common` → `error` — https://metacoregames.com/feed — ConnectionError: HTTPSConnectionPool(host='metacoregames.com', port=443): Max retries exceeded with url: / (Caused by ReadTimeoutError("HTTPSConnectionPool(host='metacoregames.com', port=443): Read timed out. (read timeout=8)"))
+  - `feed-common` → `error` — https://metacoregames.com/rss — ConnectionError: HTTPSConnectionPool(host='metacoregames.com', port=443): Max retries exceeded with url: / (Caused by ReadTimeoutError("HTTPSConnectionPool(host='metacoregames.com', port=443): Read timed out. (read timeout=8)"))
   - `feed-common` → `empty` — https://metacoregames.com/rss.xml
   - `feed-common` → `empty` — https://metacoregames.com/feed.xml
   - `feed-common` → `empty` — https://metacoregames.com/atom.xml
-  - `html-listing` → `empty` — https://metacoregames.com/
   - `robots` → `ok` — https://metacoregames.com/robots.txt
   - `sitemap` → `ok` — https://metacoregames.com/sitemap.xml
 
@@ -592,7 +620,7 @@
 - Получено кандидатов: `10`
 - Принято: `0`
 - Причины отбраковки: `{"too_old": 10}`
-- Время: `2228 ms`
+- Время: `1953 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `2`
 
@@ -607,12 +635,42 @@
 - Получено кандидатов: `10`
 - Принято: `0`
 - Причины отбраковки: `{"too_old": 10}`
-- Время: `4104 ms`
+- Время: `3697 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `2`
 
   - `homepage` → `ok` — https://naavik.co/
   - `feed-discovered` → `ok` — https://naavik.co/feed/
+
+### Playgama (`wiki-playgama-com`)
+
+- Статус: `warning`
+- Категория: `no_recent_articles`
+- Метод: `sitemap`
+- Получено кандидатов: `5`
+- Принято: `0`
+- Причины отбраковки: `{"too_old": 5}`
+- Время: `7689 ms`
+- Ошибка: `No accepted recent dated articles`
+- Попыток: `17`
+
+  - `homepage` → `ok` — https://wiki.playgama.com/
+  - `feed-common` → `error` — https://wiki.playgama.com/playgama/feed — HTTPError: 404 Client Error: Not Found for url: https://wiki.playgama.com/playgama/feed
+  - `feed-common` → `error` — https://wiki.playgama.com/playgama/rss — HTTPError: 404 Client Error: Not Found for url: https://wiki.playgama.com/playgama/rss
+  - `feed-common` → `error` — https://wiki.playgama.com/playgama/rss.xml — HTTPError: 404 Client Error: Not Found for url: https://wiki.playgama.com/playgama/rss.xml
+  - `feed-common` → `error` — https://wiki.playgama.com/playgama/feed.xml — HTTPError: 404 Client Error: Not Found for url: https://wiki.playgama.com/playgama/feed.xml
+  - `feed-common` → `error` — https://wiki.playgama.com/playgama/atom.xml — HTTPError: 404 Client Error: Not Found for url: https://wiki.playgama.com/playgama/atom.xml
+  - `html-listing` → `empty` — https://wiki.playgama.com/playgama
+  - `robots` → `ok` — https://wiki.playgama.com/robots.txt
+  - `sitemap` → `ok` — https://wiki.playgama.com/playgama/sitemap.xml
+  - `sitemap-child` → `ok` — https://wiki.playgama.com/playgama/sitemap-pages.xml
+  - `sitemap-child` → `ok` — https://wiki.playgama.com/playgama/how-to-fix-issues/sitemap-pages.xml
+  - `sitemap-child` → `ok` — https://wiki.playgama.com/playgama/bridge-sdk-v1/sitemap-pages.xml
+  - `article-enrich` → `ok` — https://wiki.playgama.com/playgama/mcp
+  - `article-enrich` → `ok` — https://wiki.playgama.com/playgama/mcp/tools
+  - `article-enrich` → `ok` — https://wiki.playgama.com/playgama
+  - `article-enrich` → `ok` — https://wiki.playgama.com/playgama/game-requirements
+  - `article-enrich` → `ok` — https://wiki.playgama.com/playgama/game-requirements/platform-specific-requirements
 
 ### ProGameDev (`progamedev-net`)
 
@@ -622,7 +680,7 @@
 - Получено кандидатов: `10`
 - Принято: `0`
 - Причины отбраковки: `{"too_old": 10}`
-- Время: `2816 ms`
+- Время: `2232 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `2`
 
@@ -637,7 +695,7 @@
 - Получено кандидатов: `9`
 - Принято: `0`
 - Причины отбраковки: `{"too_old": 9}`
-- Время: `4781 ms`
+- Время: `4152 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `2`
 
@@ -652,7 +710,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `755 ms`
+- Время: `732 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `9`
 
@@ -674,7 +732,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `2749 ms`
+- Время: `1834 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `15`
 
@@ -702,7 +760,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `5258 ms`
+- Время: `5216 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `15`
 
@@ -722,6 +780,21 @@
   - `sitemap-child` → `ok` — https://sensortower.com/en-US-s3-blog-sitemap-4.xml
   - `sitemap-child` → `ok` — https://sensortower.com/en-US-s3-blog-sitemap-5.xml
 
+### Singular (`singular-net`)
+
+- Статус: `warning`
+- Категория: `no_recent_articles`
+- Метод: `feed-common`
+- Получено кандидатов: `10`
+- Принято: `0`
+- Причины отбраковки: `{"too_old": 10}`
+- Время: `490 ms`
+- Ошибка: `No accepted recent dated articles`
+- Попыток: `2`
+
+  - `homepage` → `ok` — https://singular.net/
+  - `feed-common` → `ok` — https://www.singular.net/feed
+
 ### Supersonic / Unity LevelPlay (`supersonic-com`)
 
 - Статус: `warning`
@@ -730,34 +803,12 @@
 - Получено кандидатов: `10`
 - Принято: `0`
 - Причины отбраковки: `{"too_old": 10}`
-- Время: `536 ms`
+- Время: `251 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `2`
 
   - `homepage` → `ok` — https://supersonic.com/
   - `feed-discovered` → `ok` — https://supersonic.com/feed/
-
-### TapNation Blog (`tap-nation-io`)
-
-- Статус: `warning`
-- Категория: `no_recent_articles`
-- Метод: `none`
-- Получено кандидатов: `0`
-- Принято: `0`
-- Причины отбраковки: `{}`
-- Время: `4460 ms`
-- Ошибка: `No accepted recent dated articles`
-- Попыток: `9`
-
-  - `homepage` → `ok` — https://tap-nation.io/
-  - `feed-common` → `error` — https://tap-nation.io/feed — HTTPError: 404 Client Error: Not Found for url: https://tap-nation.io/feed
-  - `feed-common` → `error` — https://tap-nation.io/rss — HTTPError: 404 Client Error: Not Found for url: https://tap-nation.io/rss
-  - `feed-common` → `error` — https://tap-nation.io/rss.xml — HTTPError: 404 Client Error: Not Found for url: https://tap-nation.io/rss.xml
-  - `feed-common` → `error` — https://tap-nation.io/feed.xml — HTTPError: 404 Client Error: Not Found for url: https://tap-nation.io/feed.xml
-  - `feed-common` → `error` — https://tap-nation.io/atom.xml — HTTPError: 404 Client Error: Not Found for url: https://tap-nation.io/atom.xml
-  - `html-listing` → `empty` — https://tap-nation.io/
-  - `robots` → `ok` — https://tap-nation.io/robots.txt
-  - `sitemap` → `ok` — https://www.tap-nation.io/sitemap.xml
 
 ### Tech.eu (`tech-eu`)
 
@@ -767,7 +818,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `1057 ms`
+- Время: `1651 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `8`
 
@@ -788,7 +839,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `808 ms`
+- Время: `417 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `8`
 
@@ -801,36 +852,6 @@
   - `robots` → `error` — https://techbriefly.com/robots.txt — HTTPError: 403 Client Error: Forbidden for url: https://techbriefly.com/robots.txt
   - `sitemap` → `error` — https://techbriefly.com/sitemap.xml — HTTPError: 403 Client Error: Forbidden for url: https://techbriefly.com/sitemap.xml
 
-### Tenjin (`tenjin-com`)
-
-- Статус: `warning`
-- Категория: `no_recent_articles`
-- Метод: `feed`
-- Получено кандидатов: `10`
-- Принято: `0`
-- Причины отбраковки: `{"too_old": 10}`
-- Время: `1789 ms`
-- Ошибка: `No accepted recent dated articles`
-- Попыток: `2`
-
-  - `homepage` → `ok` — https://tenjin.com/
-  - `feed-discovered` → `ok` — https://tenjin.com/feed/
-
-### Tenjin Blog (`blog-tenjin-com`)
-
-- Статус: `warning`
-- Категория: `no_recent_articles`
-- Метод: `feed`
-- Получено кандидатов: `10`
-- Принято: `0`
-- Причины отбраковки: `{"too_old": 10}`
-- Время: `723 ms`
-- Ошибка: `No accepted recent dated articles`
-- Попыток: `2`
-
-  - `homepage` → `ok` — https://blog.tenjin.com/
-  - `feed-discovered` → `ok` — https://tenjin.com/feed/
-
 ### Tenjin Resources (`resources-tenjin-com`)
 
 - Статус: `warning`
@@ -839,7 +860,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `2709 ms`
+- Время: `1405 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `8`
 
@@ -860,7 +881,7 @@
 - Получено кандидатов: `20`
 - Принято: `0`
 - Причины отбраковки: `{"too_old": 20}`
-- Время: `1846 ms`
+- Время: `1807 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `2`
 
@@ -875,7 +896,7 @@
 - Получено кандидатов: `20`
 - Принято: `0`
 - Причины отбраковки: `{"too_old": 20}`
-- Время: `3101 ms`
+- Время: `3459 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `2`
 
@@ -890,7 +911,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `64763 ms`
+- Время: `64567 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `8`
 
@@ -911,7 +932,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `65119 ms`
+- Время: `64865 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `8`
 
@@ -932,7 +953,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `431 ms`
+- Время: `218 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `9`
 
@@ -954,7 +975,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `6700 ms`
+- Время: `5765 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `21`
 
@@ -988,7 +1009,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `951 ms`
+- Время: `475 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `9`
 
@@ -1010,7 +1031,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `991 ms`
+- Время: `2737 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `9`
 
@@ -1024,34 +1045,6 @@
   - `robots` → `ok` — https://voodoo.io/robots.txt
   - `sitemap` → `ok` — https://voodoo.io/sitemap.xml
 
-### Xsolla (`xsolla-com`)
-
-- Статус: `warning`
-- Категория: `no_recent_articles`
-- Метод: `none`
-- Получено кандидатов: `0`
-- Принято: `0`
-- Причины отбраковки: `{}`
-- Время: `2463 ms`
-- Ошибка: `No accepted recent dated articles`
-- Попыток: `15`
-
-  - `homepage` → `ok` — https://xsolla.com/
-  - `feed-common` → `error` — https://xsolla.com/feed — HTTPError: 404 Client Error: Not Found for url: https://xsolla.com/feed
-  - `feed-common` → `error` — https://xsolla.com/rss — HTTPError: 404 Client Error: Not Found for url: https://xsolla.com/rss
-  - `feed-common` → `error` — https://xsolla.com/rss.xml — HTTPError: 404 Client Error: Not Found for url: https://xsolla.com/rss.xml
-  - `feed-common` → `error` — https://xsolla.com/feed.xml — HTTPError: 404 Client Error: Not Found for url: https://xsolla.com/feed.xml
-  - `feed-common` → `error` — https://xsolla.com/atom.xml — HTTPError: 404 Client Error: Not Found for url: https://xsolla.com/atom.xml
-  - `html-listing` → `empty` — https://xsolla.com/
-  - `robots` → `ok` — https://xsolla.com/robots.txt
-  - `sitemap` → `ok` — https://xsolla.com/sitemap.xml
-  - `sitemap-child` → `ok` — https://xsolla.com/sitemap/pages.xml
-  - `sitemap-child` → `ok` — https://xsolla.com/sitemap/blogs.xml
-  - `sitemap-child` → `ok` — https://xsolla.com/sitemap/faqs.xml
-  - `sitemap-child` → `ok` — https://xsolla.com/sitemap/partner-spotlights.xml
-  - `sitemap-child` → `ok` — https://xsolla.com/sitemap/newsroom.xml
-  - `sitemap-child` → `ok` — https://xsolla.com/sitemap/events.xml
-
 ### Xsolla RU (`xsolla-ru`)
 
 - Статус: `warning`
@@ -1060,7 +1053,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `2055 ms`
+- Время: `1205 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `9`
 
@@ -1082,7 +1075,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `2685 ms`
+- Время: `1177 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `8`
 
