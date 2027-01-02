@@ -1,6 +1,6 @@
 # Диагностика источников
 
-Обновлено: `2027-01-01T06:29:30Z`
+Обновлено: `2027-01-02T06:25:47Z`
 
 Исключено вручную: **5**
 
@@ -9,7 +9,7 @@
 - `no_recent_articles`: **31**
 - `blocked`: **9**
 - `no_articles_found`: **5**
-- `timeout`: **4**
+- `timeout`: **3**
 - `rate_limited`: **1**
 - `tls`: **1**
 
@@ -23,7 +23,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `1625 ms`
+- Время: `421 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `9`
 
@@ -45,7 +45,7 @@
 - Получено кандидатов: `4`
 - Принято: `0`
 - Причины отбраковки: `{"too_old": 4}`
-- Время: `3055 ms`
+- Время: `2546 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `15`
 
@@ -73,7 +73,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `5631 ms`
+- Время: `3949 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `12`
 
@@ -98,7 +98,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `6645 ms`
+- Время: `10568 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `9`
 
@@ -120,7 +120,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `1466 ms`
+- Время: `1020 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `8`
 
@@ -141,7 +141,7 @@
 - Получено кандидатов: `10`
 - Принято: `0`
 - Причины отбраковки: `{"too_old": 10}`
-- Время: `3180 ms`
+- Время: `449 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `2`
 
@@ -156,7 +156,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `5654 ms`
+- Время: `5461 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `11`
 
@@ -180,7 +180,7 @@
 - Получено кандидатов: `9`
 - Принято: `0`
 - Причины отбраковки: `{"too_old": 9}`
-- Время: `1764 ms`
+- Время: `2137 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `2`
 
@@ -195,7 +195,7 @@
 - Получено кандидатов: `10`
 - Принято: `0`
 - Причины отбраковки: `{"too_old": 10}`
-- Время: `739 ms`
+- Время: `727 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `2`
 
@@ -210,7 +210,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `494 ms`
+- Время: `509 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `8`
 
@@ -231,7 +231,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `2780 ms`
+- Время: `2010 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `9`
 
@@ -253,7 +253,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `2720 ms`
+- Время: `1065 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `14`
 
@@ -280,7 +280,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `1330 ms`
+- Время: `377 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `9`
 
@@ -302,7 +302,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `376 ms`
+- Время: `213 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `8`
 
@@ -323,7 +323,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `2468 ms`
+- Время: `4224 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `9`
 
@@ -345,7 +345,7 @@
 - Получено кандидатов: `20`
 - Принято: `0`
 - Причины отбраковки: `{"too_old": 20}`
-- Время: `748 ms`
+- Время: `866 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `2`
 
@@ -360,7 +360,7 @@
 - Получено кандидатов: `10`
 - Принято: `0`
 - Причины отбраковки: `{"too_old": 10}`
-- Время: `3748 ms`
+- Время: `1666 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `2`
 
@@ -375,7 +375,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `718 ms`
+- Время: `430 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `8`
 
@@ -396,7 +396,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `560 ms`
+- Время: `407 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `9`
 
@@ -418,7 +418,7 @@
 - Получено кандидатов: `10`
 - Принято: `0`
 - Причины отбраковки: `{"too_old": 10}`
-- Время: `1056 ms`
+- Время: `596 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `2`
 
@@ -433,7 +433,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `72262 ms`
+- Время: `68977 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `8`
 
@@ -454,7 +454,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `2138 ms`
+- Время: `5877 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `9`
 
@@ -476,7 +476,7 @@
 - Получено кандидатов: `11`
 - Принято: `0`
 - Причины отбраковки: `{"too_old": 11}`
-- Время: `779 ms`
+- Время: `610 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `2`
 
@@ -491,7 +491,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `2713 ms`
+- Время: `1756 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `8`
 
@@ -512,40 +512,12 @@
 - Получено кандидатов: `10`
 - Принято: `0`
 - Причины отбраковки: `{"too_old": 10}`
-- Время: `770 ms`
+- Время: `317 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `2`
 
   - `homepage` → `error` — https://blog.liquidandgrit.com/ — HTTPError: 403 Client Error: Forbidden for url: https://blog.liquidandgrit.com/
   - `feed-common` → `ok` — https://blog.liquidandgrit.com/feed
-
-### Matej Lancaric (`lancaric-me`)
-
-- Статус: `warning`
-- Категория: `no_recent_articles`
-- Метод: `none`
-- Получено кандидатов: `0`
-- Принято: `0`
-- Причины отбраковки: `{}`
-- Время: `13052 ms`
-- Ошибка: `No accepted recent dated articles`
-- Попыток: `15`
-
-  - `homepage` → `ok` — https://lancaric.me/
-  - `feed-common` → `empty` — https://lancaric.me/feed
-  - `feed-common` → `empty` — https://lancaric.me/rss
-  - `feed-common` → `error` — https://lancaric.me/rss.xml — HTTPError: 404 Client Error: Not Found for url: https://lancaric.me/rss.xml
-  - `feed-common` → `error` — https://lancaric.me/feed.xml — HTTPError: 404 Client Error: Not Found for url: https://lancaric.me/feed.xml
-  - `feed-common` → `error` — https://lancaric.me/atom.xml — HTTPError: 404 Client Error: Not Found for url: https://lancaric.me/atom.xml
-  - `html-listing` → `empty` — https://lancaric.me/
-  - `robots` → `ok` — https://lancaric.me/robots.txt
-  - `sitemap` → `ok` — https://lancaric.me/sitemap_index.xml
-  - `sitemap-child` → `ok` — https://lancaric.me/post-sitemap.xml
-  - `sitemap-child` → `ok` — https://lancaric.me/category-sitemap.xml
-  - `sitemap-child` → `ok` — https://lancaric.me/quill_forms-sitemap.xml
-  - `sitemap-child` → `ok` — https://lancaric.me/page-sitemap.xml
-  - `sitemap-child` → `ok` — https://lancaric.me/xpro-themer-sitemap.xml
-  - `sitemap-child` → `ok` — https://lancaric.me/author-sitemap.xml
 
 ### Matej Lancaric Substack (`lancaric-substack-com`)
 
@@ -555,7 +527,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `620 ms`
+- Время: `711 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `8`
 
@@ -576,7 +548,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `3062 ms`
+- Время: `2016 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `9`
 
@@ -598,7 +570,7 @@
 - Получено кандидатов: `20`
 - Принято: `0`
 - Причины отбраковки: `{"too_old": 20}`
-- Время: `425 ms`
+- Время: `364 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `2`
 
@@ -608,17 +580,17 @@
 ### Metacore (`metacoregames-com`)
 
 - Статус: `warning`
-- Категория: `timeout`
+- Категория: `no_recent_articles`
 - Метод: `none`
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `17160 ms`
+- Время: `46065 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `9`
 
   - `homepage` → `ok` — https://metacoregames.com/
-  - `feed-common` → `error` — https://metacoregames.com/feed — ConnectionError: HTTPSConnectionPool(host='metacoregames.com', port=443): Max retries exceeded with url: / (Caused by ReadTimeoutError("HTTPSConnectionPool(host='metacoregames.com', port=443): Read timed out. (read timeout=8)"))
+  - `feed-common` → `empty` — https://metacoregames.com/feed
   - `feed-common` → `empty` — https://metacoregames.com/rss
   - `feed-common` → `empty` — https://metacoregames.com/rss.xml
   - `feed-common` → `empty` — https://metacoregames.com/feed.xml
@@ -635,7 +607,7 @@
 - Получено кандидатов: `10`
 - Принято: `0`
 - Причины отбраковки: `{"too_old": 10}`
-- Время: `2159 ms`
+- Время: `2164 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `2`
 
@@ -650,7 +622,7 @@
 - Получено кандидатов: `10`
 - Принято: `0`
 - Причины отбраковки: `{"too_old": 10}`
-- Время: `3963 ms`
+- Время: `5337 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `2`
 
@@ -665,7 +637,7 @@
 - Получено кандидатов: `10`
 - Принято: `0`
 - Причины отбраковки: `{"too_old": 10}`
-- Время: `2280 ms`
+- Время: `2210 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `2`
 
@@ -680,7 +652,7 @@
 - Получено кандидатов: `9`
 - Принято: `0`
 - Причины отбраковки: `{"too_old": 9}`
-- Время: `4934 ms`
+- Время: `3922 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `2`
 
@@ -695,7 +667,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `834 ms`
+- Время: `1371 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `9`
 
@@ -717,7 +689,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `2423 ms`
+- Время: `1754 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `15`
 
@@ -745,7 +717,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `2761 ms`
+- Время: `3388 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `15`
 
@@ -773,7 +745,7 @@
 - Получено кандидатов: `10`
 - Принято: `0`
 - Причины отбраковки: `{"too_old": 10}`
-- Время: `1022 ms`
+- Время: `492 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `2`
 
@@ -788,7 +760,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `919 ms`
+- Время: `1020 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `8`
 
@@ -809,7 +781,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `873 ms`
+- Время: `307 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `8`
 
@@ -830,7 +802,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `2685 ms`
+- Время: `1656 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `8`
 
@@ -851,7 +823,7 @@
 - Получено кандидатов: `20`
 - Принято: `0`
 - Причины отбраковки: `{"too_old": 20}`
-- Время: `1773 ms`
+- Время: `1445 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `2`
 
@@ -866,7 +838,7 @@
 - Получено кандидатов: `20`
 - Принято: `0`
 - Причины отбраковки: `{"too_old": 20}`
-- Время: `6144 ms`
+- Время: `1231 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `2`
 
@@ -881,7 +853,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `64505 ms`
+- Время: `64546 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `8`
 
@@ -902,7 +874,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `64828 ms`
+- Время: `64511 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `8`
 
@@ -923,7 +895,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `440 ms`
+- Время: `406 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `9`
 
@@ -945,7 +917,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `8707 ms`
+- Время: `5704 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `21`
 
@@ -979,7 +951,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `625 ms`
+- Время: `136 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `9`
 
@@ -1001,7 +973,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `1344 ms`
+- Время: `3521 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `9`
 
@@ -1023,7 +995,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `1739 ms`
+- Время: `1149 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `9`
 
@@ -1045,7 +1017,7 @@
 - Получено кандидатов: `0`
 - Принято: `0`
 - Причины отбраковки: `{}`
-- Время: `2872 ms`
+- Время: `1296 ms`
 - Ошибка: `No accepted recent dated articles`
 - Попыток: `8`
 
